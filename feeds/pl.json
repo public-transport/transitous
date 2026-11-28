@@ -1482,6 +1482,16 @@
         },
         {
             "name": "Oborniki-Śląskie",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://feed.gtfs.cc/oborniki-slaskie/gtfs.zip",
+            "url-override": "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/OBORNIKI",
+            "license": {
+                "spdx-identifier": "MIT"
+            }
+        },
+        {
+            "name": "Oborniki-Śląskie",
             "type": "url",
             "spec": "gtfs-rt",
             "url": "https://api.zbiorkom.live/api6-open/default/gtfsRealtime/OBORNIKI/tripUpdates,serviceAlerts",
