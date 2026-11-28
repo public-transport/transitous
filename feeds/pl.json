@@ -13,10 +13,6 @@
             "github": "grzesjam"
         },
         {
-            "name": "Alexander Dubis",
-            "github": "gtfscc"
-        },
-        {
             "name": "Marcin Kasznia",
             "github": "kasmar00"
         }
@@ -1485,34 +1481,6 @@
             "use-feed-proxy": true
         },
         {
-            "name": "Zakroczym",
-            "type": "http",
-            "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/zakroczym/gtfs.zip",
-            "license": {
-                "spdx-identifier": "MIT"
-            }
-        },
-        {
-            "name": "Czosnów",
-            "type": "http",
-            "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/czosnow/gtfs.zip",
-            "license": {
-                "spdx-identifier": "MIT"
-            }
-        },
-        {
-            "name": "Oborniki-Śląskie",
-            "type": "http",
-            "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/oborniki-slaskie/gtfs.zip",
-            "url-override": "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/OBORNIKI",
-            "license": {
-                "spdx-identifier": "MIT"
-            }
-        },
-        {
             "name": "Oborniki-Śląskie",
             "type": "url",
             "spec": "gtfs-rt",
@@ -1521,24 +1489,6 @@
                 "spdx-identifier": "MIT"
             },
             "use-feed-proxy": true
-        },
-        {
-            "name": "Biskupiec",
-            "type": "http",
-            "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/biskupiec/gtfs.zip",
-            "license": {
-                "spdx-identifier": "MIT"
-            }
-        },
-        {
-            "name": "Ornontowice",
-            "type": "http",
-            "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/ornontowice/gtfs.zip",
-            "license": {
-                "spdx-identifier": "MIT"
-            }
         },
         {
             "name": "Pruszków",
