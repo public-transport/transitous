@@ -436,8 +436,6 @@
                     "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
                 }
             },
-            "skip": true,
-            "skip-reason": "Feed expired",
             "mdb-id": "mdb-2713"
         },
         {
@@ -1192,8 +1190,7 @@
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://datos.tenerife.es/en/datos/conjuntos-de-datos/informacion-sobre-el-sistema-de-transporte-de-metropolitano-de-tenerife-tranvia?return=aHR0cHM6Ly9kYXRvcy50ZW5lcmlmZS5lcy9lbi9kYXRvcy9jb25qdW50b3MtZGUtZGF0b3M="
             },
-            "skip": true,
-            "skip-reason": "expired"
+            "extend-calendar": true
         },
         {
             "name": "Ouigo",
@@ -1533,6 +1530,12 @@
             "skip-reason": "Same as Consorcio-Regional-de-Transportes-de-Madrid-CRTM-L"
         },
         {
+            "name": "Consorcio-Regional-de-Transportes-de-Madrid-CRTM-EMT",
+            "type": "mobility-database",
+            "mdb-id": "mdb-993",
+            "fix": true
+        },
+        {
             "name": "EMT-Madrid",
             "type": "mobility-database",
             "mdb-id": "mdb-793",
@@ -1543,8 +1546,7 @@
             "name": "Metro-de-Madrid",
             "type": "mobility-database",
             "mdb-id": "mdb-794",
-            "skip": true,
-            "skip-reason": "Feed expired"
+            "extend-calendar": true
         },
         {
             "name": "EMT-Valencia",
