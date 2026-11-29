@@ -215,7 +215,6 @@ def data_gov_gr_latest_resource(source: HttpSource) -> HttpSource:
     gtfs_resources = [
         r for r in resources
         if r.get("last_modified")
-        and r.get("format") == "ZIP"
         and not r.get("downloadall_datapackage_hash")
     ]
 
