@@ -8871,6 +8871,7 @@
             "type": "http",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/b7a835d4-7a93-4d8b-87bd-c657800fc29f",
             "fix": true,
+            "drop-shapes": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-ter",
                 "spdx-identifier": "ODbL-1.0"
