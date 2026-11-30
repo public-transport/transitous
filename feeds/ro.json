@@ -23,7 +23,8 @@
             "name": "railway",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://rt.gtfs.baguette.pirnet.si/gtfs-rt/cfr-ro/trip_updates.pb"
+            "url": "https://rt.gtfs.baguette.pirnet.si/gtfs-rt/cfr-ro/trip_updates.pb",
+            "use-feed-proxy": true
         },
         {
             "name": "railway",
