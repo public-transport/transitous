@@ -1497,10 +1497,21 @@
             "name": "Czosnów",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/czosnow/gtfs.zip",
+            "url": "https://files.girlc.at/gtfs/czosnow.zip",
+            "url-override": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/CZOSNOW",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            }
+        },
+        {
+            "name": "Czosnów",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfsRealtime/CZOSNOW/tripUpdates,serviceAlerts",
             "license": {
                 "spdx-identifier": "MIT"
-            }
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Oborniki-Śląskie",
@@ -2498,26 +2509,6 @@
             "type": "url",
             "spec": "gtfs-rt",
             "url": "https://api.zbiorkom.live/api6-open/polsca/gtfsRealtime/default/tripUpdates,serviceAlerts",
-            "license": {
-                "spdx-identifier": "MIT"
-            },
-            "use-feed-proxy": true
-        },
-        {
-            "name": "Czosnów",
-            "type": "http",
-            "spec": "gtfs",
-            "url": "https://files.girlc.at/gtfs/czosnow.zip",
-            "url-override": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/CZOSNOW",
-            "license": {
-                "spdx-identifier": "CC0-1.0"
-            }
-        },
-        {
-            "name": "Czosnów",
-            "type": "url",
-            "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfsRealtime/CZOSNOW/tripUpdates,serviceAlerts",
             "license": {
                 "spdx-identifier": "MIT"
             },
