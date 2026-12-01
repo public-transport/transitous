@@ -64,7 +64,10 @@
                 "SNCF",
                 "Bus Binder & Wolf",
                 "Bus Sonstige / Private",
-                "Stadtverkehr Pforzheim"
+                "Stadtverkehr Pforzheim",
+                "PKP Intercity",
+                "CD",
+                "MZK Boleslawiec"
             ],
             "http-options": {
                 "fetch-interval-days": 2
@@ -595,7 +598,9 @@
             "license": {
                 "spdx-identifier": "CC0-1.0",
                 "url": "https://github.com/kompottokar/pollo/blob/main/LICENSE"
-            }
+            },
+            "skip": true,
+            "skip-reason": "Feed expired"
         },
         {
             "name": "westbike",
