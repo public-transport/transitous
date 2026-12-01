@@ -1163,7 +1163,8 @@
             "url-override": "https://api.zbiorkom.live/api6-open/pila/gtfs/default",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Piła",
