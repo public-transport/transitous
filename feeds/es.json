@@ -1986,6 +1986,17 @@
             "name": "Bizi-Zaragoza",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-bizi~zaragoza~gbfs"
+        },
+        {
+            "name": "Transportes-Urbanos-de-Linares",
+            "type": "http",
+            "url": "https://nap.transportes.gob.es/api/Fichero/download/2427",
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "ApiKey": "716dfb77-a51b-49a9-aadf-6aff45b798e4"
+                }
+            }
         }
     ]
 }
