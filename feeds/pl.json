@@ -2482,6 +2482,65 @@
                 "spdx-identifier": "MIT"
             },
             "use-feed-proxy": true
+        },
+        {
+            "name": "POLSCA-Baltic-Ferries",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://mkuran.pl/gtfs/polsca_ferries.zip",
+            "url-override": "https://api.zbiorkom.live/api6-open/polsca/gtfs/default",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
+            }
+        },
+        {
+            "name": "POLSCA-Baltic-Ferries",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/polsca/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Czosnów",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://files.girlc.at/gtfs/czosnow.zip",
+            "url-override": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/CZOSNOW",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            }
+        },
+        {
+            "name": "Czosnów",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfsRealtime/CZOSNOW/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Polinka",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/PWR",
+            "license": {
+                "spdx-identifier": "MIT"
+            }
+        },
+        {
+            "name": "Polinka",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfsRealtime/PWR/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         }
     ]
 }
