@@ -682,6 +682,8 @@
         {
             "name": "Puente-Colgante-Bizkaia",
             "type": "mobility-database",
+            "skip": true,
+            "skip-reason": "Feed expired",
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://data.ctb.eus/en/dataset/horarios-puente-colgante"
