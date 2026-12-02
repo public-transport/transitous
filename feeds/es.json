@@ -1541,16 +1541,13 @@
         {
             "name": "EMT-Madrid",
             "type": "mobility-database",
-            "mdb-id": "mdb-793",
-            "skip": true,
-            "skip-reason": "Huge number of duplicated trips"
+            "mdb-id": "mdb-793"
         },
         {
             "name": "Metro-de-Madrid",
             "type": "mobility-database",
             "mdb-id": "mdb-794",
-            "skip": true,
-            "skip-reason": "Feed expired"
+            "extend-calendar": true
         },
         {
             "name": "EMT-Valencia",
