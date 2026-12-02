@@ -140,7 +140,7 @@ def http_source_attribution(source: HttpSource | FtpSource, source_id: str, regi
                             attribution["file-licenses"] = {}
 
                             for license in licensestxt:
-                                if license["licensed_table_name"] == "":
+                                if not license.get("licensed_table_name"):
                                     if "license_spdx_id" in license and license["license_spdx_id"]:
                                         attribution["spdx_license_identifier"] = license["license_spdx_id"]
                                     if "custom_license_url" in license and license["custom_license_url"]:
