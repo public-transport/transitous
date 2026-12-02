@@ -25,8 +25,7 @@
             "name": "MTA-raillink",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-dq-mtamaryland~raillink~rt",
-            "skip": true,
-            "skip-reason": "api-key is missing"
+            "url-override": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-dq-mtamaryland~raillink~rt&feed_type=trip"
         },
         {
             "name": "MTA-commuterbus",
@@ -49,8 +48,7 @@
             "name": "MTA-subwaylink",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-dq-mtamaryland~subwaylink~rt",
-            "skip": true,
-            "skip-reason": "api-key is missing"
+            "url-override": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-dq-mtamaryland~subwaylink~rt&feed_type=trip"
         },
         {
             "name": "MTA-bus",
