@@ -3,6 +3,10 @@
         {
             "name": "Marcus Lundblad",
             "github": "mlundblad"
+        },
+        {
+            "name": "Scarce Koi",
+            "github": "scarcekoi"
         }
     ],
     "sources": [
@@ -16,6 +20,18 @@
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-dnh-marta~rt",
             "use-feed-proxy": true
+        },
+        {
+            "name": "MARTA-Bus-Positions",
+            "type": "url",
+            "url": "https://gtfs-rt.itsmarta.com/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb",
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "MARTA-Bus-Trip-Updates",
+            "type": "url",
+            "url": "https://gtfs-rt.itsmarta.com/TMGTFSRealTimeWebService/tripupdate/tripupdates.pb",
+            "spec": "gtfs-rt"
         }
     ]
 }
