@@ -198,6 +198,15 @@
             }
         },
         {
+            "name": "faehreneuburg",
+            "type": "http",
+            "url": "https://gy-mate.hu/gtfs/gtfs_de_faehreneuburg.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/gy-mate/gtfs-feeds/blob/f6be8f491c9204bc4d0e678e0a1723c0acb7f97d/license.txt"
+            }
+        },
+        {
             "name": "RegioRadStuttgart",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-regioradstuttgart~stuttgart~gbfs"
