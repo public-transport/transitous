@@ -132,7 +132,7 @@ server {
     # pass a longer upstream max-age to the public server (>= its proxy_cache_valid 200 80s); not sent for errors
     add_header X-Accel-Expires $gbfs_upstream_ttl;
 
-    limit_req zone=feed-proxy-upstream-gbfs-quota burst=90;
+    limit_req zone=feed-proxy-upstream-gbfs-quota burst=135;
 
     location / {
         set $feed_upstream "{{ item.value.url | urlsplit('scheme') }}://{{ item.value.url | urlsplit('hostname') }}";
