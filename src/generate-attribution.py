@@ -297,7 +297,7 @@ if __name__ == "__main__":
             for source in resolved_sources:
                 match source:
                     case UrlSource():
-                        if source.spec == "gtfs-rt":
+                        if source.spec == "gtfs-rt" or source.spec == "siri":
                             if source_id not in attributions:
                                 print(f"Warning: Stray gtfs-rt source for {source_id} without a (locally available) static timetable")
                                 continue
