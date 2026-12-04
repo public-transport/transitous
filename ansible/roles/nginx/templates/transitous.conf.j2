@@ -42,8 +42,8 @@ server {
     # Override TLS settings from included file
     ssl_protocols TLSv1.2 TLSv1.3;
 
-    ssl_ecdh_curve X25519:prime256v1:secp384r1;
-    ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-CHACHA20-POLY1305;
+    ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1:secp384r1;
+    ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305;
     ssl_prefer_server_ciphers off;
 
     # see also ssl_session_ticket_key alternative to stateful session cache
@@ -75,9 +75,14 @@ server {
         return 403 "Generic user-agent headers are not allowed, please set your own. Please review the usage policy: https://transitous.org/api/";
     }
 
+    if ($http_user_agent ~* "(DB Hafas|Mixroutes|Linienblick|lostfoundations.org|s7-info.de|D6PNV-991|ipad-dashboard-privat|abfahrt-dashboard|toyu-provider)") {
+         return 403 "Please review the usage policy: https://transitous.org/api/. Make sure to include contact information and link to the source code.";
+    }
+
     # IP-addresses that have ignored usage policy, should be blocked and shown an according message
     # deny <ip-address>
     deny 208.113.190.160;  # distanzechilometriche.net/2.0
+    deny 185.26.241.158;   # https://busdeparture.co.uk
 
     # For certbot
     location ^~ /.well-known/acme-challenge/ {
@@ -94,7 +99,7 @@ server {
 
     # Proxy and cache tiles
     location /tiles/ {
-        proxy_pass http://10.11.1.3:8080/tiles/; #TODO revert when failovers upgraded
+        proxy_pass http://{{ item.vhost }}-backend/tiles/;
 
         limit_req zone=api_harmless burst=200 delay=50;
 

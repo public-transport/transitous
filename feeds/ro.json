@@ -23,15 +23,23 @@
             "name": "railway",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://rt.gtfs.baguette.pirnet.si/gtfs-rt/cfr-ro/trip_updates.pb"
+            "url": "https://rt.gtfs.baguette.pirnet.si/gtfs-rt/cfr-ro/trip_updates.pb",
+            "use-feed-proxy": true
+        },
+        {
+            "name": "railway",
+            "type": "url",
+            "spec": "siri",
+            "url": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBiYytNajN2blFXVnlIdEhJcU9CdXpocGRtcXhic2M5OU1sSFUwZlpwQmxZClNhWFZBbTlSWlZuKytmNU1iUzV3TnpXelFXMWxXN3RSNEc2N29pbHdvd1EKLS0tIDE4QTJIWUs4RHNOM3JkdC9iZUN6TWxWY3JUTE5KSkkxYzZjdDh1Mjg0aVkKNANeY+FQniSLFit+s1GGIuqhJ/kRuaQn87KdL4/qI3ZP8H9XCMIuhnkXzn0EwbAkXlzeIHRn2428NkWU7HiPkqD9O/DQXReMUhtDH3bTC9bIUPVpkYiam+iqxYczh1HNFA==",
+            "use-feed-proxy": true
         },
         {
             "name": "Alba-Iulia-Velocity",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-alba~iulia~velocity~gbfs",
+            "type": "mobility-database",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "mdb-id": "gbfs-nextbike_ai"
         },
         {
             "name": "Brasov",
@@ -72,11 +80,11 @@
         },
         {
             "name": "Slobozia-Bike-City",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-buzau~velocity~gbfs",
+            "type": "mobility-database",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "mdb-id": "gbfs-nextbike_bv"
         },
         {
             "name": "Cluj-Napoca",
@@ -127,8 +135,8 @@
         },
         {
             "name": "Dej-Velo-City",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dej~velo~city~gbfs"
+            "type": "mobility-database",
+            "mdb-id": "gbfs-dej_bikecity"
         },
         {
             "name": "Galati-Transurb",
@@ -165,8 +173,8 @@
         },
         {
             "name": "Hunedoara-public-bike-system",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-hunedoara~gbfs"
+            "type": "mobility-database",
+            "mdb-id": "gbfs-hunedoara"
         },
         {
             "name": "Iași",
@@ -193,8 +201,8 @@
         },
         {
             "name": "Moinesti-public-bike-system",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-moinesti~gbfs"
+            "type": "mobility-database",
+            "mdb-id": "gbfs-moinesti"
         },
         {
             "name": "Oradea",
@@ -208,8 +216,8 @@
         },
         {
             "name": "Sântana-Velo",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-velo~sântana~gbfs"
+            "type": "mobility-database",
+            "mdb-id": "gbfs-santana_bikecity"
         },
         {
             "name": "Sibiu-BikeCity",
@@ -224,24 +232,24 @@
         },
         {
             "name": "Slatina-Velo-City",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-slatina~velo~city~ro~gbfs",
+            "type": "mobility-database",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "mdb-id": "gbfs-nextbike_rv"
         },
         {
             "name": "Slobozia-Bike-City",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-slobozia~bike~city~gbfs"
+            "type": "mobility-database",
+            "mdb-id": "gbfs-nextbike_rw"
         },
         {
             "name": "Topoloveni-Bike",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-topoloveni~bike~gbfs",
+            "type": "mobility-database",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "mdb-id": "gbfs-nextbike_rt"
         },
         {
             "name": "Transbus-Buzău",
@@ -349,6 +357,11 @@
             "mdb-id": "mdb-3598"
         },
         {
+            "name": "Transport-Public-Focșani",
+            "type": "mobility-database",
+            "mdb-id": "mdb-3599"
+        },
+        {
             "name": "Transport-Urban-Reșița",
             "type": "mobility-database",
             "mdb-id": "mdb-3600"
@@ -367,6 +380,21 @@
             "name": "Urbana-Odorheiu-Secuiesc",
             "type": "mobility-database",
             "mdb-id": "mdb-3603"
+        },
+        {
+            "name": "BikeCity-Campia-Turzii",
+            "type": "mobility-database",
+            "mdb-id": "gbfs-nextbike_rc"
+        },
+        {
+            "name": "Sibiu-BikeCity-gbfs-sibiu-bikecity",
+            "type": "mobility-database",
+            "mdb-id": "gbfs-sibiu_bikecity"
+        },
+        {
+            "name": "Targu-Mures",
+            "type": "mobility-database",
+            "mdb-id": "gbfs-targumures"
         }
     ]
 }

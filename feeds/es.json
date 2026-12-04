@@ -175,6 +175,8 @@
             "name": "Autobuses-Samar",
             "type": "mobility-database",
             "fix": true,
+            "skip": true,
+            "skip-reason": "Feed expired",
             "http-options": {
                 "fetch-interval-days": 1,
                 "headers": {
@@ -436,8 +438,6 @@
                     "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
                 }
             },
-            "skip": true,
-            "skip-reason": "Feed expired",
             "mdb-id": "mdb-2713"
         },
         {
@@ -482,6 +482,8 @@
             "name": "Autobús-urbano-de-Huesca",
             "type": "mobility-database",
             "fix": true,
+            "skip": true,
+            "skip-reason": "Feed expired",
             "http-options": {
                 "fetch-interval-days": 1,
                 "headers": {
@@ -682,6 +684,8 @@
         {
             "name": "Puente-Colgante-Bizkaia",
             "type": "mobility-database",
+            "skip": true,
+            "skip-reason": "Feed expired",
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://data.ctb.eus/en/dataset/horarios-puente-colgante"
@@ -1287,6 +1291,8 @@
             "name": "Transbordador-Puente-Bizkaia",
             "type": "mobility-database",
             "fix": true,
+            "skip": true,
+            "skip-reason": "Feed expired",
             "http-options": {
                 "fetch-interval-days": 1,
                 "headers": {
@@ -1752,9 +1758,7 @@
                 "headers": {
                     "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
                 }
-            },
-            "skip": true,
-            "skip-reason": "expired"
+            }
         },
         {
             "name": "Costa-Coaches",
@@ -1870,17 +1874,15 @@
             "skip-reason": "Invalid GTFS"
         },
         {
-            "name": "Albarracín-Movilidad",
-            "type": "mobility-database",
-            "mdb-id": "mdb-2807",
+            "name": "Autobuses-del-Área-de-la-Serranía-de-Albarracín-con-Teruel-(C10)",
+            "type": "http",
+            "url": "https://nap.transportes.gob.es/api/Fichero/download/1913",
             "http-options": {
                 "fetch-interval-days": 1,
                 "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
+                    "ApiKey": "716dfb77-a51b-49a9-aadf-6aff45b798e4"
                 }
-            },
-            "skip": true,
-            "skip-reason": "Internal server error"
+            }
         },
         {
             "name": "La-Veloz-SA",
@@ -1986,6 +1988,28 @@
             "name": "Bizi-Zaragoza",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-bizi~zaragoza~gbfs"
+        },
+        {
+            "name": "Transportes-Urbanos-de-Linares",
+            "type": "http",
+            "url": "https://nap.transportes.gob.es/api/Fichero/download/2427",
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "ApiKey": "716dfb77-a51b-49a9-aadf-6aff45b798e4"
+                }
+            }
+        },
+        {
+            "name": "Autobús-urbano-de-Vic",
+            "type": "http",
+            "url": "https://nap.transportes.gob.es/api/Fichero/download/2162",
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "ApiKey": "716dfb77-a51b-49a9-aadf-6aff45b798e4"
+                }
+            }
         }
     ]
 }

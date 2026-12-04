@@ -300,6 +300,9 @@ Option Name            | Description
 `http-options`         | Dictionary of HTTP-related options
 `drop-shapes`          | Remove route shapes, use if the shapes are mostly wrong
 `drop-agency-names`    | Removes a list of agencies. Can be used to avoid duplicates if the agency provides its own feed.
+`keep-agency-names`    | Keeps only the listed agencies and removes all others.
+`drop-too-fast-trips`  | Removes trips with unrealistically high speeds between stops, default is `true`.
+`keep-additional-fields` | Keep non-standard fields and files in the GTFS feed when preprocessing with `gtfsclean`, default is `true`.
 `url-override`         | Use a different url instead of the one in Transitland / Mobility Database, or use a custom mirror. For more details, see the section on caches.
 `display-name-options` | Specify which strings identifying a vehicle should be displayed to the user
 `script`               | A Lua script applied by MOTIS to GTFS data during import, see [the MOTIS documentation](https://github.com/motis-project/motis/blob/master/docs/scripting.md) for details.
@@ -307,6 +310,21 @@ Option Name            | Description
 `enable-crowd-sourced-realtime` | Whether users should be able to submit gps positions for trips from this source.
 `extend-calendar`      | Extend the calendar beyond the specified end date, although the feed is expired, default is `false`. Only works for feeds that use `calendar.txt`.
 `function`             | Name of a python function that injects short lived tokens, resolves urls or similar. The function is loaded from `src/region_helpers.py`
+
+!!! note "When option changes take effect"
+    Some options are applied when the feed is downloaded and preprocessed, others when MOTIS imports the data.
+
+    - **Applied at download time:** `fix`, `fix-csv-quotes`, `drop-shapes`, `drop-agency-names`,
+      `keep-agency-names`, `drop-too-fast-trips`, `keep-additional-fields`, `display-name-options` and `use-gtfsclean`.
+      A feed is only preprocessed again when a new version is published (based on the server's
+      `Last-Modified` header or the file content). **Changing one of these options does not take effect until
+      the feed itself changes upstream.**
+    - **Applied at import time:** `script`, `extend-calendar`, licensing and realtime options. These take
+      effect with the next nightly import.
+
+    Adding or removing a source also takes effect with the next import. Keep this in mind when one change depends
+    on another feed being re-filtered (e.g. removing a feed and dropping `drop-agency-names` from another one):
+    the two changes may go live on different days.
 
 #### License Options
 

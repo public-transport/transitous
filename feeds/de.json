@@ -61,7 +61,13 @@
                 "Nachtverkehr",
                 "Nachtverkehr Ausstieg",
                 "Tram CTS-Strasbourg",
-                "SNCF"
+                "SNCF",
+                "Bus Binder & Wolf",
+                "Bus Sonstige / Private",
+                "Stadtverkehr Pforzheim",
+                "PKP Intercity",
+                "CD",
+                "MZK Boleslawiec"
             ],
             "http-options": {
                 "fetch-interval-days": 2
@@ -92,14 +98,25 @@
             "use-feed-proxy": false
         },
         {
-            "name": "DELFI",
+            "name": "extra-realtime",
+            "type": "http",
+            "url": "https://mirror.traines.eu/german-delfi-gtfs/delfi-gtfs-extended-zhv-evaNr-stops-only.zip",
+            "license": {
+                "url": "https://mirror.traines.eu/german-delfi-gtfs/LICENSE.txt"
+            },
+            "use-gtfsclean": false,
+            "extend-calendar": true
+        },
+        {
+            "name": "extra-realtime",
             "type": "url",
             "spec": "siri",
-            "url": "http://2a00-12d8-700e-0-9a12-3eb4-e927-3d9a.has-a.name/feed/siri/feed.xml",
+            "url": "http://gtfs.spline.de/siri/db-fv/estimated-timetable.xml",
             "license": {
-                "spdx-identifier": "CC-BY-4.0",
-                "url": "http://[2a00:12d8:700e:0:9a12:3eb4:e927:3d9a]/feed/LICENSE.txt"
+                "url": "https://bahnvorhersage.de/en/open-data/open-boards",
+                "attribution-text": "Contains data from the DB OpenBoards API. Commercial use requires written permission from DB"
             },
+            "source-code": "https://gitlab.spline.de/spline/transitous/db-openboards-siri",
             "use-feed-proxy": false
         },
         {
@@ -178,6 +195,15 @@
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://mobilithek.info/offers/832218391386144768"
+            }
+        },
+        {
+            "name": "faehreneuburg",
+            "type": "http",
+            "url": "https://gy-mate.hu/gtfs/gtfs_de_faehreneuburg.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/gy-mate/gtfs-feeds/blob/f6be8f491c9204bc4d0e678e0a1723c0acb7f97d/license.txt"
             }
         },
         {
@@ -592,7 +618,9 @@
             "license": {
                 "spdx-identifier": "CC0-1.0",
                 "url": "https://github.com/kompottokar/pollo/blob/main/LICENSE"
-            }
+            },
+            "skip": true,
+            "skip-reason": "Feed expired"
         },
         {
             "name": "westbike",

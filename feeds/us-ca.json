@@ -343,6 +343,17 @@
             "spec": "gtfs-rt",
             "type": "url",
             "url": "https://avl.yctd.org/RealTime/GTFS_ServiceAlerts.pb"
+        },
+        {
+            "name": "ReddingRaba",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9r0-redding~ca~us"
+        },
+        {
+            "name": "ReddingRaba",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9r0-redding~ca~us~rt",
+            "url-override": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-9r0-redding~ca~us~rt&feed_type=trip"
         }
     ]
 }

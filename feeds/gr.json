@@ -13,9 +13,11 @@
         {
             "name": "Athens-Bus",
             "type": "http",
-            "url": "https://data.gov.gr/dataset/fb049bb1-aea6-4443-95fa-8b941dd6a057/resource/119db488-16ea-4c76-b560-41c472872390/download/osy_gtfs.zip",
+            "url": "https://data.gov.gr/api/3/action/package_show?id=dromologia-odikon-sygkoinonion-leoforeia-trolei",
+            "function": "data_gov_gr_latest_resource",
             "license": {
-                "spdx-identifier": "CC-BY-4.0"
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://data.gov.gr/dataset/dromologia-odikon-sygkoinonion-leoforeia-trolei"
             },
             "fix": true,
             "extend-calendar": true

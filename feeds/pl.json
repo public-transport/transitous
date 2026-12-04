@@ -23,33 +23,6 @@
     ],
     "sources": [
         {
-            "name": "PKP-Intercity",
-            "type": "http",
-            "url": "https://gtfs.kasznia.net/static/pkp-ic.zip",
-            "script": "pl-PKP-Intercity.lua",
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            }
-        },
-        {
-            "name": "PKP-Intercity",
-            "type": "url",
-            "spec": "gtfs-rt",
-            "url": "https://gtfs.kasznia.net/rt/pkpicshim.pb",
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            },
-            "use-feed-proxy": true
-        },
-        {
-            "name": "PKP-Intercity-Germany",
-            "type": "http",
-            "url": "https://kasmar00.github.io/gtfs-pkp-de/latest.zip",
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            }
-        },
-        {
             "name": "Polish-Trains",
             "type": "http",
             "spec": "gtfs",
@@ -57,9 +30,6 @@
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             },
-            "drop-agency-names": [
-                "PKP Intercity"
-            ],
             "script": "pl-polish-trains.lua",
             "fix": true
         },
@@ -1193,7 +1163,8 @@
             "url-override": "https://api.zbiorkom.live/api6-open/pila/gtfs/default",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Piła",
@@ -1527,10 +1498,21 @@
             "name": "Czosnów",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/czosnow/gtfs.zip",
+            "url": "https://files.girlc.at/gtfs/czosnow.zip",
+            "url-override": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/CZOSNOW",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            }
+        },
+        {
+            "name": "Czosnów",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfsRealtime/CZOSNOW/tripUpdates,serviceAlerts",
             "license": {
                 "spdx-identifier": "MIT"
-            }
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Oborniki-Śląskie",
@@ -1984,7 +1966,11 @@
         {
             "name": "Manikar-Stronie-Slaskie",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/manikar/manikar.zip"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/manikar/manikar.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-NC-SA-4.0",
+                "url": "https://hoermalmeister.github.io/gtfs-rehost/manikar/LICENSE.txt"
+            }
         },
         {
             "name": "Bytów",
@@ -2470,6 +2456,83 @@
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
+        },
+        {
+            "name": "Zakopane",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfs/default",
+            "license": {
+                "spdx-identifier": "MIT"
+            }
+        },
+        {
+            "name": "Zakopane",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Polskie-Koleje-Linowe",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfs/PKL",
+            "license": {
+                "spdx-identifier": "MIT"
+            }
+        },
+        {
+            "name": "Polskie-Koleje-Linowe",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfsRealtime/PKL/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "POLSCA-Baltic-Ferries",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://mkuran.pl/gtfs/polsca_ferries.zip",
+            "url-override": "https://api.zbiorkom.live/api6-open/polsca/gtfs/default",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
+            }
+        },
+        {
+            "name": "POLSCA-Baltic-Ferries",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/polsca/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Polinka",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/PWR",
+            "license": {
+                "spdx-identifier": "MIT"
+            }
+        },
+        {
+            "name": "Polinka",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfsRealtime/PWR/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         }
     ]
 }
