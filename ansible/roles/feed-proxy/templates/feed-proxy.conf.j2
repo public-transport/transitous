@@ -18,6 +18,18 @@ limit_req_zone $feed_region zone=feed-proxy-upstream-gbfs-quota:10m rate=9r/s;
 limit_req_status 429;
 
 
+# Upstream max-age, only if it is at least the public servers' proxy_cache_valid 200
+# (40s for /feed/, 80s for gbfs). Otherwise empty, and that minimum applies.
+map $upstream_http_cache_control $feed_upstream_ttl {
+    default "";
+    "~*max-age=0*([4-9]\d|[1-9]\d{2,})\b" $1;
+}
+map $upstream_http_cache_control $gbfs_upstream_ttl {
+    default "";
+    "~*max-age=0*([89]\d|[1-9]\d{2,})\b" $1;
+}
+
+
 # crazy hack because nginx doesn't support escaping $
 geo $dollar {
     default "$";
@@ -52,6 +64,9 @@ server {
     proxy_cache_valid      400 401 403 404 429 500 502 503 504 200s;
     proxy_ignore_client_abort on;
     proxy_cache_use_stale  updating;
+
+    # pass a longer upstream max-age to the public server (>= its proxy_cache_valid 200 40s); not sent for errors
+    add_header X-Accel-Expires $feed_upstream_ttl;
 
     limit_req zone=feed-proxy-upstream-quota burst=15 delay=4;
 
@@ -121,6 +136,9 @@ server {
     proxy_ignore_client_abort on;
     proxy_cache_use_stale  updating;
 
+    # pass a longer upstream max-age to the public server (>= its proxy_cache_valid 200 80s); not sent for errors
+    add_header X-Accel-Expires $gbfs_upstream_ttl;
+
     limit_req zone=feed-proxy-upstream-gbfs-quota burst=90;
 
     location / {
@@ -164,12 +182,12 @@ server {
     proxy_cache_key   "$request_uri";
     proxy_buffering on;
     proxy_ignore_headers Set-Cookie;
-    proxy_ignore_headers X-Accel-Expires;
     proxy_ignore_headers Expires;
     proxy_ignore_headers Cache-Control;
     proxy_http_version 1.1;
     proxy_cache_revalidate on;
     if_modified_since before;
+    # proxy_cache_valid 200 is the minimum TTL; a longer upstream max-age arrives via X-Accel-Expires from the inner server
     proxy_cache_valid      200 40s;
     proxy_ignore_client_abort on;
     proxy_cache_use_stale  error timeout invalid_header updating
@@ -213,12 +231,12 @@ server {
     proxy_cache_key   "{{ item.value.url | urlsplit('hostname') }}$request_uri";
     proxy_buffering on;
     proxy_ignore_headers Set-Cookie;
-    proxy_ignore_headers X-Accel-Expires;
     proxy_ignore_headers Expires;
     proxy_ignore_headers Cache-Control;
     proxy_http_version 1.1;
     proxy_cache_revalidate on;
     if_modified_since before;
+    # proxy_cache_valid 200 is the minimum TTL; a longer upstream max-age arrives via X-Accel-Expires from the inner server
     proxy_cache_valid      200 80s;
     proxy_cache_valid      301 302 307 308 200s;
     proxy_ignore_client_abort on;
