@@ -631,12 +631,12 @@
             "name": "LimeWuppertal",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-lime~wuppertal~gbfs"
-        }
+        },
         {
             "name": "DottAachen",
             "type": "url",
             "spec": "gbfs",
             "url": "https://gbfs.api.ridedott.com/public/v2/aachen/gbfs.json"
-        }
+        },
     ]
 }
