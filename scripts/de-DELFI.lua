@@ -89,6 +89,14 @@ function process_route(route)
         route:set_short_name("SkyTrain")
         trip:set_route_type(405) --monorail under extended GTFS route types
     end
+    -- Change Dortmund H-Bahn to route_type 405
+    if agency_name == 'Dortmunder Stadtwerke Hochbahn' then
+      route:set_route_type(405)
+    end
+    -- Change Wuppertaler Schwebebahn to route_type
+    if agency_name == 'Schwebebahn' and route_name == '60' then
+      route:set_route_type(405)
+      end
 	-- remove spaces from route name for matching
 	route_name = route_name:gsub("%s+", "")
 	local original_route_color = route:get_color()
