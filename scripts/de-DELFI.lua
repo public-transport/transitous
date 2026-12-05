@@ -96,7 +96,7 @@ function process_route(route)
     -- Change Wuppertaler Schwebebahn to route_type
     if agency_name == 'Schwebebahn' and route_name == '60' then
       route:set_route_type(405)
-      end
+    end
 	-- remove spaces from route name for matching
 	route_name = route_name:gsub("%s+", "")
 	local original_route_color = route:get_color()
