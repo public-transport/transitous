@@ -2601,7 +2601,7 @@ local colors = {
         ["161"] = { color = 0x3e9eab, text_color = 0xffffff },
     },
     ["KVG Tram"] = {
-        ["1"] = { color = 0xe30513, text_color = 0xffffff },
+        ["1"] = { color = 0x009640, text_color = 0xffffff },
         ["2"] = { color = 0x0069b4, text_color = 0xffffff },
         ["3"] = { color = 0x94c11e, text_color = 0xffffff },
         ["4"] = { color = 0xf08100, text_color = 0xffffff },
