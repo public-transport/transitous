@@ -124,6 +124,7 @@
             "type": "http",
             "url": "https://www.vbb.de/vbbgtfs",
             "fix": true,
+            "script": "de-VBN.lua",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
