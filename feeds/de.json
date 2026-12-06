@@ -207,6 +207,14 @@
             }
         },
         {
+            "name": "sommerbergbahn-wildbad",
+            "type": "http",
+            "url": "http://raw.githubusercontent.com/wittighausen/gtfs-stuff/main/gtfs_sommerbergbahn_wildbad.zip",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            }
+        },
+        {
             "name": "RegioRadStuttgart",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-regioradstuttgart~stuttgart~gbfs"
