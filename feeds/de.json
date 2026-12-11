@@ -124,6 +124,7 @@
             "type": "http",
             "url": "https://www.vbb.de/vbbgtfs",
             "fix": true,
+            "script": "de-VBB-VBN.lua",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -152,7 +153,7 @@
                 "metronom Eisenbahngesellschaft mbH",
                 "NordWestBahn"
             ],
-            "script": "de-VBN.lua",
+            "script": "de-VBB-VBN.lua",
             "http-options": {
                 "fetch-interval-days": 1
             },
