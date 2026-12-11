@@ -406,9 +406,6 @@ class Fetcher:
             subprocess.check_call(["./src/fix-csv-quotes.py", temp_file])
 
         if source.use_gtfsclean and source.spec == "gtfs":
-            print(f"Postprocessing {source.name} with gtfsclean…")
-            sys.stdout.flush()
-
             command = ["gtfsclean", str(temp_file),
                     "--fix-zip",
                     "--check-null-coords",
@@ -523,6 +520,8 @@ class Fetcher:
                 continue
 
             # Something new was downloaded or the data was previously not processed
+            print(f"Postprocessing {region_name}-{source.name} with gtfsclean…")
+            sys.stdout.flush()
 
             try:
                 self.postprocess(source, download_path, output_path)
