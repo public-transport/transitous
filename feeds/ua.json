@@ -32,6 +32,11 @@
             "url": "https://jbb.ghsq.de/gtfs/ua-ukrzaliznytsya.gtfs.zip"
         },
         {
+            "name": "lviv-suburban-rail",
+            "type": "http",
+            "url": "https://api.lad.lviv.ua/rail/gtfs.zip"
+        },
+        {
             "name": "stryi",
             "type": "mobility-database",
             "fix": true,
