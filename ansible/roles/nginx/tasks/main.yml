@@ -93,6 +93,11 @@
     src: error403.html
     dest: /var/www/html/error403.html
 
+- name: Install 429 error page
+  copy:
+    src: error429.html
+    dest: /var/www/html/error429.html
+
 - name: Install robots.txt
   copy:
     src: robots.txt

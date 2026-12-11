@@ -21,6 +21,13 @@ upstream {{ item.vhost }}-backend {
 {% for backend in item.backends %}
     server {{ backend.address }} fail_timeout=3s max_fails=10 {{ backend.options }}; # only mark a server down if many requests fail (due to error, timeout, denied or invalid_header), and try to recover quickly
 {% endfor %}
+
+    # Idle connections to the backends kept open per worker process.
+    # Must come after the balancing method (least_conn).
+    # Needs proxy_http_version 1.1 and an empty Connection header in the server block.
+    keepalive 32;
+    # Close idle backend connections after 10s
+    keepalive_timeout 10s;
 }
 
 map "$http_user_agent:$http_accept_language:$http_accept" $no_ua_no_browser {
@@ -67,6 +74,12 @@ server {
         allow all;
     }
 
+    error_page 429 /error429.html;
+    location = /error429.html {
+        root /var/www/html/;
+        internal;
+    }
+
     if ($no_ua_no_browser = "1") {
         return 403 "Empty user-agent header is not allowed. Please review the usage policy: https://transitous.org/api/";
     }
@@ -96,6 +109,9 @@ server {
 
     proxy_ssl_server_name on;
     proxy_pass_header Server;
+
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
 
     # Proxy and cache tiles
     location /tiles/ {
@@ -140,6 +156,8 @@ server {
         proxy_pass http://{{ item.vhost }}-backend$uri?$args;
 
         limit_req zone=api_client burst=20 delay=10;
+        limit_req zone=api_client_unidentified burst=20 delay=10;
+        limit_req zone=api_ip_quota burst=100 nodelay;
         limit_req zone=api burst=20 delay=10;
         limit_conn api_ip_conn 3;
         limit_conn api_ip_ua_conn 1;
@@ -155,6 +173,8 @@ server {
         proxy_pass http://{{ item.vhost }}-backend$uri?$args;
 
         limit_req zone=api_client burst=20 delay=10;
+        limit_req zone=api_client_unidentified burst=20 delay=10;
+        limit_req zone=api_ip_quota burst=100 nodelay;
         limit_req zone=api_ip burst=20 delay=10;
         limit_conn api_ip_conn 10;
         limit_conn api_ip_ua_conn 3;
