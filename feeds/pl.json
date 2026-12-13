@@ -1541,7 +1541,9 @@
             "url": "https://feed.gtfs.cc/biskupiec/gtfs.zip",
             "license": {
                 "spdx-identifier": "MIT"
-            }
+            },
+            "skip" :true,
+            "skip-reason": "Feed expired"
         },
         {
             "name": "Ornontowice",
@@ -1979,7 +1981,8 @@
             "url": "https://files.girlc.at/gtfs/bytow.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Miastkowo",
