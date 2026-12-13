@@ -106,13 +106,20 @@
         {
             "name": "PKS-Jarosław",
             "type": "http",
-            "url": "https://github.com/rozkladnik/gtfs-pks-jaroslaw/releases/latest/download/gtfs.zip",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/jaroslaw/pksjaroslaw",
             "license": {
-                "spdx-identifier": "CC-BY-4.0"
+                 "spdx-identifier": "MIT"
             },
-            "fix": true,
-            "skip": true,
-            "skip-reason": "Expired feed, see https://github.com/rozkladnik/gtfs-pks-jaroslaw/issues/1"
+            "fix": true
+        },
+        {
+            "name": "PKS-Jarosław",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/jaroslaw/pksjaroslaw",
+            "license": {
+                "spdx-identifier": "MIT"
+            }
         },
         {
             "name": "Świnoujście",
@@ -1150,10 +1157,20 @@
             "name": "PKS-Nova",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://files.girlc.at/gtfs/pks_nova.zip",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/pksnova/pksnova",
             "license": {
-                "spdx-identifier": "CC0-1.0"
+                "spdx-identifier": "MIT"
             }
+        },
+        {
+            "name": "PKS-Nova",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/pksnova/pksnova",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Piła",
@@ -1541,7 +1558,9 @@
             "url": "https://feed.gtfs.cc/biskupiec/gtfs.zip",
             "license": {
                 "spdx-identifier": "MIT"
-            }
+            },
+            "skip" :true,
+            "skip-reason": "Feed expired"
         },
         {
             "name": "Ornontowice",
@@ -1979,7 +1998,8 @@
             "url": "https://files.girlc.at/gtfs/bytow.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Miastkowo",
@@ -1997,7 +2017,8 @@
             "url": "https://files.girlc.at/gtfs/mlawa.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Powiat-Nowodworski",
@@ -2529,6 +2550,25 @@
             "type": "url",
             "spec": "gtfs-rt",
             "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfsRealtime/PWR/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Radomsko",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://api.zbiorkom.live/api6-open/radomsko/gtfs/default",
+            "license": {
+                "spdx-identifier": "MIT"
+            }
+        },
+        {
+            "name": "Radomsko",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/radomsko/gtfsRealtime/default/tripUpdates,serviceAlerts",
             "license": {
                 "spdx-identifier": "MIT"
             },
