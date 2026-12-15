@@ -1,0 +1,19 @@
+{
+  "maintainers": [
+    {
+      "name": "Shubham Mane",
+      "github": "ShubhamMane45"
+    }
+  ],
+  "sources": [
+    {
+      "name": "in-mh-solapur-smt",
+      "type": "http",
+      "url": "https://github.com/ShubhamMane45/solapur_smt_gtfs/raw/refs/heads/main/solapur_smt_gtfs.zip",
+      "license": {
+        "spdx-identifier": "CC-BY-4.0",
+        "url": "https://github.com/ShubhamMane45/solapur_smt_gtfs/blob/refs/heads/main/LICENSE"
+      }
+    }
+  ]
+}
