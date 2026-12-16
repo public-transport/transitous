@@ -85,6 +85,23 @@
             "name": "Gainesville-RTS",
             "type": "http",
             "url": "https://go-rts.com/wp-content/uploads/2026/08/RTSGTFS_Fall2026-1.zip"
+        },
+        {
+            "name": "starmetro",
+            "type": "mobility-database",
+            "mdb-id": "mdb-3736"
+        },
+        {
+            "name": "starmetro",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "http://167.75.254.5/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb"
+        },
+        {
+            "name": "starmetro",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "http://167.75.254.5/TMGTFSRealTimeWebService/Alert/Alerts.pb"
         }
     ]
 }
