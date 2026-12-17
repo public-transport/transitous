@@ -14,7 +14,9 @@
         {
             "name": "RIPTA",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-ripta~rt"
+            "transitland-atlas-id": "f-ripta~rt",
+            "skip": true,
+            "skip-reason": "api-key not set"
         }
     ]
 }
