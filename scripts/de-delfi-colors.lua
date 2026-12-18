@@ -4409,9 +4409,6 @@ local colors = {
         ["7266"] = { color = 0xc6920b, text_color = 0xffffff },
         ["R33"] = { color = 0x00aeef, text_color = 0xffffff },
     },
-    ["Privatunternehmer-Bus (VVS"] = {
-        ["367"] = { color = 0xe3000a, text_color = 0xffffff },
-    },
     ["Privatunternehmer-Bus (VVS)"] = {
         ["101"] = { color = 0xef4d9b, text_color = 0xffffff },
         ["102"] = { color = 0xded021, text_color = 0x000000 },
@@ -4566,6 +4563,7 @@ local colors = {
         ["365"] = { color = 0xe3000a, text_color = 0xffffff },
         ["365A"] = { color = 0xe3000a, text_color = 0xffffff },
         ["366"] = { color = 0xe3000a, text_color = 0xffffff },
+        ["367"] = { color = 0xe3000a, text_color = 0xffffff },
         ["367A"] = { color = 0xe3000a, text_color = 0xffffff },
         ["368"] = { color = 0xe3000a, text_color = 0xffffff },
         ["368A"] = { color = 0xe3000a, text_color = 0xffffff },
