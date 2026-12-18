@@ -191,6 +191,15 @@
                 "spdx-identifier": "ODbL-1.0",
                 "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
             }
+        },
+        {
+            "name": "Unir-AMP",
+            "type": "http",
+            "url": "https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
+            }
         }
     ]
 }
