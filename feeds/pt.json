@@ -200,6 +200,15 @@
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
             }
+        },
+        {
+            "name": "Flaviamobil",
+            "type": "http",
+            "url": "https://bquelhas.github.io/brutemaps-data/gtfs/flaviamobil/flaviamobil.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
+            }
         }
     ]
 }
