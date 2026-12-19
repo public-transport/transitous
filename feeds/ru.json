@@ -1,5 +1,10 @@
 {
-    "maintainers": [],
+    "maintainers": [
+        {
+            "name": "rangelovd",
+            "github": "rangelovd"
+        }
+    ],
     "sources": [
         {
             "name": "Петербургский-метрополитен---Petersburg-Metro",
@@ -16,6 +21,116 @@
             "mdb-id": "mdb-3226",
             "extend-calendar": true,
             "fix": true
+        },
+        {
+            "name": "Bustime-RU-Astrakhan",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_astrakhan_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Barnaul",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_barnaul_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Chita",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_chita_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Irkutsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_irkutsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Kaliningrad",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_kaliningrad_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Kamchatka",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_kamchatka_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Kirov",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_kirov_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Krasnoyarsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_krasnoyarsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Moscow",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_moscow_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Novokuznetsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_novokuznetsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Novosibirsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_novosibirsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Omsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_omsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Sakhalin",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_sakhalin_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Samara",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_samara_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Saratov",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_saratov_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Simferopol",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_simferopol_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Tomsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_tomsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Ulyanovsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_ulyanovsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Vladivostok",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_vladivostok_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Volgograd",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_volgograd_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Yakutsk",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_yakutsk_gtfs.zip"
+        },
+        {
+            "name": "Bustime-RU-Yekaterinburg",
+            "type": "http",
+            "url": "https://github.com/rangelovd/bustime-gtfs/releases/latest/download/bustime_ru_yekaterinburg_gtfs.zip"
         }
     ]
 }
