@@ -1,8 +1,7 @@
 ---
-title: "Privacy"
+title: "Imprint/Privacy"
 omit_header_text: true
 featured_image: ''
-menu: main
 ---
 
 <!--
@@ -13,12 +12,15 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Contact
 
-You can contact the project members [on Matrix](https://matrix.to/#/#transitous:matrix.spline.de).
+You can contact the project members [on Matrix](https://matrix.to/#/#transitous:matrix.spline.de). Please use this channel for any questions regarding API, usage and other things that are not covered by the documentation.
 
-If you have questions and do not want to use Matrix, you can also contact the server administrators by e-mail at
+For other inquiries you can also contact the server administrators by e-mail at
 `info` at `transitous` dot `org`.
 
-# Scope
+For the full imprint, please refer to the [FOSSGIS e.V. imprint](https://www.fossgis.de/impressum/).
+
+
+# Privacy Policy
 
 The privacy policy applies to these services:
 * the web interface and APIs at api.transitous.org
