@@ -204,10 +204,11 @@
         {
             "name": "Flaviamobil",
             "type": "http",
-            "url": "https://bquelhas.github.io/brutemaps-data/gtfs/flaviamobil/flaviamobil.zip",
+            "url": "https://go.tmlmobilidade.pt/hub/api/v1/Y4FLB/plans?agency_code=59",
+            "function": "tmlmobilidade_latest",
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
-                "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
+                "url": "https://go.tmlmobilidade.pt"
             }
         }
     ]
