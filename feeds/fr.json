@@ -315,7 +315,9 @@
             "x-data-gov-fr-res-id": 83282,
             "x-data-gov-fr-res-title": "GTFS (version à venir) ->Présence facultative",
             "managed-by-script": true,
-            "x-data-gov-fr-dataset-id": "580defb1a3a7292dcfa9d33f"
+            "x-data-gov-fr-dataset-id": "580defb1a3a7292dcfa9d33f",
+            "skip": true,
+            "skip-reason": "Feed is expired according to metadata"
         },
         {
             "name": "reseau-urbain-surf",
@@ -353,7 +355,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/mobilite-offre-de-transport-du-reseau-bus-gtfs-gtfs-rt",
-                "spdx-identifier": "etalab-2.0"
+                "spdx-identifier": "ODbL-1.0"
             },
             "x-data-gov-fr-res-id": 83389,
             "managed-by-script": true,
@@ -367,7 +369,7 @@
             "url": "https://www.data.gouv.fr/api/1/datasets/r/bc0b47d2-38fa-461c-8916-18e05779370a",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/mobilite-offre-de-transport-du-reseau-bus-gtfs-gtfs-rt",
-                "spdx-identifier": "etalab-2.0"
+                "spdx-identifier": "ODbL-1.0"
             },
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 83390,
@@ -474,21 +476,6 @@
             "skip": false,
             "x-data-gov-fr-res-title": "gtfs.zip",
             "x-data-gov-fr-dataset-id": "5acb317988ee381778cbecf0"
-        },
-        {
-            "name": "gtfs-du-reseau-des-transports-bus-et-tramway-setram-circulant-sur-le-territoire-le-mans-metropole",
-            "type": "http",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/5339d96c-6d20-4a01-939a-40f7b56d6cc1",
-            "fix": true,
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-du-reseau-des-transports-bus-et-tramway-setram-circulant-sur-le-territoire-le-mans-metropole",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 79601,
-            "managed-by-script": true,
-            "skip": false,
-            "x-data-gov-fr-res-title": "gtfs-setram-lmm.zip",
-            "x-data-gov-fr-dataset-id": "5acb75f0c751df341652c886"
         },
         {
             "name": "gtfs-du-reseau-des-transports-bus-et-tramway-setram-circulant-sur-le-territoire-le-mans-metropole",
@@ -1029,18 +1016,16 @@
         {
             "name": "donnees-gtfs-du-reseau-de-transports-public-du-grand-cahors",
             "type": "http",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/1f768fa6-ee56-44d8-b322-75b946128fd8",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/a92df49e-1865-4c50-b05c-de4229c02b00",
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/donnees-gtfs-du-reseau-de-transports-public-du-grand-cahors",
                 "spdx-identifier": "ODbL-1.0"
             },
-            "x-data-gov-fr-res-id": 81432,
-            "managed-by-script": true,
-            "skip": true,
-            "x-data-gov-fr-res-title": "gtfs-2024.zip",
+            "x-data-gov-fr-res-id": 84278,
             "x-data-gov-fr-dataset-id": "5b4f299cc751df452b86361b",
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "GTFS.zip",
+            "managed-by-script": true
         },
         {
             "name": "gtfs-et-siri-du-reseau-ginko-besancon-lignes-urbaines-et-periurbaines",
@@ -1069,7 +1054,7 @@
             "x-data-gov-fr-res-id": 79560,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "Horaires théoriques du Réseau de transport urbain de la Métropole Toulon Provence Méditerranée",
+            "x-data-gov-fr-res-title": "Horaires théoriques (GTFS+FAREV2)",
             "x-data-gov-fr-dataset-id": "5b6c1650634f4160a32d2a77"
         },
         {
@@ -1198,7 +1183,7 @@
             "x-data-gov-fr-res-id": 40287,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "cars Région Isère (38) - Offre théorique au format GTFS",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Isère (38) ",
             "x-data-gov-fr-dataset-id": "5bb1caa6634f4136693d9053",
             "script": "generic-coach-to-bus.lua"
         },
@@ -1213,7 +1198,7 @@
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 79035,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "cars Région Isère (38) - Offre temps-réel au format GTFS-RT (PB)",
+            "x-data-gov-fr-res-title": "GTFS-RT Trip Update - Cars Région Isère (38) ",
             "x-data-gov-fr-dataset-id": "5bb1caa6634f4136693d9053"
         },
         {
@@ -1227,7 +1212,7 @@
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 82300,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "cars Région Isère (38) - Offre temps réel - Perturbations GTFS RT",
+            "x-data-gov-fr-res-title": "GTFS-RT Service Alert - Cars Région Isère (38) ",
             "x-data-gov-fr-dataset-id": "5bb1caa6634f4136693d9053"
         },
         {
@@ -1592,7 +1577,7 @@
             "name": "offre-de-transports-reseau-dk-bus-de-la-communaute-urbaine-de-dunkerque-gtfs",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/39f7ea92-6ad5-4a02-ad14-4019ce4a8ecb",
-            "x-data-gov-fr-res-title": "GTFS-RT - Prochains passages & positions des véhicules",
+            "x-data-gov-fr-res-title": "GTFS-RT - Horaires en temps réel",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/offre-de-transports-reseau-dk-bus-de-la-communaute-urbaine-de-dunkerque-gtfs",
                 "spdx-identifier": "ODbL-1.0"
@@ -1734,6 +1719,34 @@
         {
             "name": "offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt",
             "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/78b3c0a0-6e4f-443d-88f1-325e534f67e6",
+            "x-data-gov-fr-res-title": "GTFS-RT – Position des véhicules",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84125,
+            "x-data-gov-fr-dataset-id": "5c642379634f41657e9b5ea4",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/ee857dd3-ef88-4d71-ba0a-31ac996a2ba2",
+            "x-data-gov-fr-res-title": "GTFS-RT Position des véhicules en temps réel",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 80732,
+            "x-data-gov-fr-dataset-id": "5c642379634f41657e9b5ea4",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt",
+            "type": "url",
             "url": "https://gtfs.bus-tracker.fr/gtfs-rt/tango/trip-updates",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt",
@@ -1813,7 +1826,7 @@
             "x-data-gov-fr-res-id": 79420,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "palmbus-cannes-fr.zip",
+            "x-data-gov-fr-res-title": "GTFS : palmbus-cannes-fr.zip",
             "x-data-gov-fr-dataset-id": "5c65bad88b4c4143d45c9d5c"
         },
         {
@@ -1827,7 +1840,7 @@
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 80183,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "Alertes de service temps réel",
+            "x-data-gov-fr-res-title": "GTFS-RT : Alertes de service temps réel",
             "x-data-gov-fr-dataset-id": "5c65bad88b4c4143d45c9d5c"
         },
         {
@@ -1841,7 +1854,7 @@
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 80185,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "Mises à jour des trajets en temps réel",
+            "x-data-gov-fr-res-title": "GTFS-RT : Mises à jour des trajets en temps réel",
             "x-data-gov-fr-dataset-id": "5c65bad88b4c4143d45c9d5c"
         },
         {
@@ -2212,7 +2225,7 @@
             "x-data-gov-fr-res-id": 75062,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS du réseau Ales'y",
+            "x-data-gov-fr-res-title": "gtfs-is-20261123.zip",
             "x-data-gov-fr-dataset-id": "5cdbefd68b4c41178efda275"
         },
         {
@@ -3419,6 +3432,34 @@
         {
             "name": "reseau-lva",
             "type": "url",
+            "url": "https://proxy.transport.data.gouv.fr/resource/lva-vienne-gtfs-rt",
+            "x-data-gov-fr-res-title": "Reseau_Lva_GTFSRT_(nouveau lien)",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/reseau-lva",
+                "spdx-identifier": "ODbL-1.0"
+            },
+            "x-data-gov-fr-res-id": 84340,
+            "x-data-gov-fr-dataset-id": "5f6afbf8efd0c352f9e16e10",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "reseau-lva",
+            "type": "url",
+            "url": "https://proxy.transport.data.gouv.fr/resource/lva-vienne-gtfs-rt-alerts",
+            "x-data-gov-fr-res-title": "Reseau_Lva_GTFSRT_Alert_(nouveau lien)",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/reseau-lva",
+                "spdx-identifier": "ODbL-1.0"
+            },
+            "x-data-gov-fr-res-id": 84339,
+            "x-data-gov-fr-dataset-id": "5f6afbf8efd0c352f9e16e10",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "reseau-lva",
+            "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/4e87a135-b46e-46b3-8aaa-0233ec3c242a",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/reseau-lva",
@@ -3427,7 +3468,7 @@
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 52918,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "L'va - GTFS-RT TripUpdate",
+            "x-data-gov-fr-res-title": "L'va - GTFS-RT",
             "x-data-gov-fr-dataset-id": "5f6afbf8efd0c352f9e16e10"
         },
         {
@@ -3529,7 +3570,7 @@
             "x-data-gov-fr-res-id": 81183,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "gtfs-carsud-26102026V2.zip",
+            "x-data-gov-fr-res-title": "gtfs-carsud-24112026V2.zip",
             "x-data-gov-fr-dataset-id": "5fc4bb07daf796b0fc95272a"
         },
         {
@@ -3631,7 +3672,7 @@
             "x-data-gov-fr-res-id": 82555,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "Réseau_MAT_24102026_au_31122026",
+            "x-data-gov-fr-res-title": "Réseau_MAT_09122026_au_30062027",
             "x-data-gov-fr-dataset-id": "601033a9f8ef84fd317562ae"
         },
         {
@@ -3865,7 +3906,7 @@
             "x-data-gov-fr-res-id": 83113,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS AIN",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Ain (01)",
             "x-data-gov-fr-dataset-id": "60784f6022a1bbe2484cf248",
             "script": "generic-coach-to-bus.lua"
         },
@@ -3881,7 +3922,7 @@
             "x-data-gov-fr-res-id": 80961,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS_ardeche.zip",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Ardèche (07)",
             "x-data-gov-fr-dataset-id": "60785d62ee7e37e2041a9c6a",
             "script": "generic-coach-to-bus.lua"
         },
@@ -3891,13 +3932,13 @@
             "url": "https://www.data.gouv.fr/api/1/datasets/r/fda59af2-0eb3-4a8a-8e59-593f768f836a",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-et-scolaire-cars-region-drome-26",
+                "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-drome-26",
                 "spdx-identifier": "ODbL-1.0"
             },
             "x-data-gov-fr-res-id": 80960,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS_drome.zip",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Drôme (26)",
             "x-data-gov-fr-dataset-id": "607860847e79b65f245982db",
             "script": "generic-coach-to-bus.lua"
         },
@@ -3913,7 +3954,7 @@
             "x-data-gov-fr-res-id": 80964,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS_haute_savoie.zip",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Haute-Savoie (74)",
             "x-data-gov-fr-dataset-id": "607861844a84ad655a94f8c5",
             "script": "generic-coach-to-bus.lua"
         },
@@ -3929,7 +3970,7 @@
             "x-data-gov-fr-res-id": 83114,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS LOIRE",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Loire (42)",
             "x-data-gov-fr-dataset-id": "607862167487e5d490677f13",
             "script": "generic-coach-to-bus.lua"
         },
@@ -3945,7 +3986,7 @@
             "x-data-gov-fr-res-id": 81244,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS Car région Savoie",
+            "x-data-gov-fr-res-title": "GTFS - Car Région Savoie lignes régulières (73)",
             "x-data-gov-fr-dataset-id": "607862da7487e5d490677f14",
             "script": "generic-coach-to-bus.lua"
         },
@@ -3960,7 +4001,7 @@
             },
             "x-data-gov-fr-res-id": 84247,
             "x-data-gov-fr-dataset-id": "607862da7487e5d490677f14",
-            "x-data-gov-fr-res-title": "GTFS des cars Région Savoie Lignes touristiques",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Savoie lignes touristiques (73)",
             "managed-by-script": true
         },
         {
@@ -3975,7 +4016,7 @@
             "x-data-gov-fr-res-id": 81245,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS Car Région Cantal",
+            "x-data-gov-fr-res-title": "GTFS - Car Région Cantal (15)",
             "x-data-gov-fr-dataset-id": "6082bcd3f3187a37252532bd",
             "script": "generic-coach-to-bus.lua"
         },
@@ -3991,7 +4032,7 @@
             "x-data-gov-fr-res-id": 38889,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Allier (03)",
             "x-data-gov-fr-dataset-id": "6082da3e17667def63f6d47f",
             "script": "generic-coach-to-bus.lua"
         },
@@ -4007,7 +4048,7 @@
             "x-data-gov-fr-res-id": 38888,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS PUY DE DOME",
+            "x-data-gov-fr-res-title": "GTFS - Puy-de-Dôme (63)",
             "x-data-gov-fr-dataset-id": "6082dacfd1d05e89970795f5",
             "script": "generic-coach-to-bus.lua"
         },
@@ -4023,7 +4064,7 @@
             "x-data-gov-fr-res-id": 38881,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Haute-Loire (43)",
             "x-data-gov-fr-dataset-id": "6082db303e52f13729b5e124",
             "script": "generic-coach-to-bus.lua"
         },
@@ -4392,7 +4433,7 @@
             },
             "x-data-gov-fr-res-id": 82900,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "Réseau Sankéo - Lignes Régulières",
+            "x-data-gov-fr-res-title": "Réseau Sankéo - Lignes Régulières et Scolaires",
             "x-data-gov-fr-dataset-id": "615fd9d5bbb0c1c35fe86fe3"
         },
         {
@@ -4406,7 +4447,7 @@
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 82901,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "Réseau Sankéo - Lignes Régulières Temps Réel",
+            "x-data-gov-fr-res-title": "Réseau Sankéo - Lignes Régulières et Scolaires Temps Réel",
             "x-data-gov-fr-dataset-id": "615fd9d5bbb0c1c35fe86fe3"
         },
         {
@@ -4448,7 +4489,7 @@
             },
             "x-data-gov-fr-res-id": 83735,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "Réseau Sankéo - LR & TSR",
+            "x-data-gov-fr-res-title": "Réseau Sankéo - Lignes Régulières",
             "x-data-gov-fr-dataset-id": "615fd9d5bbb0c1c35fe86fe3"
         },
         {
@@ -4705,7 +4746,7 @@
             "x-data-gov-fr-res-id": 83112,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS Cars Région Express",
+            "x-data-gov-fr-res-title": "GTFS - Cars Région Express",
             "x-data-gov-fr-dataset-id": "61b36a0610344080a78cf407"
         },
         {
@@ -5637,6 +5678,20 @@
         {
             "name": "horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin",
             "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/59b42fb6-52ec-4178-afb3-f741a1e8eb99",
+            "x-data-gov-fr-res-title": "Perturbation du réseau Cap Cotentin au format GTFS-RT Alert",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84328,
+            "x-data-gov-fr-dataset-id": "63451c30ca900b76c684eabe",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin",
+            "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/c94af528-293f-406f-a96f-bf847bcb252a",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/horaires-theoriques-et-en-temps-reel-des-bus-et-autocars-circulant-sur-le-reseau-cap-cotentin",
@@ -6027,6 +6082,20 @@
             "skip": true,
             "x-data-gov-fr-res-title": "GTFS-RT",
             "x-data-gov-fr-dataset-id": "6397c0fb7612df845fc8cd1f"
+        },
+        {
+            "name": "syndicat-mixte-des-transports-en-commun-de-lagglomeration-clermontoise-smtc-ac-reseau-t2c-gtfs-gtfs-rt--84309",
+            "type": "http",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/08e7e625-12cb-4732-9b85-6ee50a7ce733",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/syndicat-mixte-des-transports-en-commun-de-lagglomeration-clermontoise-smtc-ac-reseau-t2c-gtfs-gtfs-rt",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84309,
+            "x-data-gov-fr-dataset-id": "6397c0fb7612df845fc8cd1f",
+            "x-data-gov-fr-res-title": "GTFS",
+            "managed-by-script": true
         },
         {
             "name": "etat-des-stations-de-velos-en-libre-service-c-velo-gbfs-du-syndicat-mixte-des-transports-en-commun-de-lagglomeration-clermontoise-smtc-ac-1",
@@ -7054,21 +7123,6 @@
         },
         {
             "name": "donnees-du-reseau-evad-1",
-            "type": "http",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/429c8587-676a-4ed3-8279-e67403bc36f4",
-            "fix": true,
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/donnees-du-reseau-evad-1",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 80973,
-            "managed-by-script": true,
-            "skip": false,
-            "x-data-gov-fr-res-title": "Données GTFS réseau EVA'D",
-            "x-data-gov-fr-dataset-id": "63b690e7498125c6c79a0b18"
-        },
-        {
-            "name": "donnees-du-reseau-evad-1",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/a8779e50-c43e-4f8d-a7f7-f4f95eeed38a",
             "license": {
@@ -7092,10 +7146,22 @@
             },
             "x-data-gov-fr-res-id": 83746,
             "managed-by-script": true,
-            "skip": true,
             "x-data-gov-fr-res-title": "GFTS réseau scolaire",
+            "x-data-gov-fr-dataset-id": "63b690e7498125c6c79a0b18"
+        },
+        {
+            "name": "donnees-du-reseau-evad-1--84342",
+            "type": "http",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/429c8587-676a-4ed3-8279-e67403bc36f4",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/donnees-du-reseau-evad-1",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84342,
             "x-data-gov-fr-dataset-id": "63b690e7498125c6c79a0b18",
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "Données GTFS réseau EVA'D",
+            "managed-by-script": true
         },
         {
             "name": "eurostar-gtfs-plan-de-transport-et-temps-reel",
@@ -7154,7 +7220,7 @@
             "x-data-gov-fr-res-id": 81455,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "GTFS_ALTIGO RENTREE 26 27 V7",
+            "x-data-gov-fr-res-title": "GTFS_ALTIGO HIV 26 27 V2",
             "x-data-gov-fr-dataset-id": "63c562c646696c9cd83544b7"
         },
         {
@@ -7618,19 +7684,18 @@
             "x-data-gov-fr-dataset-id": "64269d3ffdf344361a751199"
         },
         {
-            "name": "gtfs-transport-horaires-des-lignes-de-la-communaute-dile-rousse-balagne-a-balanina",
+            "name": "gtfs-communaute-dile-rousse-balagne-a-balanina",
             "type": "http",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/f88c086a-4fe1-4af1-a027-f809d4422b65",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/ac894310-d926-45cf-a0fa-593508f64928",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-transport-horaires-des-lignes-de-la-communaute-dile-rousse-balagne-a-balanina",
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-communaute-dile-rousse-balagne-a-balanina",
                 "spdx-identifier": "etalab-2.0"
             },
-            "x-data-gov-fr-res-id": 82997,
-            "managed-by-script": true,
-            "skip": false,
-            "x-data-gov-fr-res-title": "a-balanina-horaires.zip",
-            "x-data-gov-fr-dataset-id": "64269ed51399d8d111ca450f"
+            "x-data-gov-fr-res-id": 84323,
+            "x-data-gov-fr-dataset-id": "64269ed51399d8d111ca450f",
+            "x-data-gov-fr-res-title": "A-Balanina.zip",
+            "managed-by-script": true
         },
         {
             "name": "donnees-gtfs-reseau-tuc-communaute-dagglomeration-de-cambrai",
@@ -7644,7 +7709,7 @@
             "x-data-gov-fr-res-id": 80751,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "RHDF_GTFS_CAC_TUC_03092026",
+            "x-data-gov-fr-res-title": "RHDF_GTFS_CAC_TUC_26_11_2026",
             "x-data-gov-fr-dataset-id": "642d3a69aef912ff2c151122"
         },
         {
@@ -7943,7 +8008,7 @@
             },
             "x-data-gov-fr-res-id": 82148,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "gtfs-citea-sept2024.zip",
+            "x-data-gov-fr-res-title": "gtfs-nov26-juin27-ncv.zip",
             "x-data-gov-fr-dataset-id": "649c3cc8d773e2df916455c7"
         },
         {
@@ -8471,7 +8536,9 @@
             "x-data-gov-fr-res-id": 81177,
             "managed-by-script": true,
             "x-data-gov-fr-res-title": "pt-th-offer-sngonavettegiverny-gtfs-20240413-382-opendata.zip",
-            "x-data-gov-fr-dataset-id": "64c7be0e1e2104f03ce37cd6"
+            "x-data-gov-fr-dataset-id": "64c7be0e1e2104f03ce37cd6",
+            "skip": true,
+            "skip-reason": "Feed is expired according to metadata"
         },
         {
             "name": "giverny-vernon-gare-sncf",
@@ -8486,24 +8553,22 @@
             "x-data-gov-fr-res-id": 81290,
             "managed-by-script": true,
             "skip": true,
-            "skip-reason": "static feed expired",
+            "skip-reason": "Feed is expired according to metadata",
             "x-data-gov-fr-dataset-id": "64c7be0e1e2104f03ce37cd6"
         },
         {
-            "name": "lignes-maritimes-de-corse-du-sud-de-la-collectivite-de-corse",
+            "name": "gtfs-via-mare",
             "type": "http",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/edabe706-150e-4320-a0cc-b68eed217495",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/efd37b80-09ab-49c9-b52c-bd8e6745af5c",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-transport-maritime-via-mare",
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-via-mare",
                 "spdx-identifier": "etalab-2.0"
             },
-            "x-data-gov-fr-res-id": 82305,
-            "managed-by-script": true,
-            "skip": true,
-            "x-data-gov-fr-res-title": "Via-Mare.zip",
+            "x-data-gov-fr-res-id": 84324,
             "x-data-gov-fr-dataset-id": "64d0d79d00f3062c1e41a3b7",
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "Via-Mare.zip",
+            "managed-by-script": true
         },
         {
             "name": "reseau-urbain-pondibus",
@@ -8682,14 +8747,14 @@
             "x-data-gov-fr-res-id": 82663,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "Données théoriques au format GTFS",
+            "x-data-gov-fr-res-title": "GTFS Chamonix Mobilité ",
             "x-data-gov-fr-dataset-id": "6569e1dd21f63c926518143b"
         },
         {
             "name": "gtfs-reseau-chamonix-mobilite",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/977dbe7b-37a6-447b-ba35-574042301471",
-            "x-data-gov-fr-res-title": "GTFS RT Automne 2026 Chamonix Mobilité",
+            "x-data-gov-fr-res-title": "GTFS RT Chamonix Mobilité",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/gtfs-reseau-chamonix-mobilite",
                 "spdx-identifier": "etalab-2.0"
@@ -8751,7 +8816,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-car",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81461,
             "managed-by-script": true,
@@ -8766,7 +8831,7 @@
             "url": "https://www.data.gouv.fr/api/1/datasets/r/fada8938-5689-42a3-b58d-5188690a2d70",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-car",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 81806,
@@ -8781,7 +8846,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-car",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81462,
             "managed-by-script": true,
@@ -8797,12 +8862,12 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-car",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81463,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "Breizhgo Car 35",
+            "x-data-gov-fr-res-title": "Breizhgo 35",
             "x-data-gov-fr-dataset-id": "658626a8a582bbf574c71b48",
             "script": "generic-coach-to-bus.lua"
         },
@@ -8813,7 +8878,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-car",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81464,
             "managed-by-script": true,
@@ -8828,7 +8893,7 @@
             "url": "https://www.data.gouv.fr/api/1/datasets/r/54be7908-75c5-43b5-92d1-4b4fe80519b7",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-car",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "spec": "gtfs-rt",
             "x-data-gov-fr-res-id": 81804,
@@ -8889,7 +8954,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-bateaux",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81478,
             "managed-by-script": true,
@@ -8904,7 +8969,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-bateaux",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81479,
             "managed-by-script": true,
@@ -8919,7 +8984,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-bateaux",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81480,
             "managed-by-script": true,
@@ -8934,7 +8999,7 @@
             "fix": true,
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/breizhgo-bateaux",
-                "spdx-identifier": "ODbL-1.0"
+                "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 81481,
             "managed-by-script": true,
@@ -8984,7 +9049,7 @@
             "x-data-gov-fr-res-id": 81486,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "Breizhgo Car 35",
+            "x-data-gov-fr-res-title": "Breizhgo 35",
             "x-data-gov-fr-dataset-id": "658626aaa5597d726dc71b49"
         },
         {
@@ -9219,7 +9284,9 @@
             "x-data-gov-fr-res-id": 81585,
             "managed-by-script": true,
             "x-data-gov-fr-res-title": "CAPG_GTFS_2026",
-            "x-data-gov-fr-dataset-id": "65a901970267d05025a905ec"
+            "x-data-gov-fr-dataset-id": "65a901970267d05025a905ec",
+            "skip": true,
+            "skip-reason": "Feed is expired according to metadata"
         },
         {
             "name": "les-navettes-du-giffre-horaires-hiver-2023-2024",
@@ -9308,7 +9375,7 @@
             "x-data-gov-fr-res-id": 82097,
             "managed-by-script": true,
             "skip": false,
-            "x-data-gov-fr-res-title": "Transport urbain du 15062026 au 30062027",
+            "x-data-gov-fr-res-title": "Transport urbain du 15/06/2026 31/08/2027",
             "x-data-gov-fr-dataset-id": "65d359cdddf78448b0329094"
         },
         {
@@ -9880,34 +9947,6 @@
             "managed-by-script": true
         },
         {
-            "name": "offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs",
-            "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/87b23567-8fa1-4a58-9000-5f13b6014641",
-            "spec": "gbfs",
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 81837,
-            "managed-by-script": true,
-            "x-data-gov-fr-res-title": "https://api.cyclocity.fr/contracts/nantes/gbfs/v3/gbfs.json",
-            "x-data-gov-fr-dataset-id": "666b88b8f3d0ad620ec4be28"
-        },
-        {
-            "name": "offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs--83867",
-            "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/a919a06f-633a-4947-8d5b-6e66c0bfc2c4",
-            "spec": "gbfs",
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 83867,
-            "x-data-gov-fr-dataset-id": "666b88b8f3d0ad620ec4be28",
-            "x-data-gov-fr-res-title": "https://api.cyclocity.fr/contracts/nantes/gbfs/gbfs.json",
-            "managed-by-script": true
-        },
-        {
             "name": "vlille-disponibilite-en-temps-reel-3",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/36459a88-73c3-47e6-acef-d1a00378c140",
@@ -10177,12 +10216,12 @@
             "url": "https://www.data.gouv.fr/api/1/datasets/r/9bba0b17-2863-4ee1-a38a-c7a445f820d1",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/telepherique-du-mont-faron",
+                "url": "https://transport.data.gouv.fr/datasets/telepherique-du-mont-faron-ferme-dec-jan",
                 "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 83739,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "Téléphérique - AOU TO NOV",
+            "x-data-gov-fr-res-title": "Téléphérique - 2027 - PART1",
             "x-data-gov-fr-dataset-id": "667d7d9f6ca66f624e3facbf"
         },
         {
@@ -10928,10 +10967,8 @@
             },
             "x-data-gov-fr-res-id": 82310,
             "managed-by-script": true,
-            "skip": true,
             "x-data-gov-fr-res-title": "pt-th-offer-lebus-gtfs-20240619-303-opendata.zip",
-            "x-data-gov-fr-dataset-id": "66f6a8e0e308c66a6e41e503",
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-dataset-id": "66f6a8e0e308c66a6e41e503"
         },
         {
             "name": "moca-communaute-de-communes-caux-austreberthe",
@@ -11259,10 +11296,8 @@
             },
             "x-data-gov-fr-res-id": 82604,
             "managed-by-script": true,
-            "skip": true,
             "x-data-gov-fr-res-title": "gtfs.zip",
-            "x-data-gov-fr-dataset-id": "674ec12d71d8fc02e805a58c",
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-dataset-id": "674ec12d71d8fc02e805a58c"
         },
         {
             "name": "gtfs-pybus-le-reseau-urbain-de-parthenay",
@@ -11500,7 +11535,7 @@
         {
             "name": "vls-ca-du-libournais-calivelo--82694",
             "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/badc250f-3b11-44d2-9275-d3a3f498a5d0",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/41970c7e-f272-4288-88b8-f32b5f57977d",
             "spec": "gbfs",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/vls-ca-du-libournais-calivelo",
@@ -11514,7 +11549,7 @@
         {
             "name": "vls-ca-du-libournais-calivelo--82695",
             "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/345d5add-5ab1-431f-931b-bca18d3e80a0",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/85db4ae9-eb58-46ae-928a-76147d33f4dc",
             "spec": "gbfs",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/vls-ca-du-libournais-calivelo",
@@ -11528,7 +11563,7 @@
         {
             "name": "vls-ca-bassin-de-brive-velibeo",
             "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/a6f25e43-e1f5-4c4f-ab7b-12999527c41f",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/b60a5dc5-9cb4-41b1-b0bf-f742a9ed6b94",
             "spec": "gbfs",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/vls-ca-bassin-de-brive-velibeo",
@@ -11542,7 +11577,7 @@
         {
             "name": "vls-ca-bassin-de-brive-velibeo--83849",
             "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/6843a436-4ac8-41fc-86c4-c12ab77fc682",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/05100842-8c58-4652-8dcb-d25717675e6a",
             "spec": "gbfs",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/vls-ca-bassin-de-brive-velibeo",
@@ -11556,7 +11591,7 @@
         {
             "name": "vls-ca-grand-perigueux-perivelo",
             "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/0e2fce22-9da3-4376-8b04-831eb47de8e2",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/d6517531-854e-4ee6-8e85-0f4ea2f9db05",
             "spec": "gbfs",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/vls-ca-grand-perigueux-perivelo",
@@ -11570,7 +11605,7 @@
         {
             "name": "vls-ca-grand-perigueux-perivelo--83850",
             "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/736fd8cc-442d-4c42-8e86-a294295387f0",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/0f2372d1-af51-4c5b-a776-280cfd32d4b0",
             "spec": "gbfs",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/vls-ca-grand-perigueux-perivelo",
@@ -11592,9 +11627,7 @@
             },
             "x-data-gov-fr-res-id": 82682,
             "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata",
-            "x-data-gov-fr-res-title": "MERIBUS ESTIVAL 2026",
+            "x-data-gov-fr-res-title": "MERIBUS HIVER 2026 2027",
             "x-data-gov-fr-dataset-id": "676e6faa376ffb861e0197f5"
         },
         {
@@ -11881,14 +11914,14 @@
             },
             "x-data-gov-fr-res-id": 82729,
             "managed-by-script": true,
-            "x-data-gov-fr-res-title": "Transaltitude",
+            "x-data-gov-fr-res-title": "GTFS - Transaltitude",
             "x-data-gov-fr-dataset-id": "678d0721a9efa066b6eed606"
         },
         {
             "name": "desserte-des-stations-de-ski-iseroises-transaltitude-38",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/71bdfece-38df-4e6a-b855-e4176c405541",
-            "x-data-gov-fr-res-title": "Desserte des stations de ski iséroises Transaltitude - Temps réel",
+            "x-data-gov-fr-res-title": "GTFS-RT Service Alert - Transaltitude",
             "license": {
                 "url": "https://transport.data.gouv.fr/datasets/desserte-des-stations-de-ski-iseroises-transaltitude-38",
                 "spdx-identifier": "ODbL-1.0"
@@ -12077,10 +12110,8 @@
             },
             "x-data-gov-fr-res-id": 84102,
             "x-data-gov-fr-dataset-id": "6793a20138660ccb8785df10",
-            "x-data-gov-fr-res-title": "Courchevel éte",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "Courchevel hiver",
+            "managed-by-script": true
         },
         {
             "name": "voi-gbfs-saint-quentin-en-yvelines",
@@ -13259,22 +13290,6 @@
             "x-data-gov-fr-dataset-id": "68b48c2486fd35d69fb0272e"
         },
         {
-            "name": "gtfs-rentree--84192",
-            "type": "http",
-            "url": "https://transport.data.gouv.fr/resources/84192/download",
-            "fix": true,
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-rentree",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 84192,
-            "x-data-gov-fr-dataset-id": "68b48c2486fd35d69fb0272e",
-            "x-data-gov-fr-res-title": "GTFS_ARV'i_09-09_16-10 V3.zip",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
-        },
-        {
             "name": "gtfs-reseau-arc-en-ciel-secteur-nord-perimetre-caudresis-catesis",
             "type": "http",
             "url": "https://transport.data.gouv.fr/resources/83396/download",
@@ -13771,49 +13786,17 @@
             "x-data-gov-fr-dataset-id": "691ee3aaed6ff2d1e0057da2"
         },
         {
-            "name": "gtfs-les-2alpes-saison-hiver-2025-2026",
-            "type": "http",
-            "url": "https://transport.data.gouv.fr/resources/83810/download",
-            "fix": true,
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2025-2026",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 83810,
-            "x-data-gov-fr-dataset-id": "69206120a3b522554e1a204a",
-            "x-data-gov-fr-res-title": "GTFS.zip",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
-        },
-        {
-            "name": "gtfs-les-2alpes-saison-hiver-2025-2026--83813",
-            "type": "http",
-            "url": "https://transport.data.gouv.fr/resources/83813/download",
-            "fix": true,
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2025-2026",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 83813,
-            "x-data-gov-fr-dataset-id": "69206120a3b522554e1a204a",
-            "x-data-gov-fr-res-title": "GTFS.zip",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
-        },
-        {
             "name": "gtfs-les-2alpes-saison-hiver-2025-2026--83989",
             "type": "http",
             "url": "https://transport.data.gouv.fr/resources/83989/download",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2025-2026",
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2026-2027",
                 "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 83989,
             "x-data-gov-fr-dataset-id": "69206120a3b522554e1a204a",
-            "x-data-gov-fr-res-title": "GTFS de la navette annuelle de la station des 2 Alpes, circulant du 4 mai 2026 au 4 juillet 2026",
+            "x-data-gov-fr-res-title": "GTFS",
             "managed-by-script": true,
             "skip": true,
             "skip-reason": "Feed is expired according to metadata"
@@ -14194,19 +14177,32 @@
             "x-data-gov-fr-dataset-id": "69413286d8eac0e7be03f284"
         },
         {
-            "name": "tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2025-2026",
+            "name": "tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2026-2027-1--84357",
             "type": "http",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/4d6b5107-fec7-41bb-9115-bbaafb7e71f1",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/78c25d0f-58ce-46e4-ba3e-c4be204f3ca7",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2025-2026",
+                "url": "https://transport.data.gouv.fr/datasets/tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2026-2027-1",
                 "spdx-identifier": "etalab-2.0"
             },
-            "x-data-gov-fr-res-id": 83769,
-            "managed-by-script": true,
-            "skip": false,
-            "x-data-gov-fr-res-title": "Intercom_de_la_Vire_au_Noireau_Tiva_scolaire_secondaires_a_2025_2026_GTFS",
-            "x-data-gov-fr-dataset-id": "6942f100fca6e5bb66e0ae23"
+            "x-data-gov-fr-res-id": 84357,
+            "x-data-gov-fr-dataset-id": "6942f100fca6e5bb66e0ae23",
+            "x-data-gov-fr-res-title": "Intercom_de_la_Vire_au_Noireau_Tiva_scolaire_secondaires_a_2026_2027_GTFS.zip",
+            "managed-by-script": true
+        },
+        {
+            "name": "tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2026-2027-1--84358",
+            "type": "http",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/f091c6e6-13df-4a0f-8a4c-2fb2579e3730",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/tiva-scolaire-secondaires-intravire-intercom-de-la-vire-au-noireau-2026-2027-1",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84358,
+            "x-data-gov-fr-dataset-id": "6942f100fca6e5bb66e0ae23",
+            "x-data-gov-fr-res-title": "Intercom_de_la_Vire_au_Noireau_Tiva_scolaire_secondaires_a_2025_2026_GTFS.zip",
+            "managed-by-script": true
         },
         {
             "type": "http",
@@ -14220,9 +14216,7 @@
             "managed-by-script": true,
             "name": "skibus-vallee-des-belleville",
             "x-data-gov-fr-res-title": "GTFS_BELLEVILLE.zip",
-            "x-data-gov-fr-dataset-id": "6943c818433a7943c9834b7b",
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-dataset-id": "6943c818433a7943c9834b7b"
         },
         {
             "name": "transport-scolaire-scoltus",
@@ -14393,20 +14387,6 @@
             "managed-by-script": true
         },
         {
-            "name": "gbfs-le-havre-2",
-            "type": "url",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/7fc93bd8-7aa8-4b4f-b97e-d70904aa71e8",
-            "spec": "gbfs",
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gbfs-le-havre-2",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 83815,
-            "x-data-gov-fr-dataset-id": "69777ce6d66bfcc7600524c5",
-            "x-data-gov-fr-res-title": "GBFS Le Havre",
-            "managed-by-script": true
-        },
-        {
             "name": "transport-a-la-demande-flexitus-1",
             "type": "http",
             "url": "https://transport.data.gouv.fr/resources/83820/download",
@@ -14568,7 +14548,7 @@
             "url": "https://transport.data.gouv.fr/resources/83852/download",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-ole-lunel-agglo-gtfs-et-gtfs-rt",
+                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-ole-lunel-agglo-gtfs-gtfs-rt-netex",
                 "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 83852,
@@ -14582,7 +14562,7 @@
             "url": "https://www.data.gouv.fr/api/1/datasets/r/693715b8-992c-43c3-a0e4-24666b713a40",
             "x-data-gov-fr-res-title": "GTFS-RT - Temps réel - Olé (Lunel Agglo)",
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-ole-lunel-agglo-gtfs-et-gtfs-rt",
+                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-ole-lunel-agglo-gtfs-gtfs-rt-netex",
                 "spdx-identifier": "etalab-2.0"
             },
             "spec": "gtfs-rt",
@@ -14805,6 +14785,34 @@
             "skip-reason": "Invalid GTFS, not zipped"
         },
         {
+            "name": "reseau-transport-urbain-yole-bus-gtfs-1",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84326/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/reseau-transport-urbain-yole-bus-gtfs-1",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84326,
+            "x-data-gov-fr-dataset-id": "69c2b4e8c305846b8a911688",
+            "x-data-gov-fr-res-title": "YOLE BUS - Données GTFS",
+            "managed-by-script": true
+        },
+        {
+            "name": "reseau-transport-urbain-yole-bus-gtfs-1",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/9073339d-f975-4c1c-8558-a34251df1eab",
+            "x-data-gov-fr-res-title": "Réseau urbain Yolé - Challans",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/reseau-transport-urbain-yole-bus-gtfs-1",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84262,
+            "x-data-gov-fr-dataset-id": "69c2b4e8c305846b8a911688",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
             "name": "telecabine-eau-dolle-express-allemond-oz",
             "type": "http",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/179d2464-f007-4005-976e-a7fd98eabcfe",
@@ -14918,6 +14926,20 @@
             "managed-by-script": true
         },
         {
+            "name": "trains-zou-en-provence-alpes-cote-dazur--84335",
+            "type": "http",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/305e9881-044a-4bfd-92c0-3ad18225e193",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/trains-zou-en-provence-alpes-cote-dazur",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84335,
+            "x-data-gov-fr-dataset-id": "69e2cd307123972d45a21d49",
+            "x-data-gov-fr-res-title": "Trains ZOU ( Format GTFS)",
+            "managed-by-script": true
+        },
+        {
             "name": "offre-de-transport-cc-aunis-atlantique",
             "type": "http",
             "url": "https://transport.data.gouv.fr/resources/83982/download",
@@ -14986,6 +15008,34 @@
             "x-data-gov-fr-dataset-id": "69f9c6d16b0a25be16a6e885",
             "x-data-gov-fr-res-title": "YEGO GBFS Bordeaux ",
             "managed-by-script": true
+        },
+        {
+            "name": "flux-gtfs-realtime-des-lignes-cars-region-loire-l19-et-l32-fournis-par-pysae",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84281/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/flux-gtfs-realtime-des-lignes-cars-region-loire-l19-et-l32-fournis-par-pysae",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84281,
+            "x-data-gov-fr-dataset-id": "69fb39923d2358a0d2d6de1c",
+            "x-data-gov-fr-res-title": "LIGNES_L19-L32_-_11-2025.zip",
+            "managed-by-script": true
+        },
+        {
+            "name": "flux-gtfs-realtime-des-lignes-cars-region-loire-l19-et-l32-fournis-par-pysae",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/4c00d84c-a0c7-41d3-a20c-c58310b08ad0",
+            "x-data-gov-fr-res-title": "Flux GTFS-Realtime des lignes Cars Région Loire L19 et L32",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/flux-gtfs-realtime-des-lignes-cars-region-loire-l19-et-l32-fournis-par-pysae",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84282,
+            "x-data-gov-fr-dataset-id": "69fb39923d2358a0d2d6de1c",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
         },
         {
             "name": "cbus-5",
@@ -15060,6 +15110,20 @@
             "managed-by-script": true
         },
         {
+            "name": "vls-ca-saintes-grandes-rives-l-agglo--84343",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/9db0bc57-a540-4210-8530-c222a4b78526",
+            "spec": "gbfs",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/vls-ca-saintes-grandes-rives-l-agglo",
+                "spdx-identifier": "ODbL-1.0"
+            },
+            "x-data-gov-fr-res-id": 84343,
+            "x-data-gov-fr-dataset-id": "6a0e4ba2ff2290313c87dac8",
+            "x-data-gov-fr-res-title": "API GBFS du réseau vélo de Saintes",
+            "managed-by-script": true
+        },
+        {
             "name": "vls-ca-grand-angouleme",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/531102e7-2676-4279-a977-0e10f3cca508",
@@ -15071,6 +15135,20 @@
             "x-data-gov-fr-res-id": 84056,
             "x-data-gov-fr-dataset-id": "6a0e4ba3ff2290313c87dac9",
             "x-data-gov-fr-res-title": "API GBFS Fifteen du réseau vélo d'Angoulême",
+            "managed-by-script": true
+        },
+        {
+            "name": "vls-ca-grand-angouleme--84344",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/b572dbe6-51b6-4b98-90ef-8a7550f2c2e9",
+            "spec": "gbfs",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/vls-ca-grand-angouleme",
+                "spdx-identifier": "ODbL-1.0"
+            },
+            "x-data-gov-fr-res-id": 84344,
+            "x-data-gov-fr-dataset-id": "6a0e4ba3ff2290313c87dac9",
+            "x-data-gov-fr-res-title": "API GBFS du réseau vélo d'Angoulême",
             "managed-by-script": true
         },
         {
@@ -15158,6 +15236,20 @@
             "managed-by-script": true
         },
         {
+            "name": "vls-ca-grand-cognac-agglomeration--84345",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/93220381-367a-4fd3-9a6e-6c74c632c522",
+            "spec": "gbfs",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/vls-ca-grand-cognac-agglomeration",
+                "spdx-identifier": "ODbL-1.0"
+            },
+            "x-data-gov-fr-res-id": 84345,
+            "x-data-gov-fr-dataset-id": "6a2758945e14becc716c5ed1",
+            "x-data-gov-fr-res-title": "API GBFS du réseau vélo de Cognac",
+            "managed-by-script": true
+        },
+        {
             "name": "vls-ca-royan-atlantique",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/32937a00-7b50-41ce-a6a6-e78fec1b5abd",
@@ -15169,6 +15261,20 @@
             "x-data-gov-fr-res-id": 84061,
             "x-data-gov-fr-dataset-id": "6a2758955e14becc716c5ed2",
             "x-data-gov-fr-res-title": "API GBFS Fifteen du réseau vélo de Royan",
+            "managed-by-script": true
+        },
+        {
+            "name": "vls-ca-royan-atlantique--84346",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/9cc8cee8-3de8-4c0f-bf9b-3a59caa9b09c",
+            "spec": "gbfs",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/vls-ca-royan-atlantique",
+                "spdx-identifier": "ODbL-1.0"
+            },
+            "x-data-gov-fr-res-id": 84346,
+            "x-data-gov-fr-dataset-id": "6a2758955e14becc716c5ed2",
+            "x-data-gov-fr-res-title": "API GBFS du réseau vélo de Royan",
             "managed-by-script": true
         },
         {
@@ -15242,22 +15348,6 @@
             "x-data-gov-fr-dataset-id": "6a2bb945f9c07a372b6b71c3",
             "x-data-gov-fr-res-title": "GTFS du réseau ARCHE AGGLO LE BUS",
             "managed-by-script": true
-        },
-        {
-            "name": "remontees-mecaniques-courchevel",
-            "type": "http",
-            "url": "https://transport.data.gouv.fr/resources/84204/download",
-            "fix": true,
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/remontees-mecaniques-courchevel",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 84204,
-            "x-data-gov-fr-dataset-id": "6a2f9a84779d9f873659ae48",
-            "x-data-gov-fr-res-title": "gtfs_Remontees_au_depart_Courchevel_ete2026.zip",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
         },
         {
             "name": "vls-viavelo-villefranche-sur-saone",
@@ -15568,7 +15658,7 @@
             },
             "x-data-gov-fr-res-id": 84230,
             "x-data-gov-fr-dataset-id": "6a96dffbcaf655ae9a2b46d2",
-            "x-data-gov-fr-res-title": "GTFS_20261015A_Réseau_ToPAz",
+            "x-data-gov-fr-res-title": "GTFS_20261123A_Réseau_ToPAz",
             "managed-by-script": true
         },
         {
@@ -15769,20 +15859,6 @@
         },
         {
             "name": "mova-ensemble-de-loffre-de-transport-collectif",
-            "type": "http",
-            "url": "https://www.data.gouv.fr/api/1/datasets/r/e6e71df3-0163-42ed-9c1f-927c4026ab1b",
-            "fix": true,
-            "license": {
-                "url": "https://transport.data.gouv.fr/datasets/mova-ensemble-de-loffre-de-transport-collectif",
-                "spdx-identifier": "etalab-2.0"
-            },
-            "x-data-gov-fr-res-id": 84254,
-            "x-data-gov-fr-dataset-id": "6ad5cb9119b05c9e577a85e2",
-            "x-data-gov-fr-res-title": "GTFS_MOVA_Vitré Communauté.zip",
-            "managed-by-script": true
-        },
-        {
-            "name": "mova-ensemble-de-loffre-de-transport-collectif",
             "type": "url",
             "url": "https://www.data.gouv.fr/api/1/datasets/r/19c43179-d9c2-46b1-972b-508729e9cc5b",
             "x-data-gov-fr-res-title": "GTFS-RT - Horaires en temps réel et position des véhicules",
@@ -15794,6 +15870,244 @@
             "x-data-gov-fr-dataset-id": "6ad5cb9119b05c9e577a85e2",
             "managed-by-script": true,
             "spec": "gtfs-rt"
+        },
+        {
+            "name": "mova-ensemble-de-loffre-de-transport-collectif",
+            "type": "http",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/d0b0c017-c282-4e51-aa7d-97da554128e2",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/mova-ensemble-de-loffre-de-transport-collectif",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84327,
+            "x-data-gov-fr-dataset-id": "6ad5cb9119b05c9e577a85e2",
+            "x-data-gov-fr-res-title": "GTFS_Prod_24-11-2026_03-28.zip",
+            "managed-by-script": true
+        },
+        {
+            "name": "montbus-transport-bus-montmelian",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84276/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/montbus-transport-bus-montmelian",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84276,
+            "x-data-gov-fr-dataset-id": "6ae491aaab49b15084cd43ad",
+            "x-data-gov-fr-res-title": "gtfs_montbus.zip",
+            "managed-by-script": true
+        },
+        {
+            "name": "navespace",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84277/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/navespace",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84277,
+            "x-data-gov-fr-dataset-id": "6ae493660596d5c8a2e0e846",
+            "x-data-gov-fr-res-title": "gtfs_navespace.zip",
+            "managed-by-script": true
+        },
+        {
+            "name": "lignes-totoom-1",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84275/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/lignes-totoom-1",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84275,
+            "x-data-gov-fr-dataset-id": "6ae613129942aa6a2b416b6a",
+            "x-data-gov-fr-res-title": "gtfs_totoom_reseau_complet.zip",
+            "managed-by-script": true
+        },
+        {
+            "name": "fil-bus-saint-maixentais",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84279/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/fil-bus-saint-maixentais",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84279,
+            "x-data-gov-fr-dataset-id": "6ae867deeb42da06d5c6c145",
+            "x-data-gov-fr-res-title": "Fil Bus Saint-Maixentais (GTFS)",
+            "managed-by-script": true
+        },
+        {
+            "name": "fil-bus-saint-maixentais",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/f6f6e693-f6ef-403d-aaee-f0479116cf7a",
+            "x-data-gov-fr-res-title": "Fil bus Saint-Maixentais",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/fil-bus-saint-maixentais",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84280,
+            "x-data-gov-fr-dataset-id": "6ae867deeb42da06d5c6c145",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "horaires-des-lignes-dautocar-paco-gtfs",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84341/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/horaires-des-lignes-dautocar-paco-gtfs",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84341,
+            "x-data-gov-fr-dataset-id": "6afae6588dfad1de0b09e685",
+            "x-data-gov-fr-res-title": "GTFS PACO - horaires théoriques (mis à jour automatiquement)",
+            "managed-by-script": true
+        },
+        {
+            "name": "transport-urbain-par-cable-courchevel-hiver-2026-2027",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84308/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/transport-urbain-par-cable-courchevel-hiver-2026-2027",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84308,
+            "x-data-gov-fr-dataset-id": "6afd5e41a3697c7e7888be56",
+            "x-data-gov-fr-res-title": "rmu_courchevel_hiver2627_20261117.zip",
+            "managed-by-script": true
+        },
+        {
+            "name": "offre-de-transport-du-reseau-mobilifees-roche-aux-fees-communaute",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84336/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-mobilifees-roche-aux-fees-communaute",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84336,
+            "x-data-gov-fr-dataset-id": "6b0ecf8d4446960a7a1a94af",
+            "x-data-gov-fr-res-title": "Offre théorique Mobilifées (GTFS)",
+            "managed-by-script": true
+        },
+        {
+            "name": "offre-de-transport-du-reseau-mobilifees-roche-aux-fees-communaute",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/422d9a16-b1f6-4499-b411-4a57c22ef548",
+            "x-data-gov-fr-res-title": "Perturbations et infos trafic Mobilifées (GTFS-RT)",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-mobilifees-roche-aux-fees-communaute",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84338,
+            "x-data-gov-fr-dataset-id": "6b0ecf8d4446960a7a1a94af",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "offre-de-transport-du-reseau-mobilifees-roche-aux-fees-communaute",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/04783771-73cb-48e5-8c15-96ed6a4e1ddc",
+            "x-data-gov-fr-res-title": "Données temps réel Mobilifées - Véhicules et horaires (GTFS-RT)",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-mobilifees-roche-aux-fees-communaute",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84337,
+            "x-data-gov-fr-dataset-id": "6b0ecf8d4446960a7a1a94af",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "gtfs-et-gtfs-rt-cdg-express-donnees-non-encore-definitives",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84347/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-cdg-express-donnees-non-encore-definitives",
+                "spdx-identifier": null
+            },
+            "x-data-gov-fr-res-id": 84347,
+            "x-data-gov-fr-dataset-id": "6b1ad1478484bd8ab106716f",
+            "x-data-gov-fr-res-title": "GTFS CDG Express",
+            "managed-by-script": true
+        },
+        {
+            "name": "gtfs-et-gtfs-rt-cdg-express-donnees-non-encore-definitives",
+            "type": "url",
+            "url": "https://proxy.transport.data.gouv.fr/resource/cdg-express-gtfs-rt-trip-update",
+            "x-data-gov-fr-res-title": "GTFS-RT Trip Update",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-cdg-express-donnees-non-encore-definitives",
+                "spdx-identifier": null
+            },
+            "x-data-gov-fr-res-id": 84356,
+            "x-data-gov-fr-dataset-id": "6b1ad1478484bd8ab106716f",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "gtfs-et-gtfs-rt-cdg-express-donnees-non-encore-definitives",
+            "type": "url",
+            "url": "https://proxy.transport.data.gouv.fr/resource/cdg-express-gtfs-rt-service-alert",
+            "x-data-gov-fr-res-title": "GTFS-RT Alert",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-cdg-express-donnees-non-encore-definitives",
+                "spdx-identifier": null
+            },
+            "x-data-gov-fr-res-id": 84355,
+            "x-data-gov-fr-dataset-id": "6b1ad1478484bd8ab106716f",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "reseau-couesnon-connexion",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84352/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/reseau-couesnon-connexion",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84352,
+            "x-data-gov-fr-dataset-id": "6b1feec8dc240b5bfce5fb5b",
+            "x-data-gov-fr-res-title": "Couesnon connexion Données théoriques",
+            "managed-by-script": true
+        },
+        {
+            "name": "reseau-couesnon-connexion",
+            "type": "url",
+            "url": "https://www.data.gouv.fr/api/1/datasets/r/9303a8bb-6649-4adc-88b1-793a34a942bc",
+            "x-data-gov-fr-res-title": "Couesnon Connexion Temps réel",
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/reseau-couesnon-connexion",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84351,
+            "x-data-gov-fr-dataset-id": "6b1feec8dc240b5bfce5fb5b",
+            "managed-by-script": true,
+            "spec": "gtfs-rt"
+        },
+        {
+            "name": "gtfs-4",
+            "type": "http",
+            "url": "https://transport.data.gouv.fr/resources/84353/download",
+            "fix": true,
+            "license": {
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-4",
+                "spdx-identifier": "etalab-2.0"
+            },
+            "x-data-gov-fr-res-id": 84353,
+            "x-data-gov-fr-dataset-id": "6b226c4da18bc2c3adfcf5c6",
+            "x-data-gov-fr-res-title": "Navette_urbaine_Pornic_septembre_2026_-_juillet_2027_ (1).zip",
+            "managed-by-script": true
         }
     ]
 }
