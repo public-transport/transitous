@@ -204,10 +204,11 @@
         {
             "name": "RMTejo-II",
             "type": "http",
-            "url": "https://bquelhas.github.io/brutemaps-data/gtfs/rmtejo-ii/rmtejo-ii.zip",
+            "url": "https://go.tmlmobilidade.pt/hub/api/v1/Y4FLB/plans?agency_code=24",
+            "function": "tmlmobilidade_latest",
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
-                "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
+                "url": "https://go.tmlmobilidade.pt"
             }
         }
     ]
