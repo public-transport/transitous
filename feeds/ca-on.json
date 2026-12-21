@@ -309,7 +309,9 @@
         {
             "name": "Ride-Norfolk",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-norfolk~county~on~ca"
+            "transitland-atlas-id": "f-norfolk~county~on~ca",
+            "skip": true,
+            "skip-reason": "Official GTFS archive expired on 2026-10-01; restore after Norfolk County publishes a current archive in its official ArcGIS catalogue"
         },
         {
             "name": "Sarnia-Transit",
@@ -399,12 +401,19 @@
         {
             "name": "York-Region-Transit",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dpz-yorkregiontransit"
+            "transitland-atlas-id": "f-dpz-yorkregiontransit",
+            "url-override": "https://tirs.yrt.ca/google/google_transit.zip"
         },
         {
             "name": "York-Region-Transit",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-yrt~rt"
+        },
+        {
+            "name": "York-Region-Transit",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://storage.googleapis.com/transit-terminal-alerts-bucket-production/yrt.pb"
         }
     ]
 }
