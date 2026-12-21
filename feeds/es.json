@@ -2010,6 +2010,27 @@
                     "ApiKey": "716dfb77-a51b-49a9-aadf-6aff45b798e4"
                 }
             }
+        },
+        {
+            "name": "Autobús-urbano-de-Santiago-de-Compostela",
+            "type": "http",
+            "url": "https://buses-compostela.github.io/gtfs.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-SA-4.0",
+                "url": "https://github.com/buses-compostela/buses-compostela.github.io#licence",
+                "attribution-text": "Concello de Santiago de Compostela, STELA"
+            }
+        },
+        {
+            "name": "Autobús-urbano-de-Santiago-de-Compostela",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://manueldeprada.com/stela-gtfs-rt/trip-updates.pb",
+            "license": {
+                "spdx-identifier": "CC-BY-SA-4.0",
+                "url": "https://github.com/buses-compostela/buses-compostela.github.io#licence",
+                "attribution-text": "Concello de Santiago de Compostela, STELA"
+            }
         }
     ]
 }
