@@ -380,6 +380,25 @@
             }
         },
         {
+            "name": "mor",
+            "type": "http",
+            "url": "https://helyi.morikozlekedes.hu/letoltes/gtfs.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://helyi.morikozlekedes.hu/fejlesztoknek.html"
+            }
+        },
+        {
+            "name": "mor",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://helyi.morikozlekedes.hu/gtfs-rt/alerts.pb",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://helyi.morikozlekedes.hu/fejlesztoknek.html"
+            }
+        },
+        {
             "name": "kaposvár",
             "type": "http",
             "url": "https://www.kaposbusz.hu/letoltheto-menetrend",
