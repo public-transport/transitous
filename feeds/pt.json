@@ -210,6 +210,16 @@
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://go.tmlmobilidade.pt"
             }
+        },
+        {
+            "name": "Flaviamobil",
+            "type": "http",
+            "url": "https://go.tmlmobilidade.pt/hub/api/v1/Y4FLB/plans?agency_code=59",
+            "function": "tmlmobilidade_latest",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://go.tmlmobilidade.pt"
+            }
         }
     ]
 }

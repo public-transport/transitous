@@ -11,9 +11,159 @@
     ],
     "sources": [
         {
-            "name": "dft-bods",
+            "name": "dft-bods-east-anglia",
             "type": "http",
-            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/all/",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-east-midlands",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_midlands/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-london",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/london/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-north-east",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/north_east/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-north-west",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/north_west/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-scotland",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/scotland/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-south-east",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_east/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-south-west",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_west/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-wales",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/wales/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-west-midlands",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/west_midlands/",
+            "fix": true,
+            "license": {
+                "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+                "attribution-text": "Data from Bus Open Data Service is licensed under the UK Open Government Licence (OGL) v3.0."
+            },
+            "drop-agency-names": [
+                "FlixBus"
+            ],
+            "keep-additional-fields": false,
+            "drop-shapes": true
+        },
+        {
+            "name": "dft-bods-yorkshire",
+            "type": "http",
+            "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/yorkshire/",
             "fix": true,
             "license": {
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",

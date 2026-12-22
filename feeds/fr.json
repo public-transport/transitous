@@ -10763,7 +10763,8 @@
             },
             "x-data-gov-fr-res-id": 82291,
             "managed-by-script": true,
-            "skip": false,
+            "skip": true,
+            "skip-reason": "feed empty, breaks import",
             "x-data-gov-fr-res-title": "Linéotim - Morlaix Communauté",
             "x-data-gov-fr-dataset-id": "66e4d27756fdff01d8227709",
             "script": "generic-coach-to-bus.lua"

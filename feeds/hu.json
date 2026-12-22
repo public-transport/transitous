@@ -170,6 +170,26 @@
             }
         },
         {
+            "name": "bkv-depot-trips",
+            "type": "http",
+            "url": "https://gy-mate.hu/gtfs/gtfs_hu_bkv_depot-trips.zip",
+            "fix": true,
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/gy-mate/gtfs-feeds/blob/25119c2b1ca0b01cb2e450ed0583aaff15297b48/license.txt"
+            }
+        },
+        {
+            "name": "bkv-depot-trips",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://gy-mate.hu/gtfs/rt/hu_bkv_depot-trips/TripUpdates.pb",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/gy-mate/gtfs-feeds/blob/25119c2b1ca0b01cb2e450ed0583aaff15297b48/license.txt"
+            }
+        },
+        {
             "name": "mol-bubi",
             "type": "url",
             "url": "https://gbfs.urbansharing.com/molbubi.hu/gbfs.json",

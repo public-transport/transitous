@@ -152,5 +152,7 @@ class Database:
             result.license.spdx_identifier = source.license.spdx_identifier
         if source.license.url:
             result.license.url = source.license.url
+        if source.license.attribution_text:
+            result.license.attribution_text = source.license.attribution_text
 
         return result

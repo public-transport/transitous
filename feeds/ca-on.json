@@ -31,6 +31,18 @@
             "transitland-atlas-id": "f-belleville~on~ca~rt"
         },
         {
+            "name": "Bike-Share-Toronto",
+            "type": "url",
+            "url": "https://toronto.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json",
+            "spec": "gbfs",
+            "license": {
+                "url": "https://www.toronto.ca/city-government/data-research-maps/open-data/open-data-licence/",
+                "publisher": "Bike Share Toronto",
+                "publisher-url": "https://bikesharetoronto.com/",
+                "attribution-text": "Contains information licensed under the Open Government Licence – Toronto."
+            }
+        },
+        {
             "name": "Brampton-Transit",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-dpz2-bramptontransit"
@@ -297,7 +309,9 @@
         {
             "name": "Ride-Norfolk",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-norfolk~county~on~ca"
+            "transitland-atlas-id": "f-norfolk~county~on~ca",
+            "skip": true,
+            "skip-reason": "Official GTFS archive expired on 2026-10-01; restore after Norfolk County publishes a current archive in its official ArcGIS catalogue"
         },
         {
             "name": "Sarnia-Transit",
@@ -387,12 +401,19 @@
         {
             "name": "York-Region-Transit",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dpz-yorkregiontransit"
+            "transitland-atlas-id": "f-dpz-yorkregiontransit",
+            "url-override": "https://tirs.yrt.ca/google/google_transit.zip"
         },
         {
             "name": "York-Region-Transit",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-yrt~rt"
+        },
+        {
+            "name": "York-Region-Transit",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://storage.googleapis.com/transit-terminal-alerts-bucket-production/yrt.pb"
         }
     ]
 }
