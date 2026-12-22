@@ -94,6 +94,13 @@ server {
         root /opt/motis/ui/;
     }
 
+    location = /debug-mirror {
+        internal;
+        proxy_pass http://10.11.1.7:80$request_uri;
+        proxy_connect_timeout 50ms;
+        proxy_read_timeout 50ms;
+    }
+
     proxy_ssl_server_name on;
     proxy_pass_header Server;
 
@@ -168,6 +175,9 @@ server {
     # Routes that are basically free for us don't need a rate limit
     location ~ ^/api/(v1|v2|v3|v4|v5|v6|v7|experimental)/(geocode|reverse-geocode|stoptimes|map/stops|map/levels|map/initial|trip|refresh-itinerary) {
         proxy_pass http://{{ item.vhost }}-backend$uri?$args;
+
+        #mirror /debug-mirror;
+
 
         limit_req zone=api_harmless burst=150 delay=20;
 
