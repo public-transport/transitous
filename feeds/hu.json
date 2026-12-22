@@ -417,7 +417,9 @@
             "name": "oroshaza",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://gtfs.gpspositions.net/storage/realtime/OROSH_V_ONK/vehicle_positions.pb"
+            "url": "https://gtfs.gpspositions.net/storage/realtime/OROSH_V_ONK/vehicle_positions.pb",
+            "skip": true,
+            "skip-reason": "We currently don't make use of vehicle positions feeds"
         },
         {
             "name": "oroshaza",
