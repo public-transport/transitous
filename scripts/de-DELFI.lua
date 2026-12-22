@@ -40,6 +40,33 @@ local intl_name_map = {
     { 101, "THA" },
 }
 
+-- Cross-border regional train lines that cz-CZPTT carries from end to end.
+-- Lines that run further into Germany (e.g. L7, RE2, RB95) have to stay:
+-- the Czech national feed ends at the first stations behind the border.
+local cz_cross_border_lines = {
+    ["DB Regio AG Südost"] = {
+        ["U28"] = true, -- Rumburk - Sebnitz - Bad Schandau - Děčín
+    },
+    ["Die Länderbahn GmbH"] = {
+        ["T7"] = true, -- Chomutov - Vejprty - Cranzahl
+    },
+    ["trilex - Die Länderbahn GmbH DLB1"] = {
+        ["T9"] = true, -- Liberec - Zittau - Mikulášovice
+    },
+}
+
+-- Regional trains that are already in the Czech national feed.
+-- Long-distance trains have to stay: DELFI splits them into one trip per operator,
+-- so removing the Czech part would break up direct connections like Berlin - Praha.
+function is_in_czech_feed(route)
+  if route:get_route_type() ~= 106 then
+    return false
+  end
+  local agency_name = route:get_agency():get_name()
+  local lines = cz_cross_border_lines[agency_name]
+  return agency_name == 'Ceske Drahy' or (lines ~= nil and lines[route:get_short_name()] == true)
+end
+
 function process_trip(trip)
   if trip:get_route():get_agency():get_name() == 'DB Fernverkehr AG' and is_number(trip:get_short_name()) then
     -- Format trip_short_name=`00123` to train number 123
@@ -82,12 +109,16 @@ function process_agency(agency)
 end
 
 function process_route(route)
+    if is_in_czech_feed(route) then
+      return false
+    end
+
     local agency_name = route:get_agency():get_name()
     local route_name = route:get_short_name()
     -- Change SkyTrain Düsseldorf to its full name
     if  route:get_short_name() == 'SkyT' then
         route:set_short_name("SkyTrain")
-        trip:set_route_type(405) --monorail under extended GTFS route types
+        route:set_route_type(405) --monorail under extended GTFS route types
     end
     -- Change Dortmund H-Bahn to route_type 405
     if agency_name == 'Dortmunder Stadtwerke Hochbahn' then
