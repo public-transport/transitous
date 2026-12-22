@@ -130,20 +130,6 @@ local route_agency_short_name_color_map = {
     ["12"] = { 0xFFA5A9AC, 0xFF221F21 },
     ["14"] = { 0xFFA5A9AC, 0xFF221F21 },
     ["15"] = { 0xFFA5A9AC, 0xFF221F21 }
-  },
-  ["Östgötatrafiken"] = {
-    ["14"] = { 0xFFF8A1D5, 0xFF000000 }, -- Linköping bus 14
-    ["15"] = { 0xFFF142AA, 0xFFFFFFFF }, -- Linköping bus 15
-    ["16"] = { 0xFFB10F8E, 0xFFFFFFFF }, -- Linköping bus 16
-    ["17"] = { 0xFF672290, 0xFFFFFFFF }, -- Linköping bus 17
-    ["18"] = { 0xFF158968, 0xFFFFFFFF }, -- Linköping bus 18
-    ["22"] = { 0xFFBDBCBC, 0xFF000000 }, -- Linköping bus 22
-    ["26"] = { 0xFFBDBCBC, 0xFF000000 }, -- Linköping bus 26
-    ["232"] = { 0xFFBDBCBC, 0xFF000000 }, -- Linköping bus 232
-    ["240"] = { 0xFFBDBCBC, 0xFF000000 }, -- Linköping bus 240
-    ["241"] = { 0xFFBDBCBC, 0xFF000000 }, -- Linköping bus 241
-    ["243"] = { 0xFFBDBCBC, 0xFF000000 }, -- Linköping bus 243
-    ["250"] = { 0xFFBDBCBC, 0xFF000000 }, -- Linköping bus 250
   }
 }
 
