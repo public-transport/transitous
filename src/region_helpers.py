@@ -271,3 +271,48 @@ def transport_victoria_latest_resource(source: HttpSource) -> HttpSource:
     url = requests.get('https://opendata.transport.vic.gov.au/api/3/action/package_show?id=gtfs-schedule').json()['result']['resources'][0]['url']
     source.url = url + source.url
     return source
+
+
+def tmlmobilidade_latest(source: HttpSource) -> HttpSource:
+    """
+    Pick the active operation GTFS plan published by the TML GO Hub for a network.
+
+    source.url is the GO Hub plans endpoint for an organisation, with optional selector
+    query parameters consumed here (not sent to the API):
+      https://go.tmlmobilidade.pt/hub/api/v1/Y4FLB/plans?agency_code=59
+    Use agency_name as well when an agency_code is reused by several networks in the
+    same organisation (e.g. ?agency_code=1&agency_name=Transdev). plan_id is also
+    supported to pin a specific active plan.
+    """
+    from urllib.parse import parse_qs, urlsplit, urlunsplit
+
+    parts = urlsplit(source.url)
+    params = parse_qs(parts.query)
+    api_url = urlunsplit((parts.scheme, parts.netloc, parts.path, "", ""))
+    response = requests.get(api_url, timeout=30)
+    response.raise_for_status()
+
+    active = [
+        p for p in response.json().get("data", [])
+        if p.get("is_active") and p.get("operation_gtfs_normalized_url")
+    ]
+    for field, value in (
+        ("agency_code", params.get("agency_code", [None])[0]),
+        ("agency_name", params.get("agency_name", [None])[0]),
+        ("_id", params.get("plan_id", [None])[0]),
+    ):
+        if value is not None:
+            active = [p for p in active if str(p.get(field)) == value]
+
+    if not active:
+        raise ValueError(f"No active TML GO Hub plan matches {source.url}")
+
+    today = datetime.now().strftime("%Y%m%d")
+
+    def rank(plan):
+        start = str(plan.get("active_from") or "")
+        end = str(plan.get("active_until") or "")
+        return (start <= today <= end, start, end)
+
+    source.url = max(active, key=rank)["operation_gtfs_normalized_url"]
+    return source
