@@ -8,7 +8,7 @@
 
 - name: Install delay-tracker executable
   get_url:
-    url: https://cloud.ghsq.de/s/BfAQb86e5qZWrf8/download/delay-tracker-x86_64
+    url: https://files.jbb.ghsq.de/bin/delay-tracker-x86_64
     dest: /usr/local/bin/delay-tracker
     mode: '0755'
 
@@ -20,7 +20,7 @@
 
 - name: Install transitous-gps-collector
   get_url:
-    url: https://cloud.ghsq.de/s/8FYsw7eXxfStoD5/download/transitous-gps-collector-x86_64
+    url: https://files.jbb.ghsq.de/bin/transitous-gps-collector-x86_64
     dest: /usr/local/bin/transitous-gps-collector
     mode: '0755'
 
