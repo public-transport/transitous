@@ -2632,7 +2632,7 @@
             "use-feed-proxy": true
         },
         {
-            "name": "Jelenia Góra",
+            "name": "Jelenia-Góra",
             "type": "http",
             "spec": "gtfs",
             "url": "https://api.zbiorkom.live/api6-open/jeleniaGora/gtfs/default",
@@ -2641,7 +2641,7 @@
             }
         },
         {
-            "name": "Jelenia Góra",
+            "name": "Jelenia-Góra",
             "type": "url",
             "spec": "gtfs-rt",
             "url": "https://api.zbiorkom.live/api6-open/jeleniaGora/gtfsRealtime/default/tripUpdates,serviceAlerts",
