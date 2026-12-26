@@ -2031,6 +2031,20 @@
                 "url": "https://github.com/buses-compostela/buses-compostela.github.io#licence",
                 "attribution-text": "Concello de Santiago de Compostela, STELA"
             }
+        },
+        {
+            "name": "Autobús-urbano-de-Vigo",
+            "type": "http",
+            "url": "https://datos.vigo.org/data/transporte/gtfs_vigo.zip",
+            "license": {
+                "spdx-identifier": "ODC-By-1.0",
+                "url": "https://datos-ckan.vigo.org/dataset/gtfs-vitrasa",
+                "attribution-text": "Fuente de los datos: Ayuntamiento de Vigo"
+            },
+            "fix": true,
+            "http-options": {
+                "fetch-interval-days": 1
+            }
         }
     ]
 }
