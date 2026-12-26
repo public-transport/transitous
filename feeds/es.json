@@ -1213,6 +1213,17 @@
             "script": "es-ouigo.lua"
         },
         {
+            "name": "iryo",
+            "type": "mobility-database",
+            "mdb-id": "mdb-3645",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://clementdesouche.fr/gtfs",
+                "attribution-text": "Clément Desouche, OpenStreetMap contributors"
+            },
+            "script": "es-iryo.lua"
+        },
+        {
             "name": "Pujol-autobuses",
             "type": "mobility-database",
             "fix": true,
