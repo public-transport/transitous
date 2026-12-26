@@ -195,11 +195,18 @@
         {
             "name": "Unir-AMP",
             "type": "http",
-            "url": "https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip",
+            "url": "https://raw.githubusercontent.com/bquelhas/gtfs-pt/main/unir/unir-tml.zip",
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
-                "url": "https://github.com/bquelhas/brutemaps-data/tree/main/gtfs"
+                "url": "https://github.com/bquelhas/gtfs-pt"
             }
+        },
+        {
+            "name": "Unir-AMP",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/vehicles/positions/gtfs.pb",
+            "derive-trip-updates": true
         },
         {
             "name": "Flaviamobil",
