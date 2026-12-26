@@ -45,8 +45,7 @@
         {
             "name": "Pierce-Transit",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-c22-piercetransit~soundtransit",
-            "fix": true
+            "transitland-atlas-id": "f-c22-piercetransit~soundtransit"
         },
         {
             "name": "Pierce-Transit",
@@ -246,12 +245,34 @@
         {
             "name": "Grays-Harbor-Transit",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-c22-graysharbortransit"
+            "transitland-atlas-id": "f-c22-graysharbortransit",
+            "extend-calendar": true
         },
         {
             "name": "Asotin-County-PTBA",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-asotincounty~wa~us"
+        },
+        {
+            "name": "Ellensburg-Central-Transit",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-central~transit~wa"
+        },
+        {
+            "name": "Pahto-Public-Passage",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-pahtopublicpassage~wa~us"
+        },
+        {
+            "name": "HopeSource",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-hopesource~wa~us"
+        },
+        {
+            "name": "People-for-People",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-c24-peopleforpeople"
         }
+
     ]
 }
