@@ -130,18 +130,6 @@
             "mdb-id": "mdb-2754"
         },
         {
-            "name": "Autobuses-interurbanos-de-la-Comunidad-de-Madrid",
-            "type": "http",
-            "url": "https://nap.transportes.gob.es/api/Fichero/download/1361",
-            "fix": true,
-            "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "b2be1741-ed99-41e7-99bf-924b32694633"
-                }
-            }
-        },
-        {
             "name": "Autobuses-Junta-de-Extremadura",
             "type": "http",
             "url": "https://nap.transportes.gob.es/api/Fichero/download/1769",
@@ -274,21 +262,6 @@
             "mdb-id": "mdb-2821"
         },
         {
-            "name": "Autobús-interurbano-Comunidad-Valenciana",
-            "type": "http",
-            "url": "https://nap.transportes.gob.es/api/Fichero/download/1526",
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            },
-            "fix": true,
-            "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
-                }
-            }
-        },
-        {
             "name": "Autobús-interurbano-de-Cataluña",
             "type": "mobility-database",
             "fix": true,
@@ -315,22 +288,6 @@
             "skip-reason": "expired"
         },
         {
-            "name": "Autobús-interurbano-de-Tenerife",
-            "type": "http",
-            "url": "https://nap.transportes.gob.es/api/Fichero/download/1331",
-            "fix": true,
-            "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
-                }
-            },
-            "license": {
-                "spdx-identifier": "CC-BY-4.0",
-                "url": "https://datos.tenerife.es/en/datos/conjuntos-de-datos/informacion-sobre-el-sistema-de-transporte-de-metropolitano-de-tenerife-tranvia?return=aHR0cHM6Ly9kYXRvcy50ZW5lcmlmZS5lcy9lbi9kYXRvcy9jb25qdW50b3MtZGUtZGF0b3M="
-            }
-        },
-        {
             "name": "Autobus-Madrid-Aranda-de-Duero-Burgo-de-Osma",
             "type": "mobility-database",
             "fix": true,
@@ -343,24 +300,6 @@
             "skip": true,
             "skip-reason": "Feed expired",
             "mdb-id": "mdb-2813"
-        },
-        {
-            "name": "Autobús-metropolitano-Barcelona",
-            "type": "http",
-            "url": "https://nap.transportes.gob.es/api/Fichero/download/1496",
-            "fix": true,
-            "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
-                }
-            }
-        },
-        {
-            "name": "Autobús-metropolitano-Barcelona",
-            "type": "mobility-database",
-            "mdb-id": "mdb-2368",
-            "spec": "gtfs-rt"
         },
         {
             "name": "Autobusos-de-Lleida",
@@ -471,12 +410,9 @@
             "type": "mobility-database",
             "fix": true,
             "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
-                }
+                "fetch-interval-days": 1
             },
-            "mdb-id": "mdb-2769"
+            "mdb-id": "tld-4890"
         },
         {
             "name": "Autobús-urbano-de-Huesca",
@@ -514,7 +450,9 @@
                     "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
                 }
             },
-            "mdb-id": "mdb-2783"
+            "mdb-id": "mdb-2783",
+            "skip": true,
+            "skip-reason": "Same as Guaguas-Municipales"
         },
         {
             "name": "Autobús-urbano-de-Mataró",
@@ -1339,7 +1277,9 @@
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "https://www.tib.org/ca/sobre-ctm/portal-de-transparencia/dades-obertes"
             },
-            "mdb-id": "mdb-2766"
+            "mdb-id": "mdb-2766",
+            "skip": true,
+            "skip-reason": "Same as Consorcio-de-Transportes-de-Mallorca"
         },
         {
             "name": "Transportes-de-Murcia",
@@ -1407,30 +1347,6 @@
                 }
             },
             "mdb-id": "mdb-2801"
-        },
-        {
-            "name": "Tranvía-Metropolitano-Barcelona",
-            "type": "http",
-            "url": "https://nap.transportes.gob.es/api/Fichero/download/1329",
-            "fix": true,
-            "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
-                }
-            }
-        },
-        {
-            "name": "Tranvía-Metropolitano-Besós-Barcelona",
-            "type": "http",
-            "url": "https://nap.transportes.gob.es/api/Fichero/download/1330",
-            "fix": true,
-            "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
-                }
-            }
         },
         {
             "name": "Trenes-y-tranvías-de-Alicante-y-Costa-Blanca",
@@ -1523,7 +1439,11 @@
         {
             "name": "Transportes-interurbanos-de-Tenerife-(TITSA)",
             "type": "mobility-database",
-            "mdb-id": "mdb-787"
+            "mdb-id": "mdb-787",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://datos.tenerife.es/es/datos/conjuntos-de-datos/informacion-sobre-el-sistema-de-transporte-de-titsa-en-tenerife"
+            }
         },
         {
             "name": "Consorcio-Regional-de-Transportes-de-Madrid-CRTM-I",
@@ -1557,11 +1477,6 @@
             "type": "mobility-database",
             "mdb-id": "mdb-795",
             "fix": true
-        },
-        {
-            "name": "TUVISA-(Transportes-Urbanos-de-Vitoria)",
-            "type": "mobility-database",
-            "mdb-id": "mdb-797"
         },
         {
             "name": "Àrea-Metropolitana-de-Barcelona-(AMB)",
@@ -1607,12 +1522,20 @@
         {
             "name": "Generalitat-Valenciana-(Intercity-bus)",
             "type": "mobility-database",
-            "mdb-id": "mdb-1870"
+            "mdb-id": "mdb-1870",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://dadesobertes.gva.es/dataset/tra-hyr-atmv-horaris-i-rutes"
+            }
         },
         {
             "name": "Consorcio-de-Transportes-de-Mallorca",
             "type": "mobility-database",
-            "mdb-id": "mdb-2141"
+            "mdb-id": "mdb-2141",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://www.tib.org/ca/sobre-ctm/portal-de-transparencia/dades-obertes"
+            }
         },
         {
             "name": "Empresa-Malagueña-de-Transportes-(EMT)",
@@ -1643,6 +1566,12 @@
             "mdb-id": "mdb-2359",
             "skip": true,
             "skip-reason": "Already in Transporte-metropolitano-de-Barcelona-(Bus-y-Metro)"
+        },
+        {
+            "name": "Àrea-Metropolitana-de-Barcelona-(AMB)",
+            "type": "mobility-database",
+            "mdb-id": "mdb-2368",
+            "spec": "gtfs-rt"
         },
         {
             "name": "Àrea-Metropolitana-de-Barcelona-(AMB)",
@@ -1798,7 +1727,9 @@
                 "headers": {
                     "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
                 }
-            }
+            },
+            "skip": true,
+            "skip-reason": "Same as KBus-Barakaldo"
         },
         {
             "name": "Sopela-Town-Hall",
@@ -1822,7 +1753,9 @@
                 "headers": {
                     "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
                 }
-            }
+            },
+            "skip": true,
+            "skip-reason": "Same as ErandioBus"
         },
         {
             "name": "Lázara-Coaches",
@@ -1931,19 +1864,25 @@
         {
             "name": "Syndicat-des-Mobilités-Pays-Basque-Adour",
             "type": "mobility-database",
-            "mdb-id": "tdg-80701"
+            "mdb-id": "tdg-80701",
+            "skip": true,
+            "skip-reason": "Same as fr offre-transport-du-reseau-txik-txak"
         },
         {
             "name": "Syndicat-des-Mobilités-Pays-Basque-Adour",
             "type": "mobility-database",
             "mdb-id": "tdg-80702",
-            "spec": "gtfs-rt"
+            "spec": "gtfs-rt",
+            "skip": true,
+            "skip-reason": "Same as fr offre-transport-du-reseau-txik-txak"
         },
         {
             "name": "Syndicat-des-Mobilités-Pays-Basque-Adour",
             "type": "mobility-database",
             "mdb-id": "tdg-80703",
-            "spec": "gtfs-rt"
+            "spec": "gtfs-rt",
+            "skip": true,
+            "skip-reason": "Same as fr offre-transport-du-reseau-txik-txak"
         },
         {
             "name": "Guaguas-Municipales",
@@ -1956,11 +1895,6 @@
             "mdb-id": "tld-4324",
             "skip": true,
             "skip-reason": "Same as from NAP"
-        },
-        {
-            "name": "TranspRober",
-            "type": "mobility-database",
-            "mdb-id": "tld-4890"
         },
         {
             "name": "Autobuses-urbanos-de-Burgos",
