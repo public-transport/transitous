@@ -541,7 +541,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Jastrzębie-Zdrój",
@@ -551,7 +553,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Rybnik",
@@ -567,7 +571,9 @@
             "url": "https://api.zbiorkom.live/api6-open/kutno/gtfs/default",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Kutno",
@@ -577,7 +583,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Dąbrówka",
@@ -617,7 +625,9 @@
             "fix": true,
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Olsztyn",
@@ -627,7 +637,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Warsaw-Ferries",
@@ -656,7 +668,9 @@
             "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/MINSK",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Mińsk-Mazowiecki",
@@ -666,7 +680,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Gorzów-Wielkopolski",
@@ -777,7 +793,9 @@
             "fix": true,
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Legnica",
@@ -787,7 +805,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Grodziskie-Przewozy-Autobusowe",
@@ -840,7 +860,9 @@
             "url": "https://api.zbiorkom.live/api6-open/przemysl/gtfs/default",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Przemyśl",
@@ -850,7 +872,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Suwałki",
@@ -860,7 +884,9 @@
             "fix": true,
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Suwałki",
@@ -870,7 +896,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "PKS-Nova",
@@ -1068,7 +1096,7 @@
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
             "skip": true,
-            "skip-reason": "Feed expired, will be available again later in 2026"
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Leszno",
@@ -1079,7 +1107,8 @@
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
             "use-feed-proxy": true,
-            "skip": true
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Płońsk",
@@ -1166,7 +1195,9 @@
             "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/PRUSZKOW",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Goleniów",
@@ -1420,7 +1451,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Kołobrzeg",
@@ -1430,7 +1463,9 @@
             "use-feed-proxy": true,
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Starachowice",
@@ -1440,7 +1475,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Starachowice",
@@ -1450,7 +1487,9 @@
             "use-feed-proxy": true,
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Piotrków-Trybunalski",
@@ -1460,7 +1499,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Piotrków-Trybunalski",
@@ -1470,7 +1511,9 @@
             "use-feed-proxy": true,
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Manikar-Stronie-Slaskie",
@@ -1648,7 +1691,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Niepołomice",
@@ -1658,7 +1703,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Chełm",
@@ -1668,7 +1715,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Chełm",
@@ -1678,7 +1727,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Cieszyn",
@@ -1688,7 +1739,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Cieszyn",
@@ -1698,7 +1751,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Kraśnik",
@@ -1708,7 +1763,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Kraśnik",
@@ -1718,7 +1775,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Mielec",
@@ -1728,7 +1787,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Mielec",
@@ -1738,7 +1799,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Ostrołęka",
@@ -1748,7 +1811,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Ostrołęka",
@@ -1758,7 +1823,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Płock",
@@ -1768,7 +1835,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Płock",
@@ -1778,7 +1847,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Tarnów",
@@ -1795,7 +1866,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Bolesławiec",
@@ -1805,7 +1878,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Gmina-Tczew",
@@ -1814,7 +1889,9 @@
             "url": "https://api.zbiorkom.live/api6-open/tczew/gtfs/GMINATCZEW",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Gmina-Tczew",
@@ -1824,7 +1901,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Gryfino",
@@ -1833,7 +1912,9 @@
             "url": "https://api.zbiorkom.live/api6-open/szczecin/gtfs/GRYFINO",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Gryfino",
@@ -1843,7 +1924,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Ostrowiec-Świętokrzyski",
@@ -1852,7 +1935,9 @@
             "url": "https://api.zbiorkom.live/api6-open/ostrowiecSwietokrzyski/gtfs/default",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Ostrowiec-Świętokrzyski",
@@ -1862,7 +1947,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Stalowa-Wola",
@@ -1871,7 +1958,9 @@
             "url": "https://api.zbiorkom.live/api6-open/stalowaWola/gtfs/default",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Stalowa-Wola",
@@ -1881,7 +1970,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Zgierz",
@@ -1891,7 +1982,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "fix": true
+            "fix": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Zgierz",
@@ -1901,7 +1994,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Włocławek",
@@ -1919,7 +2014,9 @@
             "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfs/default",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Zakopane",
@@ -1929,7 +2026,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Polskie-Koleje-Linowe",
@@ -1938,7 +2037,9 @@
             "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfs/PKL",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Polskie-Koleje-Linowe",
@@ -1948,7 +2049,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "POLSCA-Baltic-Ferries",
@@ -1966,7 +2069,9 @@
             "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/PWR",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Polinka",
@@ -1976,7 +2081,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Radomsko",
@@ -1985,7 +2092,9 @@
             "url": "https://api.zbiorkom.live/api6-open/radomsko/gtfs/default",
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
-            }
+            },
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Radomsko",
@@ -1995,7 +2104,9 @@
             "license": {
                 "url": "https://api.zbiorkom.live/api6-open/license"
             },
-            "use-feed-proxy": true
+            "use-feed-proxy": true,
+            "skip": true,
+            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         }
     ]
 }
