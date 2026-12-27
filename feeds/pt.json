@@ -43,6 +43,7 @@
             "name": "Carris",
             "type": "mobility-database",
             "mdb-id": "mdb-2929",
+            "script": "pt-carris.lua",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -71,7 +72,8 @@
         {
             "name": "Comboios-de-Portugal(CP)",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-eyc-cp"
+            "transitland-atlas-id": "f-eyc-cp",
+            "script": "pt-cp.lua"
         },
         {
             "name": "Comboios-de-Portugal(CP)",
