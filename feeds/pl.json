@@ -1546,7 +1546,9 @@
             "url": "https://files.girlc.at/gtfs/miastkowo.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "skip": true,
+            "skip-reason": "Feed expired, maintainer is looking into it"
         },
         {
             "name": "Mława",
@@ -1604,7 +1606,8 @@
             "url": "https://files.girlc.at/gtfs/wolsztyn.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "MKS-Jasło",
