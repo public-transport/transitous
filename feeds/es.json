@@ -1321,7 +1321,9 @@
                 "headers": {
                     "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
                 }
-            }
+            },
+            "skip": true,
+            "skip-reason": "Not updated since April 2026, use Transports-Metropolitans-de-Barcelona-(TMB)"
         },
         {
             "name": "Transporte-público-de-la-Isla-de-Mallorca",
@@ -1639,8 +1641,7 @@
             "name": "Transports-Metropolitans-de-Barcelona-(TMB)",
             "type": "mobility-database",
             "mdb-id": "mdb-2359",
-            "skip": true,
-            "skip-reason": "Already in Transporte-metropolitano-de-Barcelona-(Bus-y-Metro)"
+            "fix": true
         },
         {
             "name": "Àrea-Metropolitana-de-Barcelona-(AMB)",
