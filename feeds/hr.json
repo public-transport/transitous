@@ -149,9 +149,7 @@
         {
             "name": "crikvenica",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/crikvenica/crikvenica.zip",
-            "skip": true,
-            "skip-reason": "Feed expired"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/crikvenica/crikvenica.zip"
         },
         {
             "name": "opatija",
@@ -165,9 +163,7 @@
         {
             "name": "porec",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/porec/porec.zip",
-            "skip": true,
-            "skip-reason": "Feed expired"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/porec/porec.zip"
         },
         {
             "name": "sveta-nedelja",
