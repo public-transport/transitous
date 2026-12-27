@@ -7,5 +7,7 @@ end
 
 function process_trip(trip)
         trip:set_compulsory_reservation(true)
-        trip:set_display_name('FR')
+        -- the route id is the train number
+        trip:set_short_name(trip:get_route():get_id())
+        trip:set_display_name('FR ' .. trip:get_route():get_id())
 end

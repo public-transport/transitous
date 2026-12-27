@@ -41,6 +41,12 @@ end
 
 function process_trip(trip)
     local product = trip:get_route():get_short_name()
+
+    -- FR 6xxx only run in France: they are in the feed of Trenitalia France, which has real time
+    if product == "FR" and trip:get_short_name():find("^6%d%d%d$") then
+        return false
+    end
+
     trip:set_display_name(product .. " " .. trip:get_short_name())
     if compulsory_reservation[product] then
         trip:set_compulsory_reservation(true)
