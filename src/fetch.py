@@ -238,6 +238,7 @@ def download_http_source(
     while urls_to_try:
         name, url = urls_to_try.pop(0)
         try:
+            last_modified_server = None
             if not source.options.method:
                 # Fetch last modification time from the server
                 server_headers = \
@@ -245,18 +246,24 @@ def download_http_source(
                                 allow_redirects=True,
                                 **request_options).headers
 
-                # If server version is older, return
-                last_modified_server = None
+                # If the server version is the one we have, return
                 if "last-modified" in server_headers:
                     last_modified_server = email.utils.parsedate_to_datetime(
                         server_headers["last-modified"])
 
-                    if last_modified and last_modified_server <= last_modified:
+                    # The local file has the modification time of the server.
+                    # An older file is new to us too, e.g. if the url changed,
+                    # but a cache may just not be up to date.
+                    if last_modified and (
+                            last_modified_server == last_modified
+                            or name == "cache-url"
+                            and last_modified_server < last_modified):
                         return None
 
             # Tell the server not to send data if it is older
             # than what we have
-            if last_modified:
+            headers.pop("if-modified-since", None)
+            if last_modified and not last_modified_server:
                 headers["if-modified-since"] = last_modified \
                     .strftime("%a, %d %b %Y %X %Z")
 
