@@ -281,6 +281,15 @@
             }
         },
         {
+            "name": "Los-Reginas",
+            "type": "mobility-database",
+            "mdb-id": "mdb-3522",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/juanmacuevas/ferrynorte-gtfs/blob/main/LICENSE.md"
+            }
+        },
+        {
             "name": "Autobus-Madrid-Aranda-de-Duero-Burgo-de-Osma",
             "type": "mobility-database",
             "fix": true,
