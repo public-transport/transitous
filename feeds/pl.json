@@ -1435,9 +1435,7 @@
             "url": "https://api.zbiorkom.live/api6-open/leszno/gtfs/default",
             "license": {
                 "spdx-identifier": "MIT"
-            },
-            "skip": true,
-            "skip-reason": "Feed expired, will be available again later in 2026"
+            }
         },
         {
             "name": "Leszno",
@@ -1447,8 +1445,7 @@
             "license": {
                 "spdx-identifier": "MIT"
             },
-            "use-feed-proxy": true,
-            "skip": true
+            "use-feed-proxy": true
         },
         {
             "name": "Płońsk",
