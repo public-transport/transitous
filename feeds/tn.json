@@ -5,7 +5,8 @@
             "name": "UABS-Banlieue-Sahel",
             "type": "mobility-database",
             "mdb-id": "mdb-1016",
-            "extend-calendar": true
+            "extend-calendar": true,
+            "script": "tn-sncft.lua"
         },
         {
             "name": "SRTMedenine",
