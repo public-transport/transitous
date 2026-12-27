@@ -88,7 +88,7 @@
         {
             "name": "Jarosław",
             "type": "http",
-            "url": "https://github.com/rozkladnik/gtfs-pwik-jaroslaw/releases/latest/download/gtfs.zip",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs/jr_urban.zip",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             },
@@ -98,7 +98,7 @@
             "name": "Jarosław",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://github.com/rozkladnik/gtfs-pwik-jaroslaw/raw/refs/heads/main/alerts.pb",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/jr_urban.pb",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
