@@ -313,7 +313,7 @@
             "name": "TransportGZM",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://mkuran.pl/gtfs/gzm.zip",
+            "url": "https://data.odt.org.pl/gtfs/gzm-extend-gtfs.zip",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -1019,7 +1019,8 @@
             "url": "https://files.girlc.at/gtfs/polbus.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Tczew",
@@ -1076,7 +1077,8 @@
             "url": "https://files.girlc.at/gtfs/radzymin.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Łomianki",
@@ -1157,15 +1159,16 @@
             "url": "https://files.girlc.at/gtfs/czosnow.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Oborniki-Śląskie",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://feed.gtfs.cc/oborniki-slaskie/gtfs.zip",
+            "url": "https://files.girlc.at/gtfs/oborniki_slaskie.zip",
             "license": {
-                "spdx-identifier": "MIT"
+                "spdx-identifier": "CC0-1.0"
             }
         },
         {
@@ -1215,7 +1218,8 @@
             "url": "https://files.girlc.at/gtfs/aleksandrow_lodzki.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Częstochowa",
@@ -1305,7 +1309,8 @@
             "url": "https://files.girlc.at/gtfs/wieliszew.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Zamość",
@@ -1560,7 +1565,8 @@
             "url": "https://files.girlc.at/gtfs/powiat_nowodworski.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Skawina",
@@ -1569,7 +1575,8 @@
             "url": "https://files.girlc.at/gtfs/skawina.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Stryków",
