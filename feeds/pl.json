@@ -147,9 +147,9 @@
         {
             "name": "Kielce",
             "type": "http",
-            "url": "https://api.zbiorkom.live/api6-open/kielce/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -157,9 +157,9 @@
             "name": "Kielce",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/kielce/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -167,18 +167,18 @@
             "name": "Radom",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/radom/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Radom",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/radom/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -186,19 +186,19 @@
             "name": "Warszawa",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/default",
+            "url": "TODO",
             "fix": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Warszawa",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -240,18 +240,18 @@
         {
             "name": "Gdynia",
             "type": "http",
-            "url": "https://api.zbiorkom.live/api6-open/tricity/gtfs/GDYNIA",
-            "license":{
-                "url": "https://api.zbiorkom.live/api6-open/license"
+            "url": "TODO",
+            "license": {
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Gdynia",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/tricity/gtfsRealtime/GDYNIA/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -266,19 +266,19 @@
             "name": "Lublin",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/lublin/gtfs/default",
+            "url": "TODO",
             "fix": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Lublin",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/lublin/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -286,18 +286,18 @@
             "name": "Elbląg",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/elblag/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Elbląg",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/elblag/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -333,18 +333,18 @@
             "name": "TransportGZM",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/gzm/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "TransportGZM",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/gzm/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -352,18 +352,18 @@
             "name": "Koleje-Małopolskie-ald",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/mld/gtfs/MLD",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Koleje-Małopolskie-ald",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/mld/gtfsRealtime/MLD/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -458,9 +458,9 @@
             "name": "MPK-Wrocław",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -468,9 +468,9 @@
             "name": "MPK-Wrocław",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -478,9 +478,9 @@
             "name": "Łódź",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/lodz/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -488,9 +488,9 @@
             "name": "Łódź",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/lodz/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -568,9 +568,9 @@
             "name": "Jastrzębie-Zdrój",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/rybnik/gtfs/JASTRZEBIE",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -578,9 +578,9 @@
             "name": "Jastrzębie-Zdrój",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/rybnik/gtfsRealtime/JASTRZEBIE/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -588,9 +588,9 @@
             "name": "Rybnik",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/rybnik/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -598,9 +598,9 @@
             "name": "Rybnik",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/rybnik/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -608,18 +608,18 @@
             "name": "Kutno",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/kutno/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Kutno",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/kutno/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -657,19 +657,19 @@
             "name": "Olsztyn",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/olsztyn/gtfs/default",
+            "url": "TODO",
             "fix": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Olsztyn",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/olsztyn/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -697,18 +697,18 @@
             "name": "Mińsk-Mazowiecki",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/MINSK",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Mińsk-Mazowiecki",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfsRealtime/MINSK/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -716,18 +716,18 @@
             "name": "Gorzów-Wielkopolski",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/gorzow/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Gorzów-Wielkopolski",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/gorzow/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -771,9 +771,9 @@
             "name": "Kombus-Kórnik",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/poznan/gtfs/KOMBUS",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -781,9 +781,9 @@
             "name": "Kombus-Kórnik",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/poznan/gtfsRealtime/KOMBUS/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -807,9 +807,9 @@
             "name": "Słupsk",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/slupsk/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -817,9 +817,9 @@
             "name": "Słupsk",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/slupsk/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -837,19 +837,19 @@
             "name": "Legnica",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/legnica/gtfs/default",
+            "url": "TODO",
             "fix": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Legnica",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/legnica/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -857,9 +857,9 @@
             "name": "Grodziskie-Przewozy-Autobusowe",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/GPA",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "drop-shapes": true
         },
@@ -867,9 +867,9 @@
             "name": "Grodziskie-Przewozy-Autobusowe",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfsRealtime/GPA/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -907,18 +907,18 @@
             "name": "Przemyśl",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/przemysl/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Przemyśl",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/przemysl/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -926,19 +926,19 @@
             "name": "Suwałki",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/suwalki/gtfs/default",
+            "url": "TODO",
             "fix": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Suwałki",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/suwalki/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1133,9 +1133,9 @@
             "name": "Leszno",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/leszno/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "skip": true,
             "skip-reason": "Feed expired, will be available again later in 2026"
@@ -1144,9 +1144,9 @@
             "name": "Leszno",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/leszno/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true,
             "skip": true
@@ -1176,9 +1176,9 @@
             "name": "Zielona-Góra",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/zielonaGora/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1186,9 +1186,9 @@
             "name": "Zielona-Góra",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/zielonaGora/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1243,9 +1243,9 @@
             "name": "Pruszków",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/PRUSZKOW",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
@@ -1271,18 +1271,18 @@
             "type": "http",
             "spec": "gtfs",
             "fix": true,
-            "url": "https://api.zbiorkom.live/api6-open/czestochowa/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Częstochowa",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/czestochowa/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1509,9 +1509,9 @@
             "name": "Kołobrzeg",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/kolobrzeg/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1519,19 +1519,19 @@
             "name": "Kołobrzeg",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/kolobrzeg/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "use-feed-proxy": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Starachowice",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/starachowice/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1539,19 +1539,19 @@
             "name": "Starachowice",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/starachowice/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "use-feed-proxy": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Piotrków-Trybunalski",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/piotrkowTrybunalski/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1559,10 +1559,10 @@
             "name": "Piotrków-Trybunalski",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/piotrkowTrybunalski/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "use-feed-proxy": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
@@ -1662,18 +1662,18 @@
             "name": "Pabianice",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/lodz/gtfs/PABIANICE",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Pabianice",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/lodz/gtfsRealtime/PABIANICE/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1747,9 +1747,9 @@
             "name": "Niepołomice",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/krakow/gtfs/NIEPOLOMICE",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1757,9 +1757,9 @@
             "name": "Niepołomice",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/krakow/gtfsRealtime/NIEPOLOMICE/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1767,9 +1767,9 @@
             "name": "Chełm",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/chelm/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1777,9 +1777,9 @@
             "name": "Chełm",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/chelm/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1787,9 +1787,9 @@
             "name": "Cieszyn",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/cieszyn/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1797,9 +1797,9 @@
             "name": "Cieszyn",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/cieszyn/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1807,9 +1807,9 @@
             "name": "Kraśnik",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/krasnik/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1817,9 +1817,9 @@
             "name": "Kraśnik",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/krasnik/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1827,9 +1827,9 @@
             "name": "Mielec",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/mielec/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1837,9 +1837,9 @@
             "name": "Mielec",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/mielec/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1847,9 +1847,9 @@
             "name": "Ostrołęka",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/ostroleka/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1857,9 +1857,9 @@
             "name": "Ostrołęka",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/ostroleka/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1867,9 +1867,9 @@
             "name": "Płock",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/plock/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1877,9 +1877,9 @@
             "name": "Płock",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/plock/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1887,9 +1887,9 @@
             "name": "Tarnów",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/tarnow/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1897,9 +1897,9 @@
             "name": "Tarnów",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/tarnow/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1907,9 +1907,9 @@
             "name": "Bolesławiec",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/boleslawiec/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -1917,9 +1917,9 @@
             "name": "Bolesławiec",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/boleslawiec/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1927,18 +1927,18 @@
             "name": "Gmina-Tczew",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/tczew/gtfs/GMINATCZEW",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Gmina-Tczew",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/tczew/gtfsRealtime/GMINATCZEW/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1946,18 +1946,18 @@
             "name": "Gryfino",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/szczecin/gtfs/GRYFINO",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Gryfino",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/szczecin/gtfsRealtime/GRYFINO/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1965,18 +1965,18 @@
             "name": "Ostrowiec-Świętokrzyski",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/ostrowiecSwietokrzyski/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Ostrowiec-Świętokrzyski",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/ostrowiecSwietokrzyski/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -1984,18 +1984,18 @@
             "name": "Stalowa-Wola",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/stalowaWola/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Stalowa-Wola",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/stalowaWola/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -2003,9 +2003,9 @@
             "name": "Zgierz",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/lodz/gtfs/ZGIERZ",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "fix": true
         },
@@ -2013,9 +2013,9 @@
             "name": "Zgierz",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/lodz/gtfsRealtime/ZGIERZ/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -2032,18 +2032,18 @@
             "name": "Zakopane",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Zakopane",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -2051,18 +2051,18 @@
             "name": "Polskie-Koleje-Linowe",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfs/PKL",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Polskie-Koleje-Linowe",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfsRealtime/PKL/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -2079,18 +2079,18 @@
             "name": "Polinka",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/PWR",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Polinka",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/wroclaw/gtfsRealtime/PWR/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         },
@@ -2098,18 +2098,18 @@
             "name": "Radomsko",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/radomsko/gtfs/default",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             }
         },
         {
             "name": "Radomsko",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/radomsko/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "TODO",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "TODO"
             },
             "use-feed-proxy": true
         }
