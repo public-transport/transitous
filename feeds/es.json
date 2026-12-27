@@ -275,17 +275,12 @@
         },
         {
             "name": "Autobús-interurbano-de-Navarra",
-            "type": "http",
-            "url": "https://nap.transportes.gob.es/api/Fichero/download/1164",
-            "fix": true,
-            "http-options": {
-                "fetch-interval-days": 1,
-                "headers": {
-                    "ApiKey": "e8143a1e-d12e-4a01-9b08-caf3071e4853"
-                }
-            },
-            "skip": true,
-            "skip-reason": "expired"
+            "type": "mobility-database",
+            "mdb-id": "mdb-2150",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://datosabiertos.navarra.es/es/dataset/transporte-p-blico-interurbano-regular-de-viajeros-en-autob-s"
+            }
         },
         {
             "name": "Autobus-Madrid-Aranda-de-Duero-Burgo-de-Osma",
