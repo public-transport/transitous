@@ -71,7 +71,8 @@
         {
             "name": "Comboios-de-Portugal(CP)",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-eyc-cp"
+            "transitland-atlas-id": "f-eyc-cp",
+            "script": "pt-cp.lua"
         },
         {
             "name": "Comboios-de-Portugal(CP)",

@@ -23,6 +23,7 @@
             "type": "http",
             "url": "https://www.hzpp.hr/api/v1/repository/download/852f76d2-8df3-4957-b30b-dc4b88b1caca",
             "url-override": "https://gitlab.com/api/v4/projects/vekejsn%2Fgtfs-generators/packages/generic/hzpp-gtfs/latest/hzpp_gtfs.zip",
+            "script": "hr-hz.lua",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }

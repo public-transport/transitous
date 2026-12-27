@@ -202,6 +202,7 @@
             "name": "elron",
             "type": "http",
             "url": "https://eu-gtfs.remix.com/elron.zip",
+            "script": "ee-elron.lua",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
