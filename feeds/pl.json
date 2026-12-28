@@ -1050,18 +1050,18 @@
             "type": "http",
             "spec": "gtfs",
             "url": "https://files.girlc.at/gtfs/augustow.zip",
-            "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/augustow/augustow",
+            "url-override": "https://liveride.pl/api/opendata/augustow/static.zip",
             "license": {
-                "spdx-identifier": "MIT"
+                "spdx-identifier": "CC-BY-4.0"
             }
         },
         {
             "name": "Augustów",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/augustow/augustow",
+            "url": "https://liveride.pl/api/opendata/augustow/realtime.pb",
             "license": {
-                "spdx-identifier": "MIT"
+                "spdx-identifier": "CC-BY-4.0"
             },
             "use-feed-proxy": true
         },
