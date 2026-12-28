@@ -36,6 +36,7 @@
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-ktmb",
             "fix": true,
+            "script": "my-ktmb.lua",
             "extend-calendar": true
         },
         {

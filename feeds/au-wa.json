@@ -10,7 +10,8 @@
             "name": "Transperth",
             "type": "mobility-database",
             "mdb-id": "mdb-1086",
-            "fix": true
+            "fix": true,
+            "script": "au-wa-transwa.lua"
         }
     ]
 }

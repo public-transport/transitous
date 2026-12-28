@@ -8,7 +8,7 @@ listen {
 }
 
 namespace "rp" {
-  format = "[$time_local] $host rl=$request_length urt=\"$upstream_response_time\" rt=$request_time bbs=$body_bytes_sent s=$status ph=\"$upstream_addr\" uri=\"$uri\" sp=\"$server_protocol\" gz=\"$sent_http_content_encoding\" l=\"$http_accept_language\" ua=\"$http_user_agent\" cc=\"$geoip2_country_code\""
+  format = "[$time_local] $host urt=\"$upstream_response_time\" rt=$rt bbs=$body_bytes_sent s=$status ph=\"$upstream_addr\" uri=\"$uri\" sp=\"$server_protocol\" gz=\"$sent_http_content_encoding\" l=\"$http_accept_language\" ua=\"$http_user_agent\" cc=\"$geoip2_country_code\""
 
   source {
     files = ["/var/log/nginx/metrics.log"]
@@ -29,7 +29,7 @@ namespace "rp" {
 
   relabel "uri" {
     from         = "uri"
-    match "/+api/(v[0-9]{1,2}|experimental)/(health|geocode|reverse-geocode|stoptimes|map/stops|map/initial|map/trips|map/routes|map/levels|refresh-itinerary|rentals|trip|plan|one-to-all|one-to-many|one-to-many-intermodal|debug).*" {
+    match "^/+api/(v[0-9]{1,2}|experimental)/(health|geocode|reverse-geocode|stoptimes|map/stops|map/initial|map/trips|map/routes|map/levels|refresh-itinerary|rentals|trip|plan|one-to-all|one-to-many-intermodal|one-to-many|debug).*" {
       replacement = "/api/$1/$2"
     }
 

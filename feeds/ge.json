@@ -9,7 +9,8 @@
         {
             "name": "georgian-railway",
             "type": "http",
-            "url": "https://georailway.com/gtfs/georgian-railway.zip"
+            "url": "https://georailway.com/gtfs/georgian-railway.zip",
+            "script": "ge-georgian-railway.lua"
         },
         {
             "name": "tbilisi-transport-company",
