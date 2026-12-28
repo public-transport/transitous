@@ -230,7 +230,8 @@
         {
             "name": "Gdańsk",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-ztm~gdansk"
+            "transitland-atlas-id": "f-ztm~gdansk",
+            "fix": true
         },
         {
             "name": "Gdańsk",
@@ -664,7 +665,8 @@
             "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/olsztyn/olsztyn",
             "license": {
                 "spdx-identifier": "MIT"
-            }
+            },
+            "fix": true
         },
         {
             "name": "Olsztyn",
@@ -2070,7 +2072,7 @@
             "name": "Zakopane",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://github.com/sembsa/zakopane-rozklad-jazdy/blob/claude/schedule-maps-integration-dgmu5r/zakopane-gtfs.zip"
+            "url": "https://github.com/sembsa/zakopane-rozklad-jazdy/raw/refs/heads/claude/schedule-maps-integration-dgmu5r/zakopane-gtfs.zip"
         },
         {
             "name": "Polskie-Koleje-Linowe",
