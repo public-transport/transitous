@@ -32,6 +32,11 @@
             "url": "https://jbb.ghsq.de/gtfs/ua-ukrzaliznytsya.gtfs.zip"
         },
         {
+            "name": "swrailway",
+            "type": "http",
+            "url": "https://jbb.ghsq.de/gtfs/ua-swrailway.gtfs.zip"
+        },
+        {
             "name": "lviv-suburban-rail",
             "type": "http",
             "url": "https://api.lad.lviv.ua/rail/gtfs.zip"
