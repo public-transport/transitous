@@ -115,6 +115,10 @@ function process_route(route)
 
     local agency_name = route:get_agency():get_name()
     local route_name = route:get_short_name()
+    -- Tram D Strasbourg - Kehl: already in the French feed of the CTS, with all its stops
+    if agency_name == 'Offenburg' and route_name == 'D' and route:get_route_type() == 0 then
+      return false
+    end
     -- Change SkyTrain Düsseldorf to its full name
     if  route:get_short_name() == 'SkyT' then
         route:set_short_name("SkyTrain")
