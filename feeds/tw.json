@@ -17,6 +17,7 @@
                 "attribution-text": "Ministry of Transportation and Communications Transportation Data Circulation Service Platform"
             },
             "fix": true,
+            "script": "tw-taiwan-tdx.lua",
             "fetch-interval-days": 1,
             "keep-additional-fields": false
         }

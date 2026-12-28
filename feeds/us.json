@@ -28,7 +28,8 @@
         {
             "name": "Brightline",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-brightline~trails"
+            "transitland-atlas-id": "f-brightline~trails",
+            "script": "generic-rail-to-long-distance.lua"
         },
         {
             "name": "Brightline",

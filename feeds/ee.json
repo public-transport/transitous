@@ -194,14 +194,13 @@
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
-            "script": "generic-bus-to-coach.lua",
-            "skip": true,
-            "skip-reason": "expired"
+            "script": "generic-bus-to-coach.lua"
         },
         {
             "name": "elron",
             "type": "http",
             "url": "https://eu-gtfs.remix.com/elron.zip",
+            "script": "ee-elron.lua",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }

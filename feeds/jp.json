@@ -583,9 +583,7 @@
         {
             "name": "鹿児島市コミュニティバス「あいばす」",
             "type": "mobility-database",
-            "mdb-id": "jbda-kagoshimacity-aibus",
-            "skip": true,
-            "skip-reason": "expired"
+            "mdb-id": "jbda-kagoshimacity-aibus"
         },
         {
             "name": "河北町営バス",
@@ -995,9 +993,7 @@
         {
             "name": "小菅村営バス",
             "type": "mobility-database",
-            "mdb-id": "jbda-kosugevillage-kosugesoneibus",
-            "skip": true,
-            "skip-reason": "expired"
+            "mdb-id": "jbda-kosugevillage-kosugesoneibus"
         },
         {
             "name": "神津島村営バス",
@@ -1195,24 +1191,19 @@
             "name": "万葉線",
             "type": "mobility-database",
             "mdb-id": "jbda-manyosen-manyosen",
-            "skip": true,
-            "skip-reason": "expired"
+            "fix": true
         },
         {
             "name": "万葉線",
             "type": "mobility-database",
             "mdb-id": "jbda-manyosen-manyosen-tu",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "万葉線",
             "type": "mobility-database",
             "mdb-id": "jbda-manyosen-manyosen-vp",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "益田市乗合タクシー",
@@ -1583,33 +1574,25 @@
         {
             "name": "永井バス",
             "type": "mobility-database",
-            "mdb-id": "jbda-nagai-unyu-Nagaibus",
-            "skip": true,
-            "skip-reason": "expired"
+            "mdb-id": "jbda-nagai-unyu-Nagaibus"
         },
         {
             "name": "永井バス",
             "type": "mobility-database",
             "mdb-id": "jbda-nagai-unyu-Nagaibus-sa",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "永井バス",
             "type": "mobility-database",
             "mdb-id": "jbda-nagai-unyu-Nagaibus-tu",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "永井バス",
             "type": "mobility-database",
             "mdb-id": "jbda-nagai-unyu-Nagaibus-vp",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "長井市営バス",
@@ -2030,25 +2013,19 @@
         {
             "name": "小矢部市営バス",
             "type": "mobility-database",
-            "mdb-id": "jbda-oyabecity-oyabecitybus",
-            "skip": true,
-            "skip-reason": "expired"
+            "mdb-id": "jbda-oyabecity-oyabecitybus"
         },
         {
             "name": "小矢部市営バス",
             "type": "mobility-database",
             "mdb-id": "jbda-oyabecity-oyabecitybus-tu",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "小矢部市営バス",
             "type": "mobility-database",
             "mdb-id": "jbda-oyabecity-oyabecitybus-vp",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "reihoku-kanko-Reihokukanko-Localbus",
@@ -2068,9 +2045,7 @@
         {
             "name": "栗東市　くりちゃんバス",
             "type": "mobility-database",
-            "mdb-id": "jbda-rittocity-rittoukurichanbus",
-            "skip": true,
-            "skip-reason": "expired"
+            "mdb-id": "jbda-rittocity-rittoukurichanbus"
         },
         {
             "name": "龍ケ崎市コミュニティバス",
@@ -3302,24 +3277,19 @@
             "name": "新幹線生地、石田三日市、愛本、電動ミニバス",
             "type": "mobility-database",
             "mdb-id": "jbda-kurobecity-shinkansenikuji-ishida-aimoto-minibus",
-            "skip": true,
-            "skip-reason": "expired"
+            "fix": true
         },
         {
             "name": "新幹線生地、石田三日市、愛本、電動ミニバス",
             "type": "mobility-database",
             "mdb-id": "jbda-kurobecity-shinkansenikuji-ishida-aimoto-minibus-tu",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "新幹線生地、石田三日市、愛本、電動ミニバス",
             "type": "mobility-database",
             "mdb-id": "jbda-kurobecity-shinkansenikuji-ishida-aimoto-minibus-vp",
-            "spec": "gtfs-rt",
-            "skip": true,
-            "skip-reason": "expired"
+            "spec": "gtfs-rt"
         },
         {
             "name": "ぷらっと号",
@@ -3535,9 +3505,7 @@
         {
             "name": "田辺市住民バス",
             "type": "mobility-database",
-            "mdb-id": "jbda-tanabecity-Jumin-Bus",
-            "skip": true,
-            "skip-reason": "expired"
+            "mdb-id": "jbda-tanabecity-Jumin-Bus"
         },
         {
             "name": "三好市営バス",
