@@ -855,14 +855,20 @@
             "name": "Grodziskie-Przewozy-Autobusowe",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.odt.org.pl/feed/55/google_transit.zip",
+            "url": "https://liveride.pl/api/opendata/gpa/static.zip",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            },
             "drop-shapes": true
         },
         {
             "name": "Grodziskie-Przewozy-Autobusowe",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.odt.org.pl/feed/rt/18/trip_update/",
+            "url": "https://liveride.pl/api/opendata/gpa/realtime.pb",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            }
             "use-feed-proxy": true
         },
         {
