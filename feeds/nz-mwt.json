@@ -12,8 +12,9 @@
     "sources": [
         {
             "name": "Horizons-Regional-Council",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-rck-horizons~regional~council"
+             "type": "http",
+            "spec": "gtfs",
+            "url": "https://www.goconnect.org.nz/media/vpifjqgl/hrc_gtfs_production.zip"
         },
         {
             "name": "Flamingo-Palmerston-North",
