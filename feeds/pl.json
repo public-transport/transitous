@@ -2071,24 +2071,7 @@
             "name": "Zakopane",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfs/default",
-            "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
-        },
-        {
-            "name": "Zakopane",
-            "type": "url",
-            "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/zakopane/gtfsRealtime/default/tripUpdates,serviceAlerts",
-            "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "use-feed-proxy": true,
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
+            "url": "https://github.com/sembsa/zakopane-rozklad-jazdy/blob/claude/schedule-maps-integration-dgmu5r/zakopane-gtfs.zip"
         },
         {
             "name": "Polskie-Koleje-Linowe",
