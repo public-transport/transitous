@@ -597,7 +597,10 @@
             "name": "Rybnik",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://data.odt.org.pl/gtfs/rybnik-gtfs.zip",
+            "url": "https://km.rybnik.pl/download/attachment/643/gtfs-kmr.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
+            },
             "fix": true
         },
         {
