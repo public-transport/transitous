@@ -440,6 +440,9 @@
             "type": "http",
             "spec": "gtfs",
             "url": "https://data.odt.org.pl/gtfs/wroclaw-gtfs.zip",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            },
             "fix": true
         },
         {
