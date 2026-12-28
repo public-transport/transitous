@@ -1749,25 +1749,8 @@
             "name": "Niepołomice",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/krakow/gtfs/NIEPOLOMICE",
-            "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "fix": true,
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
-        },
-        {
-            "name": "Niepołomice",
-            "type": "url",
-            "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/krakow/gtfsRealtime/NIEPOLOMICE/tripUpdates,serviceAlerts",
-            "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "use-feed-proxy": true,
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
+            "url": "https://time4busplatform.com/pub/api/gtfs/download/niepolomice.zip?api_key=SdXO6AjhBbSjqMSlBvRwGd8lftn-ylSUlU_p1h7L1Vw",
+            "fix": true
         },
         {
             "name": "Chełm",
