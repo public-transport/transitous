@@ -199,6 +199,18 @@
             "transitland-atlas-id": "f-9mu-northcountytransitdistrict"
         },
         {
+            "name": "NCTD",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9mu-northcountytransitdistrict~rt",
+            "url-override": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-northcountrytransitdistrict~rt&feed_type=trip"
+        },
+        {
+            "name": "Catalina-Express",
+            "spec": "gtfs",
+            "type": "url",
+            "url": "https://github.com/catenarytransit/catalina-express-schedule/releases/download/latest/catalina_express.zip"
+        }.
+        {
             "name": "Monterey-Salinas-Transit",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-9q9-monterey~salinastransit"
