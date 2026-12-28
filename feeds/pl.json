@@ -468,20 +468,42 @@
             "type": "http",
             "spec": "gtfs",
             "url": "https://files.girlc.at/gtfs/bialystok.zip",
+            "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/bialystok/bkm",
             "license": {
-                "spdx-identifier": "CC0-1.0"
+                "spdx-identifier": "MIT"
             },
             "fix": true
+        },
+        {
+            "name": "Białystok",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/bialystok/bkm",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Wschód-Express",
             "type": "http",
             "spec": "gtfs",
             "url": "https://files.girlc.at/gtfs/wschod_express.zip",
+            "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/bialystok/wschodexpress",
             "license": {
-                "spdx-identifier": "CC0-1.0"
+                "spdx-identifier": "MIT"
             },
             "fix": true
+        },
+        {
+            "name": "Wschód-Express",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/bialystok/wschodexpress",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "PKS-Nova-Supraśl",
@@ -498,10 +520,21 @@
             "type": "http",
             "spec": "gtfs",
             "url": "https://files.girlc.at/gtfs/turosn_koscielna.zip",
+            "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/bialystok/turosn",
             "license": {
-                "spdx-identifier": "CC0-1.0"
+                "spdx-identifier": "MIT"
             },
             "fix": true
+        },
+        {
+            "name": "Turośń-Kościelna",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/bialystok/turosn",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Sochaczew",
@@ -618,23 +651,26 @@
             }
         },
         {
+        {
             "name": "Olsztyn",
             "type": "http",
             "spec": "gtfs",
             "url": "https://gtfs.olsztyn.eu/GTFS.zip",
-            "fix": true,
+            "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/olsztyn/olsztyn",
             "license": {
-                
-            },
+                "spdx-identifier": "MIT"
+            }
         },
         {
             "name": "Olsztyn",
             "type": "url",
             "spec": "gtfs-rt",
             "url": "https://gtfs.olsztyn.eu/trip_updates.bin",
+            "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/olsztyn/olsztyn",
             "license": {
-                
-            }
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Warsaw-Ferries",
@@ -1003,9 +1039,20 @@
             "type": "http",
             "spec": "gtfs",
             "url": "https://files.girlc.at/gtfs/augustow.zip",
+            "url-override": "https://czyprzyjedzie.eu/api/open-data/getGTFSStatic/augustow/augustow",
             "license": {
-                "spdx-identifier": "CC0-1.0"
+                "spdx-identifier": "MIT"
             }
+        },
+        {
+            "name": "Augustów",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/augustow/augustow",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Polbus",
