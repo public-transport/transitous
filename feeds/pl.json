@@ -1079,10 +1079,18 @@
             "type": "http",
             "spec": "gtfs",
             "url": "https://files.girlc.at/gtfs/tczew.zip",
+            "url-override": "https://time4busplatform.com/pub/api/gtfs/download/tczew.zip?api_key=Q-_Fzr8agW99Z09Iu9EFXGOEKSR8UWL2sljElfM94cs",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
             "fix": true
+        },
+        {
+            "name": "Tczew",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://time4busplatform.com/pub/api/gtfs/rt/tczew?api_key=Q-_Fzr8agW99Z09Iu9EFXGOEKSR8UWL2sljElfM94cs",
+            "use-feed-proxy": true
         },
         {
             "name": "Plusbus",
@@ -1751,6 +1759,13 @@
             "spec": "gtfs",
             "url": "https://time4busplatform.com/pub/api/gtfs/download/niepolomice.zip?api_key=SdXO6AjhBbSjqMSlBvRwGd8lftn-ylSUlU_p1h7L1Vw",
             "fix": true
+        },
+        {
+            "name": "Niepołomice",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://time4busplatform.com/pub/api/gtfs/rt/niepolomice?api_key=SdXO6AjhBbSjqMSlBvRwGd8lftn-ylSUlU_p1h7L1Vw",
+            "use-feed-proxy": true
         },
         {
             "name": "Chełm",
