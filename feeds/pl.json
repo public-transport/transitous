@@ -621,25 +621,20 @@
             "name": "Olsztyn",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/olsztyn/gtfs/default",
+            "url": "https://gtfs.olsztyn.eu/GTFS.zip",
             "fix": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                
             },
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
         },
         {
             "name": "Olsztyn",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/olsztyn/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "https://gtfs.olsztyn.eu/trip_updates.bin",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "use-feed-proxy": true,
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
+                
+            }
         },
         {
             "name": "Warsaw-Ferries",
