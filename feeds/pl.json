@@ -54,7 +54,7 @@
         {
             "name": "Rzeszów",
             "type": "http",
-            "url": "https://www.mpkrzeszow.pl/gtfs/latest.zip",
+            "url": "https://kmrzeszow.live/gtfs/latest.zip",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -63,7 +63,7 @@
             "name": "Rzeszów",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://www.mpkrzeszow.pl/gtfs/rt/gtfsrt.pb",
+            "url": "https://kmrzeszow.live/gtfs/rt/gtfsrt.pb",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -71,7 +71,7 @@
         {
             "name": "PKS-Rzeszów",
             "type": "http",
-            "url": "https://www.mpkrzeszow.pl/gtfs-pks/latest.zip",
+            "url": "https://kmrzeszow.live/gtfs-pks/latest.zip",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -80,7 +80,7 @@
             "name": "PKS-Rzeszów",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://www.mpkrzeszow.pl/gtfs-pks/rt/gtfsrt.pb",
+            "url": "https://kmrzeszow.live/gtfs-pks/rt/gtfsrt.pb",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
