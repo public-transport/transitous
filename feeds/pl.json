@@ -826,25 +826,29 @@
             "name": "Legnica",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/legnica/gtfs/default",
+            "url": "https://gtfs.legnica.eu/static/GTFS.zip",
             "fix": true,
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
+                "url": "https://opendata.legnica.eu/open-data.php"
+            }
         },
         {
             "name": "Legnica",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/legnica/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "url": "https://gtfs.legnica.eu/realtime/trip_updates_RG.json",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "use-feed-proxy": true,
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
+                "url": "https://opendata.legnica.eu/open-data.php"
+            }
+        },
+        {
+            "name": "Legnica",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://gtfs.legnica.eu/realtime/alerts_RG.json",
+            "license": {
+                "url": "https://opendata.legnica.eu/open-data.php"
+            }
         },
         {
             "name": "Grodziskie-Przewozy-Autobusowe",
