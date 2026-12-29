@@ -571,38 +571,61 @@
             "fix": true
         },
         {
+            "name": "Rybnik",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs/western_silesia.zip?agency_id=kmr",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
+            },
+            "fix": true
+        },
+        {
+            "name": "Rybnik",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/western_silesia.pb?agency_id=kmr",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
+            }
+        },
+        {
+            "name": "Żory",
+            "type": "http",
+            "spec": "gtfs",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs/western_silesia.zip?agency_id=bkm",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
+            },
+            "fix": true
+        },
+        {
+            "name": "Żory",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/western_silesia.pb?agency_id=bkm",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
+            }
+        },
+        {
             "name": "Jastrzębie-Zdrój",
             "type": "http",
             "spec": "gtfs",
-            "url": "https://api.zbiorkom.live/api6-open/rybnik/gtfs/JASTRZEBIE",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs/western_silesia.zip?agency_id=mzk",
             "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
+                "spdx-identifier": "CC-BY-4.0"
             },
-            "fix": true,
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
+            "fix": true
         },
         {
             "name": "Jastrzębie-Zdrój",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://api.zbiorkom.live/api6-open/rybnik/gtfsRealtime/JASTRZEBIE/tripUpdates,serviceAlerts",
-            "license": {
-                "url": "https://api.zbiorkom.live/api6-open/license"
-            },
-            "use-feed-proxy": true,
-            "skip": true,
-            "skip-reason": "zbiorkom.live license is not compatible with Transitous usage policy"
-        },
-        {
-            "name": "Rybnik",
-            "type": "http",
-            "spec": "gtfs",
-            "url": "https://km.rybnik.pl/download/attachment/643/gtfs-kmr.zip",
+            "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/western_silesia.pb?agency_id=mzk",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
-            },
-            "fix": true
+            }
         },
         {
             "name": "Kutno",
