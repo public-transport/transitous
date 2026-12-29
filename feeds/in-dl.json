@@ -30,7 +30,8 @@
                     "Content-Type": "application/x-www-form-urlencoded"
                 }
             },
-            "function": "delhi_gov_in_csrf"
+            "function": "delhi_gov_in_csrf",
+            "extend-calendar": true
         }
     ]
 }
