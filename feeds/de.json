@@ -15,6 +15,15 @@
     ],
     "sources": [
         {
+            "name": "HVV",
+            "type": "http",
+            "url": "https://suche.transparenz.hamburg.de/api/3/action/package_show?id=hvv-fahrplandaten-gtfs-dezember-2026-bis-dezember-2027",
+            "license": {
+                "spdx-identifier": "DL-DE-BY-2.0"
+            },
+            "function": "data_gov_gr_latest_resource"
+        },
+        {
             "name": "DELFI",
             "type": "http",
             "url": "https://www.opendata-oepnv.de/ht/de/datensaetze/sharing?tx_vrrkit_view%5Bsharing%5D=eyJkYXRhc2V0IjoiZGV1dHNjaGxhbmR3ZWl0ZS1zb2xsZmFocnBsYW5kYXRlbi1ndGZzIn0",

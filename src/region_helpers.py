@@ -214,13 +214,13 @@ def data_gov_gr_latest_resource(source: HttpSource) -> HttpSource:
 
     gtfs_resources = [
         r for r in resources
-        if r.get("last_modified")
+        if r.get("last_modified") or r.get("created")
         and not r.get("downloadall_datapackage_hash")
     ]
 
     source.url = max(
         gtfs_resources,
-        key=lambda r: datetime.fromisoformat(r["last_modified"])
+        key=lambda r: datetime.fromisoformat(r["last_modified"] or r["created"])
     )["url"]
 
     return source
