@@ -57,14 +57,3 @@ We recommend that you use an established standard license, as listed [here](http
 - **Stable, permanent download URL.**
   If the url changes, old data may be used in Transitous or your agency will temporarily not be covered until you or a contributor updates the URL on our side.
 - **Allow automated downloads.** CAPTCHAS make it impossible to retrieve up to date data from you, since we need to fetch hundreds of sources every day.
-
-## IP-Addresses
-
-We download sources with the user-agent header `transitous.org` from the
-following IP-addresses:
-
-- `90.187.116.41` (rt.triptix.de)
-- `130.83.165.222` (transitous.motis-project.de)
-- `130.133.110.30` / `2001:470:51c5:babe::30:1`
-  (crunchy.spline.inf.fu-berlin.de)
-- `130.133.110.91` / `2001:470:51c5:babe::91:1` (vm-motis.spline.inf.fu-berlin.de)
