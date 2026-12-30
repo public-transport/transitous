@@ -581,15 +581,6 @@
             "fix": true
         },
         {
-            "name": "Rybnik",
-            "type": "url",
-            "spec": "gtfs-rt",
-            "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/western_silesia.pb?agency_id=kmr",
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            }
-        },
-        {
             "name": "Żory",
             "type": "http",
             "spec": "gtfs",
@@ -600,15 +591,6 @@
             "fix": true
         },
         {
-            "name": "Żory",
-            "type": "url",
-            "spec": "gtfs-rt",
-            "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/western_silesia.pb?agency_id=bkm",
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            }
-        },
-        {
             "name": "Jastrzębie-Zdrój",
             "type": "http",
             "spec": "gtfs",
@@ -617,15 +599,6 @@
                 "spdx-identifier": "CC-BY-4.0"
             },
             "fix": true
-        },
-        {
-            "name": "Jastrzębie-Zdrój",
-            "type": "url",
-            "spec": "gtfs-rt",
-            "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/western_silesia.pb?agency_id=mzk",
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            }
         },
         {
             "name": "Kutno",
