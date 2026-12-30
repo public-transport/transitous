@@ -1,3 +1,16 @@
+---
+#template: home.html
+title: Transitous Data Archive
+social:
+  cards_layout_options:
+    title: Transitous Data Archive
+---
+
+<!--
+SPDX-FileCopyrightText: None
+SPDX-License-Identifier: CC0-1.0
+-->
+
 # Transitous Data Archive
 
 Since October 2026, we have maintained an archive of all Transitous data. Schedules in GTFS and NeTEx formats are archived daily, and real-time data in GTFS-RT and SIRI formats is archived every 5 minutes. Unchanged files are not stored again. For more details on the archiving process, see the [Archiver Repository](https://gitlab.com/bahnvorhersage/transitous_data_archiver).
