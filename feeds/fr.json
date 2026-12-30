@@ -4316,7 +4316,8 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "Horaires théoriques M'Covoit Ligne Plus",
-            "x-data-gov-fr-dataset-id": "6153ad37bdd43d6e72b0681a"
+            "x-data-gov-fr-dataset-id": "6153ad37bdd43d6e72b0681a",
+            "script": "generic-to-ride-sharing.lua"
         },
         {
             "name": "agence-agglobus--83304",
