@@ -286,6 +286,30 @@ def download_http_source(
     raise Exception(errors)
 
 
+def write_error_report(path: Path, errors: dict[str, str]):
+    """
+    Stores the errors of the latest run by source name, with the time since
+    which the source has been failing in every run.
+    """
+    previous = {}
+    if path.exists():
+        with open(path, "r") as f:
+            previous = json.load(f)
+
+    now = datetime.now(tz=timezone.utc).isoformat(timespec="seconds")
+    report = {}
+    for name, message in errors.items():
+        entry = previous.get(name, {"since": now, "runs": 0})
+        report[name] = {"since": entry["since"],
+                        "runs": entry["runs"] + 1,
+                        "message": message}
+
+    temp_file = path.parent / f".tmp-{path.name}"
+    with open(temp_file, "w") as f:
+        json.dump(report, f, indent=4, ensure_ascii=False)
+    os.rename(temp_file, path)
+
+
 class Fetcher:
     transitland_atlas: transitland.Atlas
     licensing: Licensing
@@ -466,11 +490,15 @@ class Fetcher:
         metadata_filename = metadata.name
         region_name = metadata_filename[:metadata_filename.rfind('.')]
 
-        errors = 0
+        errors: dict[str, str] = {}
 
         outdir = Path("out/")
         if not outdir.exists():
             os.mkdir(outdir)
+
+        download_dir = Path("downloads/")
+        if not download_dir.exists():
+            os.mkdir(download_dir)
 
         for source in region.sources:
             if source.skip:
@@ -497,10 +525,6 @@ class Fetcher:
             if source.spec != "gtfs" and source.spec != "netex":
                 continue
 
-            download_dir = Path("downloads/")
-            if not download_dir.exists():
-                os.mkdir(download_dir)
-
             download_path = download_dir.absolute() / download_name
             output_path = outdir.absolute() / download_name
 
@@ -511,7 +535,7 @@ class Fetcher:
                 new_data = self.fetch_source(download_path, source)
             except Exception as e:
                 eprint(f"Error: Could not fetch {region_name}-{source.name}: {e}")
-                errors += 1
+                errors[source.name] = str(e)
                 continue
 
             # Nothing new was downloaded, and data is already processed
@@ -527,12 +551,14 @@ class Fetcher:
                 self.postprocess(source, download_path, output_path)
             except Exception as e:
                 eprint(f"Error: Could not postprocess {region_name}-{source.name}: {e}")
-                errors += 1
+                errors[source.name] = str(e)
 
             print()
             sys.stdout.flush()
 
-        return errors
+        write_error_report(download_dir / f"{region_name}.errors.json", errors)
+
+        return len(errors)
 
 
 if __name__ == "__main__":

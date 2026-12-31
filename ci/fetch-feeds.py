@@ -11,7 +11,7 @@ import multiprocessing
 import concurrent.futures
 import requests
 import json
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 if len(sys.argv) < 2:
     print("Argument run-reason is missing.")
@@ -23,8 +23,32 @@ feed_dir = Path("feeds/")
 repo = "public-transport/transitous"
 bot_account = "transitous-bot"
 
+# Only report sources that have been failing for this long
+report_after = timedelta(days=1)
+# GitHub rejects issue bodies over 262144 bytes
+max_log_size = 50000
 
-def create_feed_error_issue(feed: Path, details: str, github_token: str) -> None:
+
+def summarize_errors(feed: Path, started: datetime) -> str:
+    """
+    Lists the sources that have been failing for longer than report_after.
+    """
+    report_path = Path("downloads/") / f"{feed.stem}.errors.json"
+    if not report_path.exists() \
+            or report_path.stat().st_mtime < started.timestamp():
+        return "Fetching was aborted, so no source in this file was updated."
+
+    with open(report_path) as f:
+        report = json.load(f)
+
+    return "\n".join(
+        f"- `{name}`, failing since {error['since']} ({error['runs']} runs): "
+        f"`{error['message'][:300]}`"
+        for name, error in report.items()
+        if started - datetime.fromisoformat(error["since"]) >= report_after)
+
+
+def create_feed_error_issue(feed: Path, summary: str, details: str, github_token: str) -> None:
     issue_title = f"Error fetching '{feed}'"
 
     # Check if an error issue already exists
@@ -50,31 +74,9 @@ def create_feed_error_issue(feed: Path, details: str, github_token: str) -> None
         maintainers = json.load(f)["maintainers"]
         assignees = [maintainer["github"] for maintainer in maintainers]
 
-    time_string = datetime.now(tz=timezone.utc).strftime("%Y-%m-%d %H:%M:%S %Z")
-
-    if response.json()["total_count"] > 0:
-        issues = response.json()["items"]
-        for issue in issues:
-            if issue["title"] == issue_title:
-                # Update the issue with the new error
-                issue_number = issue["number"]
-
-                issue_text = \
-f"""
-{issue['body']}
-
-On **{time_string}**
-```{details}```
-"""
-                requests.patch(
-                    f"https://api.github.com/repos/{repo}/issues/{issue_number}",
-                    headers={"Authorization": f"Bearer {github_token}"},
-                    json={"body": issue_text},
-                )
-                print(f"Updated error issue for {feed}")
-                return
-
     mentions = " ".join(map(lambda a: "@" + a, assignees))
+    time_string = datetime.now(tz=timezone.utc).strftime("%Y-%m-%d %H:%M:%S %Z")
+    log = details.encode()[-max_log_size:].decode(errors="ignore")
 
     issue_text = \
 f"""
@@ -84,10 +86,33 @@ An error occured while fetching a feed from [`{feed}`]({feed_permalink}).
 If the error is not temporary, please consider replacing or removing the feed.
 Thanks!
 
-Here are the logs of the error(s):
-On **{time_string}**:
-```{details}```
+{summary}
+
+Log of the latest failed run, on **{time_string}**:
+```
+{log}
+```
 """
+
+    if response.json()["total_count"] > 0:
+        issues = response.json()["items"]
+        for issue in issues:
+            if issue["title"] == issue_title:
+                # Update the issue with the new error
+                issue_number = issue["number"]
+
+                response = requests.patch(
+                    f"https://api.github.com/repos/{repo}/issues/{issue_number}",
+                    headers={"Authorization": f"Bearer {github_token}"},
+                    json={"body": issue_text},
+                )
+                if response.status_code < 200 or response.status_code >= 300:
+                    print(f"Error updating issue for {feed}")
+                    print(response.json())
+                    return
+
+                print(f"Updated error issue for {feed}")
+                return
 
     # Create an issue on the repository
     response = requests.post(
@@ -109,6 +134,7 @@ On **{time_string}**:
 
 
 def do_fetch(feed: Path):
+    started = datetime.now(tz=timezone.utc)
     try:
         details = subprocess.check_output(
             ["./src/fetch.py", feed], stderr=subprocess.STDOUT
@@ -117,8 +143,11 @@ def do_fetch(feed: Path):
     except subprocess.CalledProcessError as error:
         print(f"Error fetching {feed}:")
         print(error.output.decode())
-        if "GITHUB_TOKEN" in os.environ:
-            create_feed_error_issue(feed, error.output.decode(), os.environ["GITHUB_TOKEN"])
+        summary = summarize_errors(feed, started)
+        if not summary:
+            print("Not reporting an issue yet, the error may be temporary")
+        elif "GITHUB_TOKEN" in os.environ:
+            create_feed_error_issue(feed, summary, error.output.decode(), os.environ["GITHUB_TOKEN"])
         else:
             print("Can't report issue, because no token is set")
 
