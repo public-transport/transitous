@@ -15,6 +15,15 @@
     ],
     "sources": [
         {
+            "name": "HVV",
+            "type": "http",
+            "url": "https://suche.transparenz.hamburg.de/api/3/action/package_show?id=hvv-fahrplandaten-gtfs-dezember-2026-bis-dezember-2027",
+            "license": {
+                "spdx-identifier": "DL-DE-BY-2.0"
+            },
+            "function": "data_gov_gr_latest_resource"
+        },
+        {
             "name": "DELFI",
             "type": "http",
             "url": "https://www.opendata-oepnv.de/ht/de/datensaetze/sharing?tx_vrrkit_view%5Bsharing%5D=eyJkYXRhc2V0IjoiZGV1dHNjaGxhbmR3ZWl0ZS1zb2xsZmFocnBsYW5kYXRlbi1ndGZzIn0",
@@ -61,7 +70,18 @@
                 "Nachtverkehr",
                 "Nachtverkehr Ausstieg",
                 "Tram CTS-Strasbourg",
-                "SNCF"
+                "SNCF",
+                "Bus Binder & Wolf",
+                "Bus Sonstige / Private",
+                "Stadtverkehr Pforzheim",
+                "PKP Intercity",
+                "CD",
+                "Autobusy Karlovy Vary",
+                "Tschechische Republik (Sonstige)",
+                "CSAD-Liberec",
+                "Stadtverkehr Mühlacker",
+                "Willi Maisch GmbH",
+                "Bus Müller-Reisen"
             ],
             "http-options": {
                 "fetch-interval-days": 2
@@ -94,8 +114,8 @@
         {
             "name": "DELFI",
             "type": "url",
-            "spec": "gtfs-rt",
-            "url": "http://2a00-12d8-700e-0-9a12-3eb4-e927-3d9a.has-a.name/feed/feed.pb",
+            "spec": "siri",
+            "url": "http://2a00-12d8-700e-0-9a12-3eb4-e927-3d9a.has-a.name/feed/siri/feed.xml",
             "license": {
                 "spdx-identifier": "CC-BY-4.0",
                 "url": "http://[2a00:12d8:700e:0:9a12:3eb4:e927:3d9a]/feed/LICENSE.txt"
@@ -107,6 +127,7 @@
             "type": "http",
             "url": "https://www.vbb.de/vbbgtfs",
             "fix": true,
+            "script": "de-VBB-VBN.lua",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -116,6 +137,10 @@
             "type": "url",
             "spec": "gtfs-rt",
             "url": "https://production.gtfsrt.vbb.de/data",
+            "use-feed-proxy": true,
+            "headers": {
+                "user-agent": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBSOS9icUpZVlEya1hGM0V3cHBiOFNXdC9wbHA4UTBGK0UwMnRUb09kTGhnCmt6RjhQNXNBT3RUdERPUEgvcGhGNVZXZmRhaTlCMzZMYXNGRlhHdFE1a0UKLS0tIE5MTmQwejlRNlY4T2NRejRXMEFuMG9WVm9LdGF2SDAyUjZvaUM0aEhxRjgKp6h5l5NXvbdBbpLvCVN8PejH05eVVMpqQZrLKDnZ4S2Tpy17WONLTfBbVa71HKIjw2K8ozhuYfiEMQJ2gVn6"
+            },
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -131,7 +156,7 @@
                 "metronom Eisenbahngesellschaft mbH",
                 "NordWestBahn"
             ],
-            "script": "de-VBN.lua",
+            "script": "de-VBB-VBN.lua",
             "http-options": {
                 "fetch-interval-days": 1
             },
@@ -177,6 +202,23 @@
             }
         },
         {
+            "name": "faehreneuburg",
+            "type": "http",
+            "url": "https://gy-mate.hu/gtfs/gtfs_de_faehreneuburg.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://github.com/gy-mate/gtfs-feeds/blob/f6be8f491c9204bc4d0e678e0a1723c0acb7f97d/license.txt"
+            }
+        },
+        {
+            "name": "sommerbergbahn-wildbad",
+            "type": "http",
+            "url": "http://raw.githubusercontent.com/wittighausen/gtfs-stuff/main/gtfs_sommerbergbahn_wildbad.zip",
+            "license": {
+                "spdx-identifier": "CC0-1.0"
+            }
+        },
+        {
             "name": "RegioRadStuttgart",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-regioradstuttgart~stuttgart~gbfs"
@@ -189,12 +231,14 @@
         {
             "name": "KVV.nextbike",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-kvv~nextbike~karlsruhe~gbfs"
+            "transitland-atlas-id": "f-kvv~nextbike~karlsruhe~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/nextbike_fg/gbfs"
         },
         {
             "name": "FreloFreiburg",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-frelo~freiburg~gbfs"
+            "transitland-atlas-id": "f-frelo~freiburg~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/nextbike_df/gbfs"
         },
         {
             "name": "LastenVeloFreiburg",
@@ -204,17 +248,20 @@
         {
             "name": "SAPWalldorf",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-sap~walldorf~gbfs"
+            "transitland-atlas-id": "f-sap~walldorf~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/nextbike_fg/gbfs"
         },
         {
             "name": "EinfachMobil",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-einfachmobil~ortenaukreis~gbfs"
+            "transitland-atlas-id": "f-einfachmobil~ortenaukreis~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/nextbike_eh/gbfs"
         },
         {
             "name": "VRNnextbike",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-vrnnextbike~rhine~neckar~gbfs"
+            "transitland-atlas-id": "f-vrnnextbike~rhine~neckar~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/nextbike_vn/gbfs"
         },
         {
             "name": "LimeFrankfurt",
@@ -224,9 +271,7 @@
         {
             "name": "Deer",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-deer~germany~gbfs",
-            "skip": true,
-            "skip-reason": "Unavailable since Deer migrated to a new system"
+            "transitland-atlas-id": "f-deer~germany~gbfs"
         },
         {
             "name": "Mikar",
@@ -282,7 +327,7 @@
             "name": "swu2go",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-swu2go~carsharing~ulm~gbfs",
-            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v2/swu2go/gbfs"
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/swu2go/gbfs"
         },
         {
             "name": "Conficars",
@@ -298,11 +343,6 @@
             "name": "Flinkster",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-flinkster~germany~gbfs"
-        },
-        {
-            "name": "OberSchwabenMobil",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-oberschwabenmobil~carsharing~halle~saale~~gbfs"
         },
         {
             "name": "FordCarsharingAutohausAlbert",
@@ -353,7 +393,7 @@
             "name": "Car-ship",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-car~ship~constance~gbfs",
-            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v2/car_ship/gbfs"
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/car_ship/gbfs"
         },
         {
             "name": "Stella",
@@ -366,85 +406,28 @@
             "transitland-atlas-id": "f-franke~freiburg~im~breisgau~gbfs"
         },
         {
-            "name": "DottBöblingen",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~böblingen~gbfs"
-        },
-        {
-            "name": "DottFriedrichshafen",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~friedrichshafen~gbfs"
-        },
-        {
             "name": "DottHeidelberg",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~heidelberg~gbfs"
+            "transitland-atlas-id": "f-dott~heidelberg~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/dott_heidelberg/gbfs"
         },
         {
             "name": "DottHeilbronn",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~heilbronn~gbfs"
-        },
-        {
-            "name": "DottKarlsruhe",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~karlsruhe~gbfs",
-            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v2/dott_karlsruhe/gbfs"
-        },
-        {
-            "name": "DottLindau",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~lindau~gbfs"
-        },
-        {
-            "name": "DottLudwigsburg",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~ludwigsburg~gbfs"
-        },
-        {
-            "name": "DottMannheim",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~mannheim~gbfs"
-        },
-        {
-            "name": "DottReutlingen",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~reutlingen~gbfs"
+            "transitland-atlas-id": "f-dott~heilbronn~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/dott_heilbronn/gbfs"
         },
         {
             "name": "DottStuttgart",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~stuttgart~gbfs"
-        },
-        {
-            "name": "DottTübingen",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~tübingen~gbfs"
-        },
-        {
-            "name": "DottÜberlingen",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~überlingen~gbfs"
-        },
-        {
-            "name": "DottUlm",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~ulm~gbfs"
+            "transitland-atlas-id": "f-dott~stuttgart~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/dott_stuttgart/gbfs"
         },
         {
             "name": "DottKaiserslautern",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~kaiserslautern~gbfs"
-        },
-        {
-            "name": "DottSaarbrücken",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~saarbrücken~gbfs"
-        },
-        {
-            "name": "DottDarmstadt",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~darmstadt~gbfs"
+            "transitland-atlas-id": "f-dott~kaiserslautern~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/dott_kaiserslautern/gbfs"
         },
         {
             "name": "ALF",
@@ -479,12 +462,14 @@
         {
             "name": "MeinKonrad",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-mein~konrad~konstanz~gbfs"
+            "transitland-atlas-id": "f-mein~konrad~konstanz~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/nextbike_kk/gbfs"
         },
         {
             "name": "NextbikeNorderstedt",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-nextbike~norderstedt~gbfs"
+            "transitland-atlas-id": "f-nextbike~norderstedt~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/nextbike_nn/gbfs"
         },
         {
             "name": "BoltKarlsruhe",
@@ -519,7 +504,8 @@
         {
             "name": "YoioFreiburg",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-yoio~freiburg~im~breisgau~gbfs"
+            "transitland-atlas-id": "f-yoio~freiburg~im~breisgau~gbfs",
+            "url-override": "https://api.mobidata-bw.de/sharing/gbfs/v3/yoio_freiburg/gbfs"
         },
         {
             "name": "ZeoBruchsal",
@@ -562,11 +548,6 @@
             "transitland-atlas-id": "f-zeus~schwäbisch~gmünd~gbfs"
         },
         {
-            "name": "ZeusTübingen",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-zeus~tubingen~gbfs"
-        },
-        {
             "name": "ZeusTuttlingen",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-zeus~tuttlingen~gbfs"
@@ -580,11 +561,6 @@
             "name": "ZeusRenningenMalmsheim",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-zeus~renningen~malmsheim~gbfs"
-        },
-        {
-            "name": "ZeusGöppingen",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-zeus~goppingen~gbfs"
         },
         {
             "name": "ZeusWürzburg",
@@ -615,11 +591,6 @@
             "name": "esel.ac",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-esel~ac~aachen~gbfs"
-        },
-        {
-            "name": "DottRostock",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dott~rostock~gbfs"
         },
         {
             "name": "amarillo-bw",
@@ -659,7 +630,9 @@
             "license": {
                 "spdx-identifier": "CC0-1.0",
                 "url": "https://github.com/kompottokar/pollo/blob/main/LICENSE"
-            }
+            },
+            "skip": true,
+            "skip-reason": "Feed expired"
         },
         {
             "name": "westbike",
@@ -670,6 +643,12 @@
             "name": "LimeWuppertal",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-lime~wuppertal~gbfs"
+        },
+        {
+            "name": "DottAachen",
+            "type": "url",
+            "spec": "gbfs",
+            "url": "https://gbfs.api.ridedott.com/public/v2/aachen/gbfs.json"
         }
     ]
 }

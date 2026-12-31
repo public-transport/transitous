@@ -27,14 +27,21 @@ if __name__ == "__main__":
     referenced_filenames = []
 
     for region_file in feeds_dir.glob("*.json"):
-        region_name = region_file.name[:region_file.name.rfind('.')]
+        region_name = region_file.name[: region_file.name.rfind(".")]
         region = Region(json.load(open(region_file, "r")))
         for source in region.sources:
-            source.name
-            gtfs_filename = f"{region_name}_{source.name}.gtfs.zip"
+            gtfs_filename = f"{region_name}_{source.name}.{source.spec}.zip"
             referenced_filenames.append(gtfs_filename)
 
-    existing_out_filenames = [f.name for f in out_dir.glob("*.gtfs.zip")]
+    existing_out_filenames = set(
+        f.name
+        for f in (
+            list(out_dir.glob("*.gtfs.zip"))
+            + list(downloads_dir.glob("*.gtfs.zip"))
+            + list(out_dir.glob("*.netex.zip"))
+            + list(downloads_dir.glob("*.netex.zip"))
+        )
+    )
 
     to_delete_filenames = []
 
@@ -43,8 +50,7 @@ if __name__ == "__main__":
             to_delete_filenames.append(existing)
 
     if sys.stdout.isatty():
-        print("The following files will be deleted in 5 seconds, " +
-              "press Ctrl+C to cancel.")
+        print("The following files will be deleted in 5 seconds, " + "press Ctrl+C to cancel.")
         print([str(f) for f in to_delete_filenames])
         time.sleep(5)
 

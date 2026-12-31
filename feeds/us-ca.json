@@ -80,8 +80,8 @@
         },
         {
             "name": "Sacramento-Regional-Transit",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-9qce-sacramentoregionaltransit"
+            "type": "mobility-database",
+            "mdb-id": "mdb-3621"
         },
         {
             "name": "Sacramento-Regional-Transit",
@@ -93,11 +93,6 @@
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-9q5-metro~losangeles",
             "fix": true
-        },
-        {
-            "name": "Metro-LosAngeles-Rail",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-9q5-metro~losangeles~rail"
         },
         {
             "name": "Metro-LosAngeles",
@@ -179,9 +174,8 @@
         },
         {
             "name": "Elkgrove",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-9qcd-etranelkgrove",
-            "url-override": "https://iportal.sacrt.com/gtfs/eg/google_transit.zip"
+            "type": "mobility-database",
+            "mdb-id": "mdb-3620"
         },
         {
             "name": "Elkgrove",
@@ -198,6 +192,23 @@
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-mts~rt~onebusaway",
             "url-override": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-mts~rt~onebusaway&feed_type=trip"
+        },
+        {
+            "name": "NCTD",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9mu-northcountytransitdistrict"
+        },
+        {
+            "name": "NCTD",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-northcountrytransitdistrict~rt&feed_type=trip"
+        },
+        {
+            "name": "Catalina-Express",
+            "spec": "gtfs",
+            "type": "url",
+            "url": "https://github.com/catenarytransit/catalina-express-schedule/releases/download/latest/catalina_express.zip"
         },
         {
             "name": "Monterey-Salinas-Transit",
@@ -222,8 +233,8 @@
         },
         {
             "name": "Southcounty-Transitlink",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-southcountytransitlink~ca~us"
+            "type": "mobility-database",
+            "mdb-id": "mdb-3622"
         },
         {
             "name": "Sage-Stage",
@@ -291,6 +302,75 @@
             "name": "Stanford-Marguerite",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-9q9h-stanford~marguerite"
+        },
+        {
+            "name": "Unitrans",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9qc7-unitransdavis"
+        },
+        {
+            "name": "Unitrans",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.goswift.ly/real-time/unitrans/gtfs-rt-trip-updates",
+            "use-feed-proxy": true,
+            "headers": {
+                "Authorization": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAxbVBHaStydDRTNzRBZnhnQW05N2tOQWk2MnlQWldVS0RkU0JKY0FjKzNrCnd5Tm1ySExtZ09ZR1NGRnBDS2ROQmFUT2FKdE5xV3o1QXNGaXlHMDlnWHcKLS0tIG9xV2dTNDY0bEQ4YWJaL3BsV3U5bnNqWUY1b3lrdEhMQ2tCdWMwMndxVXcKhNPIZYY7UDBuQ+9XAnwr/2eLYBTVSqZaHnet28uUAK0pBwBqzEHiLWUMrUikH62wfQ8YrciOkeF56ZdO8T1MOw=="
+            }
+        },
+        {
+            "name": "Unitrans",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.goswift.ly/real-time/unitrans/gtfs-rt-vehicle-positions",
+            "use-feed-proxy": true,
+            "headers": {
+                "Authorization": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBiZE1BQ1p3b0pVVkRhQ2ZiWForUWloTTF6ajdNTk1tZ3NJSUVDMHQzMDFVCnFvUjJmenMwTWRUbDd0aDdML0NQOWdLa1RjcUFLSUx1VEpXdEdLVmdWZEEKLS0tIFNGSTBYVXIybmlnbk1jUUdVeDV1YitDUlN1NVpHczlrRng2NjBWblJhbEkKMIyzU5SnSu+bdBHj47fS45PXCxI2EHWbEG80gHLtfcEGBptX1b1ys+5ziHPLTxBmOqyRWvxpwBPge7Kqe5grLw=="
+            }
+        },
+        {
+            "name": "Unitrans",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.goswift.ly/real-time/unitrans/gtfs-rt-alerts",
+            "use-feed-proxy": true,
+            "headers": {
+                "Authorization": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBWSUdtQ1hmUWNQTFJ6WHhQcWp2aTgxaUcvQjB5ZmROYmJsZUh5ME5tTURBCkRxcGtCTHJZNVlycUp4Yy9hWm5VSVViUFYyUjBsUXQ5a1Bod216RVNlUEEKLS0tIGYxVjZDTVg1eUgwdkJpVVJSZllmM0IyaGxRTzloMW5kSnc3RjhTZVFabWcKk2ccIJnSJxzncGhiuO7PFkAzphVdPqj7jDqKPJ3sSr4RguX+kdXw3UA91Ay30gz26I6L/x3r+poPOA6SDtXIwQ=="
+            }
+        },
+        {
+            "name": "Yolobus",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9qc7-yolobusyolocounty"
+        },
+        {
+            "name": "Yolobus",
+            "spec": "gtfs-rt",
+            "type": "url",
+            "url": "https://avl.yctd.org/RealTime/GTFS_VehiclePositions.pb"
+        },
+        {
+            "name": "Yolobus",
+            "spec": "gtfs-rt",
+            "type": "url",
+            "url": "https://avl.yctd.org/RealTime/GTFS_TripUpdates.pb"
+        },
+        {
+            "name": "Yolobus",
+            "spec": "gtfs-rt",
+            "type": "url",
+            "url": "https://avl.yctd.org/RealTime/GTFS_ServiceAlerts.pb"
+        },
+        {
+            "name": "ReddingRaba",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9r0-redding~ca~us"
+        },
+        {
+            "name": "ReddingRaba",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-9r0-redding~ca~us~rt",
+            "url-override": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-9r0-redding~ca~us~rt&feed_type=trip"
         }
     ]
 }

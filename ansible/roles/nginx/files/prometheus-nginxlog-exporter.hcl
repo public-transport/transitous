@@ -8,7 +8,7 @@ listen {
 }
 
 namespace "rp" {
-  format = "[$time_local] $host rl=$request_length urt=\"$upstream_response_time\" rt=$request_time bbs=$body_bytes_sent s=$status ph=\"$upstream_addr\" uri=\"$uri\" l=\"$http_accept_language\" ua=\"$http_user_agent\""
+  format = "[$time_local] $host urt=\"$upstream_response_time\" rt=$rt bbs=$body_bytes_sent s=$status ph=\"$upstream_addr\" uri=\"$uri\" sp=\"$server_protocol\" gz=\"$sent_http_content_encoding\" l=\"$http_accept_language\" ua=\"$http_user_agent\" cc=\"$geoip2_country_code\""
 
   source {
     files = ["/var/log/nginx/metrics.log"]
@@ -29,7 +29,7 @@ namespace "rp" {
 
   relabel "uri" {
     from         = "uri"
-    match "/+api/(v[0-9]{1,2}|experimental)/(health|geocode|reverse-geocode|stoptimes|map/stops|map/initial|map/trips|map/routes|map/levels|refresh-itinerary|rentals|trip|plan|one-to-all|one-to-many|one-to-many-intermodal|debug).*" {
+    match "^/+api/(v[0-9]{1,2}|experimental)/(health|geocode|reverse-geocode|stoptimes|map/stops|map/initial|map/trips|map/routes|map/levels|refresh-itinerary|rentals|trip|plan|one-to-all|one-to-many-intermodal|one-to-many|debug).*" {
       replacement = "/api/$1/$2"
     }
 
@@ -50,6 +50,15 @@ namespace "rp" {
     }
   }
 
+  relabel "protocol" {
+    only_counter = true
+    from         = "server_protocol"
+  }
+
+  relabel "encoding" {
+    from         = "sent_http_content_encoding"
+  }
+
   relabel "user_agent" {
     from         = "http_user_agent"
 
@@ -63,10 +72,24 @@ namespace "rp" {
   }
 
   relabel "accept_language" {
+    only_counter = true
     from         = "http_accept_language"
 
     match "^([a-z]{2}).*" {
       replacement = "$1*"
+    }
+
+    match "^.*" {
+      replacement = "other"
+    }
+  }
+
+  relabel "country" {
+    only_counter = true
+    from         = "geoip2_country_code"
+
+    match "^([A-Z]{2})$" {
+      replacement = "$1"
     }
 
     match "^.*" {

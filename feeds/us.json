@@ -15,7 +15,9 @@
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-9-amtrak~amtrakcalifornia~amtrakcharteredvehicle",
             "fix": true,
-            "drop-shapes": false
+            "drop-shapes": false,
+            "url-override": "https://github.com/catenarytransit/amtrak-schedule-fixer/releases/download/latest/amtrak-gtfs-fixed.zip",
+            "script": "us-amtrak.lua"
         },
         {
             "name": "Amtrak",
@@ -26,7 +28,8 @@
         {
             "name": "Brightline",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-brightline~trails"
+            "transitland-atlas-id": "f-brightline~trails",
+            "script": "generic-rail-to-long-distance.lua"
         },
         {
             "name": "Brightline",

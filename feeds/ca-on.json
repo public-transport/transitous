@@ -12,8 +12,8 @@
     "sources": [
         {
             "name": "Barrie-Transit",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dpzk-barrietransit"
+            "type": "mobility-database",
+            "mdb-id": "mdb-3"
         },
         {
             "name": "Barrie-Transit",
@@ -29,6 +29,18 @@
             "name": "Belleville-Transit",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-belleville~on~ca~rt"
+        },
+        {
+            "name": "Bike-Share-Toronto",
+            "type": "url",
+            "url": "https://toronto.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json",
+            "spec": "gbfs",
+            "license": {
+                "url": "https://www.toronto.ca/city-government/data-research-maps/open-data/open-data-licence/",
+                "publisher": "Bike Share Toronto",
+                "publisher-url": "https://bikesharetoronto.com/",
+                "attribution-text": "Contains information licensed under the Open Government Licence – Toronto."
+            }
         },
         {
             "name": "Brampton-Transit",
@@ -271,12 +283,11 @@
             "name": "OCTranspo",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://jbb.ghsq.de/gtfs/octranspo/TripUpdates"
-        },
-        {
-            "name": "PCConnect",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-perth~county~on~ca"
+            "url": "https://nextrip-public-api.azure-api.net/octranspo/gtfs-rt-tp/beta/v1/TripUpdates",
+            "use-feed-proxy": true,
+            "headers": {
+                "Ocp-Apim-Subscription-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBncGQ1L254cHpDRFhqdllhZWdTMTdONHBGbXN5S0FJVk5CbnZwYmZ0TjBNCkh1anNNVHlRRmtyME9uc2dua29DQjBqWFc0OENHWmlYdlJHeTB4WXh0R0kKLS0tIFBSRHAzcS8zUmsxUUhxeUNlSkVxQWVPUDMwaTV2ZzR6WGl3SEVQQ3JEUlEK73fV2LYufTsrx+31bx15A2PLFE0umJ6H2xPxVFDLt59fPdbf5aFE7YkADH/8IM2Zk6WTKRKDjBRLrN9Fmz4HeA=="
+            }
         },
         {
             "name": "Quinte-Transit",
@@ -298,7 +309,9 @@
         {
             "name": "Ride-Norfolk",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-norfolk~county~on~ca"
+            "transitland-atlas-id": "f-norfolk~county~on~ca",
+            "skip": true,
+            "skip-reason": "Official GTFS archive expired on 2026-10-01; restore after Norfolk County publishes a current archive in its official ArcGIS catalogue"
         },
         {
             "name": "Sarnia-Transit",
@@ -388,12 +401,19 @@
         {
             "name": "York-Region-Transit",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dpz-yorkregiontransit"
+            "transitland-atlas-id": "f-dpz-yorkregiontransit",
+            "url-override": "https://tirs.yrt.ca/google/google_transit.zip"
         },
         {
             "name": "York-Region-Transit",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-yrt~rt"
+        },
+        {
+            "name": "York-Region-Transit",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://storage.googleapis.com/transit-terminal-alerts-bucket-production/yrt.pb"
         }
     ]
 }

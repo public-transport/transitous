@@ -23,6 +23,7 @@
             "type": "http",
             "url": "https://www.hzpp.hr/api/v1/repository/download/852f76d2-8df3-4957-b30b-dc4b88b1caca",
             "url-override": "https://gitlab.com/api/v4/projects/vekejsn%2Fgtfs-generators/packages/generic/hzpp-gtfs/latest/hzpp_gtfs.zip",
+            "script": "hr-hz.lua",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
@@ -43,6 +44,11 @@
             "name": "zet",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-u25k-zagrebačkielektričnitramvaj~rt"
+        },
+        {
+            "name": "zet-extra",
+            "type": "http",
+            "url": "https://gtfs.sorunome.de/zagrebextra.zip"
         },
         {
             "name": "jl",
@@ -128,12 +134,18 @@
         {
             "name": "rapska-plovidba",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/rapska_plovidba/rapska_plovidba.zip"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/rapska_plovidba/rapska_plovidba.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-NC-SA-4.0",
+                "url": "https://hoermalmeister.github.io/gtfs-rehost/rapska_plovidba/LICENSE.txt"
+            }
         },
         {
             "name": "rapska-vozidba",
             "type": "http",
-            "url": "https://owncloud.cesnet.cz/index.php/s/UudJhpom7fgur2X/download"
+            "url": "https://owncloud.cesnet.cz/index.php/s/UudJhpom7fgur2X/download",
+            "skip": true,
+            "skip-reason": "Feed expired"
         },
         {
             "name": "crikvenica",
@@ -143,7 +155,11 @@
         {
             "name": "opatija",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/opatija/opatija.zip"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/opatija/opatija.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-NC-SA-4.0",
+                "url": "https://hoermalmeister.github.io/gtfs-rehost/opatija/LICENSE.txt"
+            }
         },
         {
             "name": "porec",
@@ -153,12 +169,18 @@
         {
             "name": "sveta-nedelja",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/sveta_nedelja/sveta_nedelja.zip"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/sveta_nedelja/sveta_nedelja.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-NC-SA-4.0",
+                "url": "https://hoermalmeister.github.io/gtfs-rehost/sveta_nedelja/LICENSE.txt"
+            }
         },
         {
             "name": "vela-luka",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/vela_luka/vela_luka.zip"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/vela_luka/vela_luka.zip",
+            "skip": true,
+            "skip-reason": "Feed expired"
         },
         {
             "name": "zadar",
@@ -180,7 +202,16 @@
         {
             "name": "terzic-slavonski-brod",
             "type": "http",
-            "url": "https://hoermalmeister.github.io/gtfs-rehost/slavonski_brod/slavonski_brod.zip"
+            "url": "https://hoermalmeister.github.io/gtfs-rehost/slavonski_brod/slavonski_brod.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-NC-SA-4.0",
+                "url": "https://hoermalmeister.github.io/gtfs-rehost/slavonski_brod/LICENSE.txt"
+            }
+        },
+        {
+            "name": "bajs",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-bajs~zagreb~croatia~grad~gbfs"
         }
     ]
 }

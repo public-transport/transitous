@@ -26,7 +26,7 @@
             "name": "flixbus",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://rt.flix.baguette.pirnet.si/rt.pb"
+            "url": "https://global.api.flixbus.com/gis/v1/gtfs-rt/flavour/generic/region/eu/agency/bus_train/trip-update"
         },
         {
             "name": "blablacar-bus",
@@ -57,6 +57,7 @@
             "name": "optimaexpress",
             "type": "http",
             "url": "https://github.com/jonaes/gtfs/raw/refs/heads/main/output/optima_gtfs.zip",
+            "script": "generic-rail-to-sleeper.lua",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
@@ -73,13 +74,15 @@
             "name": "european-sleeper",
             "type": "url",
             "spec": "gtfs-rt",
-            "url": "https://jbb.ghsq.de/gtfs/european-sleeper/TripUpdates"
+            "url": "https://jbb.ghsq.de/gtfs/european-sleeper/TripUpdates",
+            "use-feed-proxy": true
         },
         {
             "name": "european-sleeper",
             "type": "url",
             "spec": "siri",
-            "url": "https://jbb.ghsq.de/siri/european-sleeper"
+            "url": "https://jbb.ghsq.de/siri/european-sleeper",
+            "use-feed-proxy": true
         }
     ]
 }

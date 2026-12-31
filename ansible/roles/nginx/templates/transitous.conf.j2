@@ -42,8 +42,8 @@ server {
     # Override TLS settings from included file
     ssl_protocols TLSv1.2 TLSv1.3;
 
-    ssl_ecdh_curve X25519:prime256v1:secp384r1;
-    ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-CHACHA20-POLY1305;
+    ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1:secp384r1;
+    ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305;
     ssl_prefer_server_ciphers off;
 
     # see also ssl_session_ticket_key alternative to stateful session cache
@@ -75,9 +75,14 @@ server {
         return 403 "Generic user-agent headers are not allowed, please set your own. Please review the usage policy: https://transitous.org/api/";
     }
 
+    if ($http_user_agent ~* "(DB Hafas|Mixroutes|Linienblick|lostfoundations.org|s7-info.de|D6PNV-991|ipad-dashboard-privat|abfahrt-dashboard|toyu-provider)") {
+         return 403 "Please review the usage policy: https://transitous.org/api/. Make sure to include contact information and link to the source code.";
+    }
+
     # IP-addresses that have ignored usage policy, should be blocked and shown an according message
     # deny <ip-address>
     deny 208.113.190.160;  # distanzechilometriche.net/2.0
+    deny 185.26.241.158;   # https://busdeparture.co.uk
 
     # For certbot
     location ^~ /.well-known/acme-challenge/ {
@@ -89,12 +94,19 @@ server {
         root /opt/motis/ui/;
     }
 
+    location = /debug-mirror {
+        internal;
+        proxy_pass http://10.11.1.7:80$request_uri;
+        proxy_connect_timeout 50ms;
+        proxy_read_timeout 50ms;
+    }
+
     proxy_ssl_server_name on;
     proxy_pass_header Server;
 
     # Proxy and cache tiles
     location /tiles/ {
-        proxy_pass http://10.11.1.3:8080/tiles/; #TODO revert when failovers upgraded
+        proxy_pass http://{{ item.vhost }}-backend/tiles/;
 
         limit_req zone=api_harmless burst=200 delay=50;
 
@@ -112,7 +124,7 @@ server {
     }
 
     location /mapterhorn/ {
-        proxy_pass http://tiles.mapterhorn.com/;
+        proxy_pass https://mirror.transitous.org;
 
         limit_req zone=api_harmless burst=200 delay=50;
 
@@ -134,9 +146,13 @@ server {
     location ~ ^/(ojp20|api/mcp) {
         proxy_pass http://{{ item.vhost }}-backend$uri?$args;
 
+        #mirror /debug-mirror;
+
+        limit_req zone=api_client burst=20 delay=10;
         limit_req zone=api burst=20 delay=10;
-        limit_conn api_plan_conn 3;
-        
+        limit_conn api_ip_conn 3;
+        limit_conn api_ip_ua_conn 1;
+
         proxy_connect_timeout       2s;
         proxy_send_timeout          60;
         proxy_read_timeout          120;
@@ -144,11 +160,15 @@ server {
     }
 
     # Rate limit plan API
-    location ~ ^/api/(v1|v2|v3|v4|v5|v6|v7|experimental)/(plan|one-to-all) {
+    location ~ ^/api/(v1|v2|v3|v4|v5|v6|v7|experimental)/(plan|one-to-|map/trips) {
         proxy_pass http://{{ item.vhost }}-backend$uri?$args;
 
-        limit_req zone=api_plan burst=20 delay=10;
-        limit_conn api_plan_conn 10;
+        #mirror /debug-mirror;
+
+        limit_req zone=api_client burst=20 delay=10;
+        limit_req zone=api_ip burst=20 delay=10;
+        limit_conn api_ip_conn 10;
+        limit_conn api_ip_ua_conn 3;
 
         proxy_connect_timeout       2s;
         proxy_send_timeout          60;
@@ -159,6 +179,8 @@ server {
     # Routes that are basically free for us don't need a rate limit
     location ~ ^/api/(v1|v2|v3|v4|v5|v6|v7|experimental)/(geocode|reverse-geocode|stoptimes|map/stops|map/levels|map/initial|trip|refresh-itinerary) {
         proxy_pass http://{{ item.vhost }}-backend$uri?$args;
+
+        #mirror /debug-mirror;
 
         limit_req zone=api_harmless burst=150 delay=20;
 
@@ -171,6 +193,8 @@ server {
     # other endpoints
     location /api/ {
         proxy_pass http://{{ item.vhost }}-backend/api/;
+
+        #mirror /debug-mirror;
 
         limit_req zone=api burst=40 delay=15;
         proxy_connect_timeout       2s;

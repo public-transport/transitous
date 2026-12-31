@@ -54,10 +54,10 @@ Go ahead if all of these points apply to your project:
 <h3>API Usage</h3>
 
 <ol>
-  <li><b>publish your code:</b> Make sure your source code is published under an appropriate open-source license (light prototype testing before that is fine).</li>
-  <li><b>clarify open questions:</b> If you have any doubt about the load your requests will be causing (expensive requests, many users, etc.), please contact us <a href="https://matrix.to/#/%23transitous:matrix.spline.de">in our Matrix Channel</a> to make sure we can handle your
-expected resource usage. In general, we are always happy to hear about the projects using the API and their use cases. This also allows us to contact you in case we want to coordinate breaking changes.</li>
-  <li><b>contact information:</b>
+  <li><b>Publish Your Code:</b> Make sure your source code is published under an appropriate open-source license (light prototype testing before that is fine).</li>
+  <li><b>Clarify Open Questions:</b> If you think your requests might require significant resources on our side (see Resource Usage), please contact us <a href="https://matrix.to/#/%23transitous:matrix.spline.de">in our Matrix Channel</a> to make sure we can handle your
+expected resource usage. We can also help you to pick the most efficient endpoint for your functionality. We will also coordinate breaking changes in that channel. Please refrain from contacting us if your case is already excluded in this policy.
+  <li><b>Contact Information:</b>
     <p>
       Make sure you send HTTP <code>User-Agent</code> headers with every request, containing at least the following information:
       <ul>
@@ -71,19 +71,31 @@ expected resource usage. In general, we are always happy to hear about the proje
     However, please make sure to add contact information to your website in this case.
     </p>
   </li>
-  <li><b>attribution: </b>Link to <a href="https://transitous.org/sources/">https://transitous.org/sources/</a> in a visible place. Make sure to adhere to the conditions imposed by these sources. In particular, since Transitous uses OpenStreetMap data, you have to adhere to its <a href="https://www.openstreetmap.org/copyright">attribution guidelines</a>, too.</li>
-  <li><b>showcase: </b>You may <a href="https://github.com/public-transport/transitous/blob/b2d184b51cb4cf20fb48d0b76420ba57f4d3fce0/website/content/_index.html#L30">add your application to the Transitous website</a>.</li>
+  <li><b>Attribution: </b>Link to <a href="https://transitous.org/sources/">https://transitous.org/sources/</a> in a visible place. Make sure to adhere to the conditions imposed by these sources. In particular, since Transitous uses OpenStreetMap data, you have to adhere to its <a href="https://www.openstreetmap.org/copyright">attribution guidelines</a>, too.</li>
+  <li><b>Donate: </b>Consider adding a link to the <a href="https://transitous.org/donate/">donation page</a> (or donating yourself).</li>
+  <li><b>Showcase: </b>You may <a href="https://github.com/public-transport/transitous/blob/b2d184b51cb4cf20fb48d0b76420ba57f4d3fce0/website/content/_index.html#L30">add your application to the Transitous website</a>. Please note that we will not add vibecoded apps.</li>
 </ol>
+
+<p>See the <a href="/usage-faq">FAQ</a> for additional details.</p>
 
 <h3>Resource Usage</h3>
 
-<p>Please contact us before using any potentially resource-intensive API endpoints (such as routing, isochrones) or doing many requests (also from different users) in your project.</p>
+<p>
+If you expecting
+<ul>
+ <li>many requests (> roughly 720 requests / 24h) of type <code>/plan</code>, <code>/one-to-many</code>, <code>/one-to-all</code> at time of starting to use the API</li>
+ <li>many users</li>
+ <li>to do automated requests</li>
+</ul>
+please coordinate with us.
+</p>
 
 <p>There is no need to scrape data using the API, you may download our entire source dataset <a href="https://github.com/public-transport/transitous/wiki/Using-Transitous-data">here</a>.
 
 <h3>Commercial Use</h3>
 
-<p>Due to data source licences and resource prioritisation, commercial use is not allowed. If you are unsure whether your use is commercial, please contact us in advance.
+<p>
+Due to data source licences and resource prioritisation, commercial use is not allowed. If you are a charitable organization and not already covered by other rules above, you may contact us to discuss exceptions.
 <!--For commercial use, see the <a href="/suppliers/">list of companies providing consulting and MOTIS hosting<a/>. TODO uncomment as soon as that list is no longer empty -->
 </p>
 
@@ -95,14 +107,16 @@ expected resource usage. In general, we are always happy to hear about the proje
 
 <p>API endpoints for Transitous' own development, such as the staging instance (<code>staging.api.transitous.org</code>), or internal API endpoints for direct access to servers behind the load balancer (<code>*.motis-project.org</code>, <code>*.motis-project.de</code>, <code>*.spline.de</code>), must not be used by applications.</p>
 
-<a class="btn btn-primary text-black" href="https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/motis-project/motis/refs/tags/v2.10.2/openapi.yaml">API Documentation</a>
+<a class="btn btn-primary text-black" href="https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/motis-project/motis/refs/tags/v2.11.4/openapi.yaml">API Documentation</a>
 
 <h2>Client Libraries</h2>
 <div class="mt-4 app-card-row">
 {{< library-card name="KPublicTransport" description="A library for accessing realtime public transport data and for performing public transport journey queries." website="https://invent.kde.org/libraries/kpublictransport" tags="C++,Qt,LGPL" >}}
 {{< library-card name="motis-client" description="Pre-generated JS client for MOTIS based on the OpenAPI definition" tags="JS,TS"  website="https://www.npmjs.com/package/@motis-project/motis-client">}}
 {{< library-card name="motis-fptf-client" description="Exposing the MOTIS API as a Friendly Public Transport Format API" tags="JS"  website="https://www.npmjs.com/package/@motis-project/motis-fptf-client">}}
+{{< library-card name="motis (Rust)" description="Rust client for the MOTIS 2 API, with motis-sim, a fake MOTIS server for tests" tags="Rust" website="https://crates.io/crates/motis">}}
 {{< library-card name="Travel::Status::MOTIS" description="Interface to MOTIS routing services " tags="Perl"  website="https://finalrewind.org/projects/Travel-Status-MOTIS/">}}
+{{< library-card name="motis-ktor-client" description="Kotlin Multiplatform Ktor client" tags="Kotlin,KMP,Apache-2.0" website="https://github.com/Litote/motis-ktor-client">}}
 </div>
 
 <h2>Web Widget</h2>
