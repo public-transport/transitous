@@ -315,6 +315,8 @@ Option Name       | Description
 `publisher-url`   | Publisher website. Automatically extracted from GTFS if not set
 `attribution-text`| Custom attribution text. Should be set if required by the license or terms of service.
 
+For GBFS feeds without a configured `spdx-identifier` or `url`, the license and attribution are taken from the feed's `system_information.json`, if present.
+
 #### HTTP Options
 
 Option Name           | Description

@@ -6,6 +6,7 @@
 import json
 import csv
 import io
+import gbfs
 import transitland
 import mobilitydatabase
 import pycountry
@@ -263,6 +264,8 @@ if __name__ == "__main__":
     mobilitydb = mobilitydatabase.Database.load()
 
     attributions: dict[str, dict] = {}
+    # GBFS feeds without a configured license, to be asked for theirs
+    gbfs_unlicensed: dict[str, UrlSource] = {}
 
     for feed in sorted(feed_dir.glob("*.json")):
         parsed = {}
@@ -280,6 +283,7 @@ if __name__ == "__main__":
             if source.skip:
                 continue
 
+            configured_license = source.license
             resolved_sources = []
             match source:
                 case TransitlandSource():
@@ -309,6 +313,10 @@ if __name__ == "__main__":
                                 continue
                             if source_id not in attributions:
                                 attributions[source_id] = gbfs_attribution
+
+                                licenses = [configured_license, source.license]
+                                if not any(l.spdx_identifier or l.url for l in licenses):
+                                    gbfs_unlicensed[source_id] = source
                     case HttpSource() | FtpSource():
                         http_attribution = http_source_attribution(source, source_id, region_data.copy())
                         if not http_attribution:
@@ -319,6 +327,12 @@ if __name__ == "__main__":
                         else:
                             print("Warning: Found duplicate source name:", source_id)
                             attributions[source_id] |= http_attribution
+
+    for source_id, discovered in gbfs.discover_licenses(gbfs_unlicensed).items():
+        # configured values take precedence
+        if "attribution_text" in attributions[source_id]:
+            discovered.pop("attributions", None)
+        attributions[source_id] |= discovered
 
     with open("out/license.json", "w") as outfile:
         json.dump(
