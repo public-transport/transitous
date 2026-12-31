@@ -2979,7 +2979,24 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "GTFS réseau JVMALIN",
-            "x-data-gov-fr-dataset-id": "5e6435f59ce2e71b24f4c8c0"
+            "x-data-gov-fr-dataset-id": "5e6435f59ce2e71b24f4c8c0",
+            "drop-agency-names": [
+                "Azalys (Blois)",
+                "Agglobus (Bourges)",
+                "Filibus (Chartres)",
+                "HORIZON (CHATEAUROUX)",
+                "Réseau Linéad",
+                "Amelys (Montargis)",
+                "Nosbus (Nogent-le-Rotrou)",
+                "TAO (Orléans)",
+                "Rémi 28",
+                "Rémi 36",
+                "Rémi 37",
+                "Rémi 41",
+                "Rémi 45",
+                "Rémi 18",
+                "Le VIB (Vierzon)"
+            ]
         },
         {
             "name": "transport-scolaire-redon-agglomeration-format-gtfs",
@@ -4823,7 +4840,34 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "Agrégat Oùra",
-            "x-data-gov-fr-dataset-id": "61f7b4f89e4131deaf48fe02"
+            "x-data-gov-fr-dataset-id": "61f7b4f89e4131deaf48fe02",
+            "drop-agency-names": [
+                "REGION - cars Région Allier",
+                "ANNEMASSE - TAC",
+                "REGION - cars Région Ardèche",
+                "AURILLAC - Trans'Cab",
+                "BOURGOIN-JALLIEU - Ruban",
+                "REGION - cars Région Ain",
+                "REGION - cars Région Loire",
+                "REGION - cars Région Cantal",
+                "MIRIBEL - Colibri",
+                "REGION - cars Région Drôme",
+                "EVIAN - ÉVA'D",
+                "REGION - cars Région Haute-Loire",
+                "REGION - cars Région Isère",
+                "VALSERHÔNE - Mobi'Vals",
+                "OYONNAX - DUOBUS",
+                "LE-PUY-EN-VELAY – Mobilité en Velay",
+                "RIOM - RLV Mobilités",
+                "BOURG-EN-BRESSE - Rubis",
+                "RUMILLY - J'ybus",
+                "TREVOUX - Saônibus",
+                "REGION - cars Région Savoie",
+                "ROANNE - Star",
+                "TAIN-TOURNON - ARCHE AGGLO LE BUS",
+                "THONON-LES-BAINS - STAR'T",
+                "VIENNE - L’va"
+            ]
         },
         {
             "name": "gtfs-netex-et-gtfs-rt-reseau-tao-orleans-metropole",
