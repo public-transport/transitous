@@ -1,0 +1,15 @@
+{
+    "maintainers": [
+        {
+            "name": "Davids Paskevics",
+            "github": "casept"
+        }
+    ],
+    "sources": [
+        {
+            "name": "transit",
+            "type": "http",
+            "url": "https://jbb.ghsq.de/gtfs/by-transit.gtfs.zip"
+        }
+    ]
+}

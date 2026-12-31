@@ -15,6 +15,15 @@
     ],
     "sources": [
         {
+            "name": "HVV",
+            "type": "http",
+            "url": "https://suche.transparenz.hamburg.de/api/3/action/package_show?id=hvv-fahrplandaten-gtfs-dezember-2026-bis-dezember-2027",
+            "license": {
+                "spdx-identifier": "DL-DE-BY-2.0"
+            },
+            "function": "data_gov_gr_latest_resource"
+        },
+        {
             "name": "DELFI",
             "type": "http",
             "url": "https://www.opendata-oepnv.de/ht/de/datensaetze/sharing?tx_vrrkit_view%5Bsharing%5D=eyJkYXRhc2V0IjoiZGV1dHNjaGxhbmR3ZWl0ZS1zb2xsZmFocnBsYW5kYXRlbi1ndGZzIn0",
@@ -67,7 +76,12 @@
                 "Stadtverkehr Pforzheim",
                 "PKP Intercity",
                 "CD",
-                "MZK Boleslawiec"
+                "Autobusy Karlovy Vary",
+                "Tschechische Republik (Sonstige)",
+                "CSAD-Liberec",
+                "Stadtverkehr Mühlacker",
+                "Willi Maisch GmbH",
+                "Bus Müller-Reisen"
             ],
             "http-options": {
                 "fetch-interval-days": 2
@@ -98,25 +112,14 @@
             "use-feed-proxy": false
         },
         {
-            "name": "extra-realtime",
-            "type": "http",
-            "url": "https://mirror.traines.eu/german-delfi-gtfs/delfi-gtfs-extended-zhv-evaNr-stops-only.zip",
-            "license": {
-                "url": "https://mirror.traines.eu/german-delfi-gtfs/LICENSE.txt"
-            },
-            "use-gtfsclean": false,
-            "extend-calendar": true
-        },
-        {
-            "name": "extra-realtime",
+            "name": "DELFI",
             "type": "url",
             "spec": "siri",
-            "url": "http://gtfs.spline.de/siri/db-fv/estimated-timetable.xml",
+            "url": "http://2a00-12d8-700e-0-9a12-3eb4-e927-3d9a.has-a.name/feed/siri/feed.xml",
             "license": {
-                "url": "https://bahnvorhersage.de/en/open-data/open-boards",
-                "attribution-text": "Contains data from the DB OpenBoards API. Commercial use requires written permission from DB"
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "http://[2a00:12d8:700e:0:9a12:3eb4:e927:3d9a]/feed/LICENSE.txt"
             },
-            "source-code": "https://gitlab.spline.de/spline/transitous/db-openboards-siri",
             "use-feed-proxy": false
         },
         {
@@ -124,6 +127,7 @@
             "type": "http",
             "url": "https://www.vbb.de/vbbgtfs",
             "fix": true,
+            "script": "de-VBB-VBN.lua",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             }
@@ -152,7 +156,7 @@
                 "metronom Eisenbahngesellschaft mbH",
                 "NordWestBahn"
             ],
-            "script": "de-VBN.lua",
+            "script": "de-VBB-VBN.lua",
             "http-options": {
                 "fetch-interval-days": 1
             },
@@ -639,6 +643,12 @@
             "name": "LimeWuppertal",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-lime~wuppertal~gbfs"
+        },
+        {
+            "name": "DottAachen",
+            "type": "url",
+            "spec": "gbfs",
+            "url": "https://gbfs.api.ridedott.com/public/v2/aachen/gbfs.json"
         }
     ]
 }

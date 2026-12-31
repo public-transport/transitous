@@ -32,6 +32,11 @@
             "url": "https://jbb.ghsq.de/gtfs/ua-ukrzaliznytsya.gtfs.zip"
         },
         {
+            "name": "swrailway",
+            "type": "http",
+            "url": "https://jbb.ghsq.de/gtfs/ua-swrailway.gtfs.zip"
+        },
+        {
             "name": "stryi",
             "type": "mobility-database",
             "fix": true,
@@ -42,9 +47,7 @@
             "type": "mobility-database",
             "mdb-id": "mdb-2931",
             "extend-calendar": true,
-            "fix": true,
-            "skip": true,
-            "skip-reason": "End date before start date"
+            "fix": true
         },
         {
             "name": "odesa",
@@ -235,6 +238,14 @@
             "license": {
                 "url": "https://own-net.com/license.html",
                 "attribution-text": "Data: malin.kiev.ua — Serhii Merenkov / Technologies LLC"
+            }
+        },
+        {
+            "name": "intercity-suburban-bus",
+            "type": "http",
+            "url": "https://jbb.ghsq.de/gtfs/ua-si.gtfs.zip",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0"
             }
         }
     ]

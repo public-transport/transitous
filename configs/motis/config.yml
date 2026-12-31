@@ -7,11 +7,12 @@ server:
   port: 8080
   web_folder: "/opt/motis/ui/"  # Just for testing, not used on server
   data_attribution_link: https://transitous.org/sources/
+  when_unhealthy_return_error: true
 
 user_agent: transitous.org
 street_routing:
   elevation_data_dir: ./srtm/
-osr_footpath: false
+osr_footpath: true
 elevators: false
 geocoding: true
 reverse_geocoding: true
@@ -34,7 +35,6 @@ timetable:
   update_interval: 60
   http_timeout: 30
   incremental_rt_update: false
-  preprocess_max_matching_distance: 0
   max_footpath_length: 12
   extend_missing_footpaths: true
 # The datasets are filled in by ./src/generate-motis-config.py

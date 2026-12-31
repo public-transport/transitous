@@ -2979,7 +2979,24 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "GTFS réseau JVMALIN",
-            "x-data-gov-fr-dataset-id": "5e6435f59ce2e71b24f4c8c0"
+            "x-data-gov-fr-dataset-id": "5e6435f59ce2e71b24f4c8c0",
+            "drop-agency-names": [
+                "Azalys (Blois)",
+                "Agglobus (Bourges)",
+                "Filibus (Chartres)",
+                "HORIZON (CHATEAUROUX)",
+                "Réseau Linéad",
+                "Amelys (Montargis)",
+                "Nosbus (Nogent-le-Rotrou)",
+                "TAO (Orléans)",
+                "Rémi 28",
+                "Rémi 36",
+                "Rémi 37",
+                "Rémi 41",
+                "Rémi 45",
+                "Rémi 18",
+                "Le VIB (Vierzon)"
+            ]
         },
         {
             "name": "transport-scolaire-redon-agglomeration-format-gtfs",
@@ -4316,7 +4333,8 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "Horaires théoriques M'Covoit Ligne Plus",
-            "x-data-gov-fr-dataset-id": "6153ad37bdd43d6e72b0681a"
+            "x-data-gov-fr-dataset-id": "6153ad37bdd43d6e72b0681a",
+            "script": "generic-to-ride-sharing.lua"
         },
         {
             "name": "agence-agglobus--83304",
@@ -4822,7 +4840,34 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "Agrégat Oùra",
-            "x-data-gov-fr-dataset-id": "61f7b4f89e4131deaf48fe02"
+            "x-data-gov-fr-dataset-id": "61f7b4f89e4131deaf48fe02",
+            "drop-agency-names": [
+                "REGION - cars Région Allier",
+                "ANNEMASSE - TAC",
+                "REGION - cars Région Ardèche",
+                "AURILLAC - Trans'Cab",
+                "BOURGOIN-JALLIEU - Ruban",
+                "REGION - cars Région Ain",
+                "REGION - cars Région Loire",
+                "REGION - cars Région Cantal",
+                "MIRIBEL - Colibri",
+                "REGION - cars Région Drôme",
+                "EVIAN - ÉVA'D",
+                "REGION - cars Région Haute-Loire",
+                "REGION - cars Région Isère",
+                "VALSERHÔNE - Mobi'Vals",
+                "OYONNAX - DUOBUS",
+                "LE-PUY-EN-VELAY – Mobilité en Velay",
+                "RIOM - RLV Mobilités",
+                "BOURG-EN-BRESSE - Rubis",
+                "RUMILLY - J'ybus",
+                "TREVOUX - Saônibus",
+                "REGION - cars Région Savoie",
+                "ROANNE - Star",
+                "TAIN-TOURNON - ARCHE AGGLO LE BUS",
+                "THONON-LES-BAINS - STAR'T",
+                "VIENNE - L’va"
+            ]
         },
         {
             "name": "gtfs-netex-et-gtfs-rt-reseau-tao-orleans-metropole",
@@ -4940,7 +4985,52 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "Offre transport NA Mobilités GTFS",
-            "x-data-gov-fr-dataset-id": "6246416dbd6bdfe8bceb4ce1"
+            "x-data-gov-fr-dataset-id": "6246416dbd6bdfe8bceb4ce1",
+            "drop-agency-names": [
+                "ALEGO (Nord Bassin)",
+                "Agglo’Bus (Grand Guéret)",
+                "BAIA",
+                "COURALIN - Grand DAX  (RRTL)",
+                "Calibus (Libourne)",
+                "Carabus (Royan Atlantique)",
+                "Cars Régionaux 16 - Charente",
+                "Cars Régionaux 17 - Charente Maritime",
+                "Cars Régionaux 19 - Correze",
+                "Cars Régionaux 23 - Creuse",
+                "Cars Régionaux 33 - Gironde",
+                "Cars Régionaux 40 - Landes  (RRTL)",
+                "Cars Régionaux 47 - Lot et Garonne",
+                "Cars Régionaux 64 - Pyrénées Atlantiques",
+                "Cars Régionaux 86 - Vienne",
+                "Cars Régionaux 87 - Haute Vienne",
+                "Cars régionaux 24 - Dordogne",
+                "Cars régionaux 79 - Deux Sèvres",
+                "Evalys Mobilites Val de Garonne",
+                "FLEX'E-BUS (Grand Poitiers)",
+                "IDELIS (Pau)",
+                "Liaisons maritimes Gironde",
+                "Libeo (Brive)",
+                "M'bus (Montesquieu)",
+                "MOVIMA",
+                "Mobius (Grand Angoulême)",
+                "Navette Urbaine - Oloron Sainte-Marie ( CC du Haut-Béarn)",
+                "Navette maritime de l'UBA",
+                "Proxbus (Jalle Eau Bourde)",
+                "Périmouv (Grand Perigueux)",
+                "R'bus (Rochefort Océan)",
+                "Sud Gironde Mobilité (cdc Sud Gironde)",
+                "T'BUS (CC du Thouarsais)",
+                "TBM (Bordeaux Métropole)",
+                "TCL (Limoges Métropole)",
+                "TUB (Bergerac)",
+                "TXIK TXAK (Pays Basque)",
+                "Transcom (Grand Cognac)",
+                "Trema (Agglo2B)",
+                "TuT agglo (Tulle agglo)",
+                "YELO (La Rochelle)",
+                "keolis_Fouras_Aix",
+                "keolis_littoral"
+            ]
         },
         {
             "name": "disponibilite-en-temps-reel-des-velos-en-libre-service-velomagg-de-montpellier",
@@ -8878,7 +8968,8 @@
             },
             "x-data-gov-fr-res-id": 81474,
             "managed-by-script": true,
-            "skip": false,
+            "skip": true,
+            "skip-reason": "Bad aggregation of SNCF feed",
             "x-data-gov-fr-res-title": "Breizhgo TER",
             "x-data-gov-fr-dataset-id": "658626a91554e836ebac182c"
         },
@@ -9279,7 +9370,36 @@
             "skip": false,
             "x-data-gov-fr-res-title": "KORRIGO",
             "x-data-gov-fr-dataset-id": "65af92d12d38ceffacb04812",
-            "script": "generic-coach-to-bus.lua"
+            "script": "generic-coach-to-bus.lua",
+            "drop-agency-names": [
+                "Ar Bus (Communauté de Communes du Pays de Landerneau-Daoulas)",
+                "Bibus (Brest Métropole)",
+                "BreizhGo en Côtes d'Armor",
+                "BreizhGo en Finistère",
+                "BreizhGo en Ille-et-Vilaine",
+                "BreizhGo en Morbihan",
+                "Distribus (Lamballe Terre & Mer)",
+                "Finist'Air",
+                "Glazgo mobilités (Auray Quiberon Terre Atlantique)",
+                "Guingamp-Paimpol Mobilité",
+                "Izilo (Lorient Agglomération)",
+                "Kicéo (Vannes Agglomération)",
+                "Liaison maritime Arz",
+                "Liaison maritime Bréhat",
+                "Liaisons maritimes Finistère",
+                "Liaisons maritimes Morbihan",
+                "MAT (St Malo Agglomération)",
+                "PondiBUS et MOOVI (Pontivy)",
+                "QUB (Quimper urbain)",
+                "Réseau Coralie (Concarneau Cornouaille Agglomération)",
+                "STAR (Rennes Métropole)",
+                "SURF (Fougères)",
+                "TBK (Quimperlé)",
+                "TER BreizhGo",
+                "TILT (Lannion)",
+                "TUB (St Brieuc Agglomération)",
+                "Tud'Bus (Douarnenez Communauté)"
+            ]
         },
         {
             "name": "elios-transports-urbains-du-grand-villeneuvois",
@@ -10763,7 +10883,8 @@
             },
             "x-data-gov-fr-res-id": 82291,
             "managed-by-script": true,
-            "skip": false,
+            "skip": true,
+            "skip-reason": "feed empty, breaks import",
             "x-data-gov-fr-res-title": "Linéotim - Morlaix Communauté",
             "x-data-gov-fr-dataset-id": "66e4d27756fdff01d8227709",
             "script": "generic-coach-to-bus.lua"
@@ -11059,6 +11180,7 @@
             "managed-by-script": true,
             "skip": false,
             "x-data-gov-fr-res-title": "Horaires AVE Espagne -France",
+            "script": "generic-rail-to-high-speed.lua",
             "x-data-gov-fr-dataset-id": "6703a201386f775e01f4269b"
         },
         {
@@ -11258,10 +11380,8 @@
             },
             "x-data-gov-fr-res-id": 82604,
             "managed-by-script": true,
-            "skip": true,
             "x-data-gov-fr-res-title": "gtfs.zip",
-            "x-data-gov-fr-dataset-id": "674ec12d71d8fc02e805a58c",
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-dataset-id": "674ec12d71d8fc02e805a58c"
         },
         {
             "name": "gtfs-pybus-le-reseau-urbain-de-parthenay",
@@ -11591,9 +11711,7 @@
             },
             "x-data-gov-fr-res-id": 82682,
             "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata",
-            "x-data-gov-fr-res-title": "MERIBUS ESTIVAL 2026",
+            "x-data-gov-fr-res-title": "MERIBUS HIVER 2026 2027",
             "x-data-gov-fr-dataset-id": "676e6faa376ffb861e0197f5"
         },
         {
@@ -12076,10 +12194,8 @@
             },
             "x-data-gov-fr-res-id": 84102,
             "x-data-gov-fr-dataset-id": "6793a20138660ccb8785df10",
-            "x-data-gov-fr-res-title": "Courchevel éte",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "Courchevel hiver",
+            "managed-by-script": true
         },
         {
             "name": "voi-gbfs-saint-quentin-en-yvelines",
@@ -13559,7 +13675,8 @@
             },
             "x-data-gov-fr-res-id": 83620,
             "managed-by-script": true,
-            "skip": false,
+            "skip": true,
+            "skip-reason": "Duplicate",
             "x-data-gov-fr-res-title": "Données réseau ferré_GTFS",
             "x-data-gov-fr-dataset-id": "69127d95821dea86547b9619"
         },
@@ -13807,15 +13924,13 @@
             "url": "https://transport.data.gouv.fr/resources/83989/download",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2025-2026",
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2026-2027",
                 "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 83989,
             "x-data-gov-fr-dataset-id": "69206120a3b522554e1a204a",
-            "x-data-gov-fr-res-title": "GTFS de la navette annuelle de la station des 2 Alpes, circulant du 4 mai 2026 au 4 juillet 2026",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "GTFS",
+            "managed-by-script": true
         },
         {
             "name": "estrees-saint-denis",
@@ -14219,9 +14334,7 @@
             "managed-by-script": true,
             "name": "skibus-vallee-des-belleville",
             "x-data-gov-fr-res-title": "GTFS_BELLEVILLE.zip",
-            "x-data-gov-fr-dataset-id": "6943c818433a7943c9834b7b",
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-dataset-id": "6943c818433a7943c9834b7b"
         },
         {
             "name": "transport-scolaire-scoltus",

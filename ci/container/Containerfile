@@ -7,7 +7,7 @@ RUN GOPROXY=direct GOBIN=/usr/local/bin/ go install github.com/public-transport/
 
 FROM docker.io/debian:trixie-slim
 
-ARG MOTIS_VERSION=v2.10.2
+ARG MOTIS_VERSION=v2.11.4-backport
 
 RUN apt-get update -y && \
     apt-get install -y --no-install-recommends git python3-pip wget bzip2 rsync openssh-client age && \
@@ -16,8 +16,7 @@ RUN apt-get update -y && \
     rm /usr/lib/python3.*/EXTERNALLY-MANAGED
 COPY requirements.txt /tmp/requirements.txt
 RUN pip install -r /tmp/requirements.txt
-
 COPY --from=build /usr/local/bin/gtfsclean /usr/local/bin/gtfsclean
 RUN mkdir -p /opt/motis/ && \
-    wget -qO - https://github.com/public-transport/transitous/releases/download/motis-v2.11.4/motis-release-debian-trixie-ticketing-fix.tar.bz2 | tar -C /opt/motis/ -jx
+    wget -qO - https://github.com/public-transport/transitous/releases/download/motis-${MOTIS_VERSION}/motis-release-skylake-avx512.tar.bz2 | tar -C /opt/motis/ -jx
 ENV PATH=/opt/motis:$PATH

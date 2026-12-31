@@ -593,6 +593,7 @@
             "spec": "gtfs",
             "url": "https://api.transport.nsw.gov.au/v1/gtfs/schedule/nswtrains",
             "fix": true,
+            "script": "au-nsw-nsw-trainlink.lua",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
             },

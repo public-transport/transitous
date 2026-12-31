@@ -31,6 +31,7 @@
             },
             "url": "https://data.slovensko.sk/datasety/ebeeedf1-aca2-451a-bdc0-35d536714888",
             "function": "zsk_latest_resource",
+            "extend-calendar": true,
             "license": {
                 "spdx-identifier": "CC-BY-1.0"
             }

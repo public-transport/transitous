@@ -51,6 +51,44 @@
             "use-feed-proxy": true
         },
         {
+            "name": "italo",
+            "type": "http",
+            "url": "https://proxy.busone.app/italo/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Italo. BusOne processing and service for this feed are free for all uses, including commercial use, with mandatory attribution to BusOne and the original source. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "italo",
+            "type": "url",
+            "url": "https://proxy.busone.app/italo/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Italo. BusOne processing and service for this feed are free for all uses, including commercial use, with mandatory attribution to BusOne and the original source. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
             "name": "Bolzano-STA",
             "type": "http",
             "url": "https://proxy.busone.app/sta/gtfs.zip",
@@ -98,12 +136,41 @@
         },
         {
             "name": "Calabria-CORE",
-            "type": "mobility-database",
-            "mdb-id": "mdb-2668",
-            "fix": true,
+            "type": "http",
+            "url": "https://proxy.busone.app/calabria/gtfs.zip",
+            "spec": "gtfs",
             "license": {
-                "url": "https://www.dati.gov.it/content/italian-open-data-license-v20"
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Regione Calabria / TPL Calabria operators. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
             }
+        },
+        {
+            "name": "Calabria-CORE",
+            "type": "url",
+            "url": "https://proxy.busone.app/calabria/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Regione Calabria / TPL Calabria operators. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Campania-ANM",
@@ -226,19 +293,199 @@
             "use-feed-proxy": true
         },
         {
-            "name": "Emilia-Romagna-TPER-Bologna",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-srb-tperspa~bologna"
+            "name": "Emilia-Romagna-TPER",
+            "type": "http",
+            "url": "https://proxy.busone.app/tper/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and TPER. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
         },
         {
-            "name": "Emilia-Romagna-TPER-Ferrara",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-srb-tperspa~ferrara"
+            "name": "Emilia-Romagna-TPER",
+            "type": "url",
+            "url": "https://proxy.busone.app/tper/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and TPER. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Emilia-Romagna-TPER-BLQ-Airport",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-srbj1-tperspa~blq~aeroporto"
+        },
+        {
+            "name": "Emilia-Romagna-SETA-Modena",
+            "type": "http",
+            "url": "https://proxy.busone.app/seta-mo/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SETA Modena. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Emilia-Romagna-SETA-Modena",
+            "type": "url",
+            "url": "https://proxy.busone.app/seta-mo/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SETA Modena. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Emilia-Romagna-SETA-Reggio-Emilia",
+            "type": "http",
+            "url": "https://proxy.busone.app/seta-re/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SETA Reggio Emilia. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Emilia-Romagna-SETA-Reggio-Emilia",
+            "type": "url",
+            "url": "https://proxy.busone.app/seta-re/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SETA Reggio Emilia. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Emilia-Romagna-SETA-Piacenza",
+            "type": "http",
+            "url": "https://proxy.busone.app/seta-pc/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SETA Piacenza. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Emilia-Romagna-SETA-Piacenza",
+            "type": "url",
+            "url": "https://proxy.busone.app/seta-pc/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SETA Piacenza. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Friuli-Venezia-Giulia-TPLFVG",
+            "type": "http",
+            "url": "https://proxy.busone.app/TPLFVG/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and TPL FVG. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Friuli-Venezia-Giulia-TPLFVG",
+            "type": "url",
+            "url": "https://proxy.busone.app/TPLFVG/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and TPL FVG. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Lazio-Rome",
@@ -321,6 +568,158 @@
             }
         },
         {
+            "name": "Lombardia-Arriva-Italia",
+            "type": "http",
+            "url": "https://proxy.busone.app/arriva/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Arriva Italia. BusOne processing and service for this feed are free for all uses, including commercial use, with mandatory attribution to BusOne and the original source. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Lombardia-Arriva-Italia",
+            "type": "url",
+            "url": "https://proxy.busone.app/arriva/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Arriva Italia. BusOne processing and service for this feed are free for all uses, including commercial use, with mandatory attribution to BusOne and the original source. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Lombardia-ASF-Como",
+            "type": "http",
+            "url": "https://proxy.busone.app/asf/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and ASF Autolinee. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Lombardia-ASF-Como",
+            "type": "url",
+            "url": "https://proxy.busone.app/asf/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and ASF Autolinee. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Lombardia-Autoguidovie",
+            "type": "http",
+            "url": "https://proxy.busone.app/autoguidovie/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Autoguidovie. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Lombardia-Autoguidovie",
+            "type": "url",
+            "url": "https://proxy.busone.app/autoguidovie/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Autoguidovie. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Lombardia-Brescia-Trasporti",
+            "type": "http",
+            "url": "https://proxy.busone.app/brescia/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Brescia Trasporti. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Lombardia-Brescia-Trasporti",
+            "type": "url",
+            "url": "https://proxy.busone.app/brescia/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Brescia Trasporti. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
             "name": "Lombardia-Movibus",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-movibus~srl"
@@ -333,12 +732,40 @@
         {
             "name": "Lombardia-STAR",
             "type": "http",
+            "url": "https://proxy.busone.app/starmobility/gtfs.zip",
+            "spec": "gtfs",
             "license": {
-                "spdx-identifier": "CC-BY-4.0"
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and STAR Mobility. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
             },
-            "url": "https://usbshare.agenziatpl.it/index.php/s/7PrFyAHRrqnxKFj/download/2024-02-14_PMT.zip",
-            "skip": true,
-            "skip-reason": "Expired feed"
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Lombardia-STAR",
+            "type": "url",
+            "url": "https://proxy.busone.app/starmobility/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and STAR Mobility. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Lombardia-STAV",
@@ -354,27 +781,15 @@
             }
         },
         {
-            "name": "Piemonte-Bus",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-u0j-piemonte~autobus",
-            "fix": true,
-            "drop-agency-names": [
-                "Granda Bus"
-            ],
-            "license": {
-                "spdx-identifier": "CC-BY-4.0"
-            }
-        },
-        {
-            "name": "Piemonte-GrandaBus",
+            "name": "Marche-Contram",
             "type": "http",
-            "url": "https://proxy.busone.app/grandabus/gtfs.zip",
+            "url": "https://proxy.busone.app/contram/gtfs.zip",
             "spec": "gtfs",
             "license": {
                 "url": "https://proxy.busone.app/#data-terms",
                 "publisher": "BusOne",
                 "publisher-url": "https://busone.app",
-                "attribution-text": "BusOne (https://busone.app) and Consorzio GrandaBus. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+                "attribution-text": "BusOne (https://busone.app) and Contram Mobilità. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
             },
             "http-options": {
                 "fetch-interval-days": 1,
@@ -383,13 +798,12 @@
                     "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
                     "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
                 }
-            },
-            "use-gtfsclean": false
+            }
         },
         {
-            "name": "Piemonte-GrandaBus",
+            "name": "Marche-Contram",
             "type": "url",
-            "url": "https://proxy.busone.app/grandabus/gtfs-rt/trip-updates.pb",
+            "url": "https://proxy.busone.app/contram/gtfs-rt/trip-updates.pb",
             "spec": "gtfs-rt",
             "headers": {
                 "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
@@ -400,7 +814,45 @@
                 "url": "https://proxy.busone.app/#data-terms",
                 "publisher": "BusOne",
                 "publisher-url": "https://busone.app",
-                "attribution-text": "BusOne (https://busone.app) and Consorzio GrandaBus. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+                "attribution-text": "BusOne (https://busone.app) and Contram Mobilità. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Piemonte-TPL-BIP",
+            "type": "http",
+            "url": "https://proxy.busone.app/piemonte/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Regione Piemonte and Piedmont TPL operators. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Piemonte-TPL-BIP",
+            "type": "url",
+            "url": "https://proxy.busone.app/piemonte/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Regione Piemonte and Piedmont TPL operators. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
             },
             "use-feed-proxy": true
         },
@@ -481,6 +933,44 @@
             "use-feed-proxy": true
         },
         {
+            "name": "Puglia-Foggia-ATAF",
+            "type": "http",
+            "url": "https://proxy.busone.app/foggia/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and ATAF Foggia. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Puglia-Foggia-ATAF",
+            "type": "url",
+            "url": "https://proxy.busone.app/foggia/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and ATAF Foggia. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
             "name": "Puglia-Ferrotramviaria",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-sr7f-ferrotramviariaspa~ferroviedelnordbarese"
@@ -539,8 +1029,41 @@
         },
         {
             "name": "Sardegna-CTM",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-snyr-ctmspa~cagliari"
+            "type": "http",
+            "url": "https://proxy.busone.app/ctm/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and CTM Cagliari. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Sardegna-CTM",
+            "type": "url",
+            "url": "https://proxy.busone.app/ctm/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and CTM Cagliari. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Sardegna-Ferries-Collegamenti-marittimi-Corsica",
@@ -578,10 +1101,40 @@
         {
             "name": "Sicilia-Catania-AMTS",
             "type": "http",
-            "url": "https://www.amts.ct.it/GTFS/AMTCT.zip",
+            "url": "https://proxy.busone.app/amts/gtfs.zip",
+            "spec": "gtfs",
             "license": {
-                "url": "https://www.dati.gov.it/content/italian-open-data-license-v20"
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and AMTS Catania. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
             }
+        },
+        {
+            "name": "Sicilia-Catania-AMTS",
+            "type": "url",
+            "url": "https://proxy.busone.app/amts/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and AMTS Catania. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Sicilia-Messina-ATM",
@@ -620,7 +1173,50 @@
             "spec": "gtfs",
             "license": {
                 "spdx-identifier": "CC-BY-4.0"
+            },
+            "drop-agency-names": [
+                "Etna Trasporti",
+                "Interbus",
+                "Consorzio Stabile Siciliano Mobilità Est (Lotto 2)"
+            ]
+        },
+        {
+            "name": "Sicilia-COSMO",
+            "type": "http",
+            "url": "https://proxy.busone.app/cosmo/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and ManGO:IT (CC BY 4.0), Regione Siciliana, Etna Trasporti, Interbus and CO.S.MO.. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
             }
+        },
+        {
+            "name": "Sicilia-COSMO",
+            "type": "url",
+            "url": "https://proxy.busone.app/cosmo/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and ManGO:IT (CC BY 4.0), Regione Siciliana, Etna Trasporti, Interbus and CO.S.MO.. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Sicilia-FCE-Circumetnea",
@@ -728,6 +1324,44 @@
             "use-feed-proxy": true
         },
         {
+            "name": "Valle-dAosta-SIT-Vallee",
+            "type": "http",
+            "url": "https://proxy.busone.app/aosta/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SVAP, Arriva Italia and VITA (Valle d'Aosta). BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Valle-dAosta-SIT-Vallee",
+            "type": "url",
+            "url": "https://proxy.busone.app/aosta/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and SVAP, Arriva Italia and VITA (Valle d'Aosta). BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
             "name": "Veneto-ATV-Verona",
             "type": "http",
             "url": "https://proxy.busone.app/atv/gtfs.zip",
@@ -800,6 +1434,44 @@
                 "publisher": "BusOne",
                 "publisher-url": "https://busone.app",
                 "attribution-text": "BusOne (https://busone.app) and Busitalia Veneto. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "use-feed-proxy": true
+        },
+        {
+            "name": "Veneto-Dolomiti-Bus",
+            "type": "http",
+            "url": "https://proxy.busone.app/dolomitibus/gtfs.zip",
+            "spec": "gtfs",
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Dolomiti Bus. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
+            },
+            "http-options": {
+                "fetch-interval-days": 1,
+                "headers": {
+                    "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                    "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                    "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+                }
+            }
+        },
+        {
+            "name": "Veneto-Dolomiti-Bus",
+            "type": "url",
+            "url": "https://proxy.busone.app/dolomitibus/gtfs-rt/trip-updates.pb",
+            "spec": "gtfs-rt",
+            "headers": {
+                "X-BusOne-Client": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA2YU94TkwrVjM2Qm54MU5NRnV5OTliU1RpeFBSc1NmTkY3TkJqWE0vejIwCmVZMmJtMTdlV0lTNG5yV2s5MFBEY0RlcjJabW1XQVdzTDJ2dFg2WnVNek0KLS0tIFVCUUJVV0RJOWhGMFRzQmF1RVp0VGhkZktNYzQ3dEErbmVJYy95Slo0WWMKVRNouzmAn0owOaARJbCJr/FYjca5BvT4zgx5Fb0auM8TIXMM9tdmPSlIKpOQPsgqPA0ZEOh4+MfbkOzFwEJ5fdJs",
+                "X-BusOne-Use": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmWGNWLzRZVlpGbVljazE1eUpEOU1tRkhlOHQzK0FlOWdMYi9FQmNwa2dJCi96L0ZLNDJkZjdXbjBBOTVJeU9ZakR3dS9FQ2xzb3lIb1VlT2g1SWE2cEUKLS0tIHowUzdrVmZUakpnZHJYZDJoSDR3R1BKTVdNQndwc0Jkc2ZPeE9kVkhTVE0KCeSvYSgFB/cYhX6MvlKgnrgUKCUi7pENC/8+uP/R6N4YUWuu69qEYbg=",
+                "X-BusOne-Key": "AGE-ENCRYPTED:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByWkpOUGdHaE1PaG4xdXExclhxd2VwNGxGSDNEY0JobWw1amh4aHhKMXhRCktxWTZhN08wNC9uRFhkSjk2enF0a0hjdEsydkprUXZWSUx4VlRlYVhkbHMKLS0tIHduOHVxSStBR0xlR3JkWHl3NWduWEI0eVZzQVVVOWl1a3Ezb2FyU3lBZUkK/qBbVs7d2hv548Ug3qEVhi4u+rB/I6Yhiwj6JPApJppIR8ko1PriEnt34Aswp7zw7px2Jc2AZFrqUmrchwelBSkISoZfjJ5ZSkU6"
+            },
+            "license": {
+                "url": "https://proxy.busone.app/#data-terms",
+                "publisher": "BusOne",
+                "publisher-url": "https://busone.app",
+                "attribution-text": "BusOne (https://busone.app) and Dolomiti Bus. BusOne processing and service are free only for non-commercial use by individuals, nonprofit entities and NGOs. Other organisations and all commercial uses require prior written permission from BusOne. Original source licences and attribution requirements continue to apply."
             },
             "use-feed-proxy": true
         },

@@ -98,17 +98,25 @@ def parse_gtfs_date(date: str, feed_timezone: ZoneInfo) -> datetime:
 
 
 def check_feed_already_valid(feed_info: Iterable[dict],
+                             calendar: Iterable[dict],
+                             calendar_dates: Iterable[dict],
                              feed_timezone: ZoneInfo) -> bool:
-    if not feed_info:
+    # YYYYMMDD strings sort by date
+    start_dates = [row["feed_start_date"].strip() for row in feed_info
+                   if row.get("feed_start_date")]
+
+    if not start_dates:
+        start_dates = [
+            min((row["start_date"].strip() for row in calendar), default=""),
+            min((row["date"].strip() for row in calendar_dates
+                 if row["exception_type"].strip() == "1"), default="")]
+
+    start = min(filter(None, start_dates), default=None)
+    if not start:
         return True
 
-    today = datetime.now(tz=feed_timezone)
-    valid_entries = map(
-        lambda row: "feed_start_date" not in row or
-        not row["feed_start_date"] or
-        parse_gtfs_date(row["feed_start_date"], feed_timezone) <= today,
-        feed_info)
-    return any(valid_entries)
+    return parse_gtfs_date(start, feed_timezone) \
+        <= datetime.now(tz=feed_timezone)
 
 
 def check_feed_not_expired(feed_info: Iterable[dict],
@@ -176,7 +184,9 @@ def check_feed_timeframe_valid(zip_file: ZipFile) -> FeedValidity:
 
     feed_timezone = ZoneInfo(tz)
 
-    if not check_feed_already_valid(feed_info, feed_timezone):
+    if not check_feed_already_valid(feed_info, read_file("calendar.txt"),
+                                    read_file("calendar_dates.txt"),
+                                    feed_timezone):
         return FeedValidity.IN_FUTURE
 
     if not check_feed_not_expired(feed_info, calendar, calendar_dates,
@@ -184,6 +194,13 @@ def check_feed_timeframe_valid(zip_file: ZipFile) -> FeedValidity:
         return FeedValidity.EXPIRED
 
     return FeedValidity.CURRENTLY_VALID
+
+
+def is_expired(path: Path) -> bool:
+    # Otherwise a feed that is always published before its first day
+    # would never replace the old version
+    with ZipFile(path) as z:
+        return check_feed_timeframe_valid(z) == FeedValidity.EXPIRED
 
 
 def download_http_source(
@@ -284,6 +301,30 @@ def download_http_source(
             errors.append((name, e))
 
     raise Exception(errors)
+
+
+def write_error_report(path: Path, errors: dict[str, str]):
+    """
+    Stores the errors of the latest run by source name, with the time since
+    which the source has been failing in every run.
+    """
+    previous = {}
+    if path.exists():
+        with open(path, "r") as f:
+            previous = json.load(f)
+
+    now = datetime.now(tz=timezone.utc).isoformat(timespec="seconds")
+    report = {}
+    for name, message in errors.items():
+        entry = previous.get(name, {"since": now, "runs": 0})
+        report[name] = {"since": entry["since"],
+                        "runs": entry["runs"] + 1,
+                        "message": message}
+
+    temp_file = path.parent / f".tmp-{path.name}"
+    with open(temp_file, "w") as f:
+        json.dump(report, f, indent=4, ensure_ascii=False)
+    os.rename(temp_file, path)
 
 
 class Fetcher:
@@ -406,9 +447,6 @@ class Fetcher:
             subprocess.check_call(["./src/fix-csv-quotes.py", temp_file])
 
         if source.use_gtfsclean and source.spec == "gtfs":
-            print(f"Postprocessing {source.name} with gtfsclean…")
-            sys.stdout.flush()
-
             command = ["gtfsclean", str(temp_file),
                     "--fix-zip",
                     "--check-null-coords",
@@ -446,7 +484,9 @@ class Fetcher:
         if source.spec == "gtfs":
             with ZipFile(file=open(temp_file, "rb")) as z:
                 validity = check_feed_timeframe_valid(z)
-                if validity == FeedValidity.IN_FUTURE and output_path.exists():
+                if validity == FeedValidity.IN_FUTURE \
+                        and output_path.exists() \
+                        and not is_expired(output_path):
                     eprint("Info: Feed not yet valid, using old version")
                     os.remove(temp_file)
                     return
@@ -469,11 +509,15 @@ class Fetcher:
         metadata_filename = metadata.name
         region_name = metadata_filename[:metadata_filename.rfind('.')]
 
-        errors = 0
+        errors: dict[str, str] = {}
 
         outdir = Path("out/")
         if not outdir.exists():
             os.mkdir(outdir)
+
+        download_dir = Path("downloads/")
+        if not download_dir.exists():
+            os.mkdir(download_dir)
 
         for source in region.sources:
             if source.skip:
@@ -500,10 +544,6 @@ class Fetcher:
             if source.spec != "gtfs" and source.spec != "netex":
                 continue
 
-            download_dir = Path("downloads/")
-            if not download_dir.exists():
-                os.mkdir(download_dir)
-
             download_path = download_dir.absolute() / download_name
             output_path = outdir.absolute() / download_name
 
@@ -514,7 +554,7 @@ class Fetcher:
                 new_data = self.fetch_source(download_path, source)
             except Exception as e:
                 eprint(f"Error: Could not fetch {region_name}-{source.name}: {e}")
-                errors += 1
+                errors[source.name] = str(e)
                 continue
 
             # Nothing new was downloaded, and data is already processed
@@ -523,17 +563,21 @@ class Fetcher:
                 continue
 
             # Something new was downloaded or the data was previously not processed
+            print(f"Postprocessing {region_name}-{source.name} with gtfsclean…")
+            sys.stdout.flush()
 
             try:
                 self.postprocess(source, download_path, output_path)
             except Exception as e:
                 eprint(f"Error: Could not postprocess {region_name}-{source.name}: {e}")
-                errors += 1
+                errors[source.name] = str(e)
 
             print()
             sys.stdout.flush()
 
-        return errors
+        write_error_report(download_dir / f"{region_name}.errors.json", errors)
+
+        return len(errors)
 
 
 if __name__ == "__main__":

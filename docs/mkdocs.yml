@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: CC0-1.0
 # Project information
 site_name: Transitous
-site_url: https://transitous.org/doc/
+site_url: https://transitous.org/
 site_author: Transitous contributors
 site_description: >-
   A community-run provider-neutral international public transport routing service.
@@ -35,4 +35,7 @@ markdown_extensions:
 
 # Page tree
 nav:
-  - Home: index.md
+  - Overview: index.md
+  - For Contributors: contributors.md
+  - For Data Producers: data-producers.md
+  - Data Archive: data-archive.md

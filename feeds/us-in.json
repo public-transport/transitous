@@ -38,14 +38,6 @@
             "url-override": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-indygo~rt&feed_type=trip"
         },
         {
-            "name": "Indiana-County-Transit-Authority",
-            "type": "transitland-atlas",
-            "transitland-atlas-id": "f-indiana~county~transit~authority",
-            "http-options": {
-                "fetch-interval-days": 1
-            }
-        },
-        {
             "name": "Interurban-Trolley",
             "type": "transitland-atlas",
             "transitland-atlas-id": "f-macog"
