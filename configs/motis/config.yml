@@ -7,6 +7,7 @@ server:
   port: 8080
   web_folder: "/opt/motis/ui/"  # Just for testing, not used on server
   data_attribution_link: https://transitous.org/sources/
+  when_unhealthy_return_error: true
 
 user_agent: transitous.org
 street_routing:
@@ -69,4 +70,3 @@ limits:
   street_routing_max_direct_seconds: 21600
   geocode_max_suggestions: 512
   reverse_geocode_max_results: 512
-  preprocess_max_matching_distance: 250
