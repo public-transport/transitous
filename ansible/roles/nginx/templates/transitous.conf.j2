@@ -61,16 +61,19 @@ server {
 
     charset UTF-8;
 
-    error_page 403 /error403.html;
-    location = /error403.html {
-        root /var/www/html/;
-        allow all;
+    # Named locations with inline text, so that $uri in the metrics log remains the requested one
+    error_page 403 @error403;
+    location @error403 {
+        types { }
+        default_type text/html;
+        return 403 'Your IP address is currently blocked, because we have noticed your application does not conform to the <a href="https://transitous.org/api/">usage policy</a>. If you think this is an error, please contact us in our <a href="https://matrix.to/#/%23transitous:matrix.spline.de">Matrix channel</a>.';
     }
 
-    error_page 429 /error429.html;
-    location = /error429.html {
-        root /var/www/html/;
-        internal;
+    error_page 429 @error429;
+    location @error429 {
+        types { }
+        default_type text/html;
+        return 429 'Too many requests. Please slow down, enable GZIP compression and review the usage policy: <a href="https://transitous.org/api/">https://transitous.org/api/</a>';
     }
 
     if ($no_ua_no_browser = "1") {
