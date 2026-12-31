@@ -98,17 +98,25 @@ def parse_gtfs_date(date: str, feed_timezone: ZoneInfo) -> datetime:
 
 
 def check_feed_already_valid(feed_info: Iterable[dict],
+                             calendar: Iterable[dict],
+                             calendar_dates: Iterable[dict],
                              feed_timezone: ZoneInfo) -> bool:
-    if not feed_info:
+    # YYYYMMDD strings sort by date
+    start_dates = [row["feed_start_date"].strip() for row in feed_info
+                   if row.get("feed_start_date")]
+
+    if not start_dates:
+        start_dates = [
+            min((row["start_date"].strip() for row in calendar), default=""),
+            min((row["date"].strip() for row in calendar_dates
+                 if row["exception_type"].strip() == "1"), default="")]
+
+    start = min(filter(None, start_dates), default=None)
+    if not start:
         return True
 
-    today = datetime.now(tz=feed_timezone)
-    valid_entries = map(
-        lambda row: "feed_start_date" not in row or
-        not row["feed_start_date"] or
-        parse_gtfs_date(row["feed_start_date"], feed_timezone) <= today,
-        feed_info)
-    return any(valid_entries)
+    return parse_gtfs_date(start, feed_timezone) \
+        <= datetime.now(tz=feed_timezone)
 
 
 def check_feed_not_expired(feed_info: Iterable[dict],
@@ -176,7 +184,9 @@ def check_feed_timeframe_valid(zip_file: ZipFile) -> FeedValidity:
 
     feed_timezone = ZoneInfo(tz)
 
-    if not check_feed_already_valid(feed_info, feed_timezone):
+    if not check_feed_already_valid(feed_info, read_file("calendar.txt"),
+                                    read_file("calendar_dates.txt"),
+                                    feed_timezone):
         return FeedValidity.IN_FUTURE
 
     if not check_feed_not_expired(feed_info, calendar, calendar_dates,
@@ -184,6 +194,13 @@ def check_feed_timeframe_valid(zip_file: ZipFile) -> FeedValidity:
         return FeedValidity.EXPIRED
 
     return FeedValidity.CURRENTLY_VALID
+
+
+def is_expired(path: Path) -> bool:
+    # Otherwise a feed that is always published before its first day
+    # would never replace the old version
+    with ZipFile(path) as z:
+        return check_feed_timeframe_valid(z) == FeedValidity.EXPIRED
 
 
 def download_http_source(
@@ -467,7 +484,9 @@ class Fetcher:
         if source.spec == "gtfs":
             with ZipFile(file=open(temp_file, "rb")) as z:
                 validity = check_feed_timeframe_valid(z)
-                if validity == FeedValidity.IN_FUTURE and output_path.exists():
+                if validity == FeedValidity.IN_FUTURE \
+                        and output_path.exists() \
+                        and not is_expired(output_path):
                     eprint("Info: Feed not yet valid, using old version")
                     os.remove(temp_file)
                     return
