@@ -11335,10 +11335,8 @@
             },
             "x-data-gov-fr-res-id": 82604,
             "managed-by-script": true,
-            "skip": true,
             "x-data-gov-fr-res-title": "gtfs.zip",
-            "x-data-gov-fr-dataset-id": "674ec12d71d8fc02e805a58c",
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-dataset-id": "674ec12d71d8fc02e805a58c"
         },
         {
             "name": "gtfs-pybus-le-reseau-urbain-de-parthenay",
@@ -11668,9 +11666,7 @@
             },
             "x-data-gov-fr-res-id": 82682,
             "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata",
-            "x-data-gov-fr-res-title": "MERIBUS ESTIVAL 2026",
+            "x-data-gov-fr-res-title": "MERIBUS HIVER 2026 2027",
             "x-data-gov-fr-dataset-id": "676e6faa376ffb861e0197f5"
         },
         {
@@ -12153,10 +12149,8 @@
             },
             "x-data-gov-fr-res-id": 84102,
             "x-data-gov-fr-dataset-id": "6793a20138660ccb8785df10",
-            "x-data-gov-fr-res-title": "Courchevel éte",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "Courchevel hiver",
+            "managed-by-script": true
         },
         {
             "name": "voi-gbfs-saint-quentin-en-yvelines",
@@ -13884,15 +13878,13 @@
             "url": "https://transport.data.gouv.fr/resources/83989/download",
             "fix": true,
             "license": {
-                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2025-2026",
+                "url": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2026-2027",
                 "spdx-identifier": "etalab-2.0"
             },
             "x-data-gov-fr-res-id": 83989,
             "x-data-gov-fr-dataset-id": "69206120a3b522554e1a204a",
-            "x-data-gov-fr-res-title": "GTFS de la navette annuelle de la station des 2 Alpes, circulant du 4 mai 2026 au 4 juillet 2026",
-            "managed-by-script": true,
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-res-title": "GTFS",
+            "managed-by-script": true
         },
         {
             "name": "estrees-saint-denis",
@@ -14296,9 +14288,7 @@
             "managed-by-script": true,
             "name": "skibus-vallee-des-belleville",
             "x-data-gov-fr-res-title": "GTFS_BELLEVILLE.zip",
-            "x-data-gov-fr-dataset-id": "6943c818433a7943c9834b7b",
-            "skip": true,
-            "skip-reason": "Feed is expired according to metadata"
+            "x-data-gov-fr-dataset-id": "6943c818433a7943c9834b7b"
         },
         {
             "name": "transport-scolaire-scoltus",
