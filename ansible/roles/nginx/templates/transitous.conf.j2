@@ -61,10 +61,19 @@ server {
 
     charset UTF-8;
 
-    error_page 403 /error403.html;
-    location = /error403.html {
-        root /var/www/html/;
-        allow all;
+    # Named locations with inline text, so that $uri in the metrics log remains the requested one
+    error_page 403 @error403;
+    location @error403 {
+        types { }
+        default_type text/html;
+        return 403 'Your IP address is currently blocked, because we have noticed your application does not conform to the <a href="https://transitous.org/api/">usage policy</a>. If you think this is an error, please contact us in our <a href="https://matrix.to/#/%23transitous:matrix.spline.de">Matrix channel</a>.';
+    }
+
+    error_page 429 @error429;
+    location @error429 {
+        types { }
+        default_type text/html;
+        return 429 'Too many requests. Please slow down, enable GZIP compression and review the usage policy: <a href="https://transitous.org/api/">https://transitous.org/api/</a>';
     }
 
     if ($no_ua_no_browser = "1") {
@@ -103,6 +112,9 @@ server {
 
     proxy_ssl_server_name on;
     proxy_pass_header Server;
+
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
 
     # Proxy and cache tiles
     location /tiles/ {
@@ -149,6 +161,8 @@ server {
         #mirror /debug-mirror;
 
         limit_req zone=api_client burst=20 delay=10;
+        limit_req zone=api_client_unidentified burst=20 delay=10;
+        limit_req zone=api_ip_daily burst=100 nodelay;
         limit_req zone=api burst=20 delay=10;
         limit_conn api_ip_conn 3;
         limit_conn api_ip_ua_conn 1;
@@ -166,6 +180,8 @@ server {
         #mirror /debug-mirror;
 
         limit_req zone=api_client burst=20 delay=10;
+        limit_req zone=api_client_unidentified burst=20 delay=10;
+        limit_req zone=api_ip_daily burst=100 nodelay;
         limit_req zone=api_ip burst=20 delay=10;
         limit_conn api_ip_conn 10;
         limit_conn api_ip_ua_conn 3;
