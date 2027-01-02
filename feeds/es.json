@@ -1491,7 +1491,12 @@
             "name": "EMT-Valencia",
             "type": "mobility-database",
             "mdb-id": "mdb-795",
-            "fix": true
+            "fix": true,
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://www.valencia.es/web/gobierno-abierto/cas/datos-abiertos/reutilizacion/politica-de-uso-datos-abiertos/politica-de-uso",
+                "attribution-text": "Ajuntament de València – Dades Obertes"
+            }
         },
         {
             "name": "Àrea-Metropolitana-de-Barcelona-(AMB)",
