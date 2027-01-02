@@ -95,7 +95,7 @@
         {
             "name": "nigde",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/nigde.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/nigde.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
@@ -103,7 +103,7 @@
         {
             "name": "adana",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/adana.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/adana.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -112,14 +112,14 @@
         {
             "name": "alanya",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/alanya.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/alanya.zip",
             "skip": true,
             "skip-reason": "trips.txt doesn't exist"
         },
         {
             "name": "alapli",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/alapli.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/alapli.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -129,7 +129,7 @@
         {
             "name": "burdur",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/burdur.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/burdur.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
@@ -137,7 +137,7 @@
         {
             "name": "canakkale",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/canakkale.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/canakkale.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -146,7 +146,7 @@
         {
             "name": "duzce",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/duzce.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/duzce.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -155,7 +155,7 @@
         {
             "name": "edirne",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/edirne.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/edirne.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -165,7 +165,7 @@
         {
             "name": "eregli",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/eregli.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/eregli.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -175,7 +175,7 @@
         {
             "name": "erzurum",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/erzurum.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/erzurum.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -184,7 +184,7 @@
         {
             "name": "kastamonu",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/kastamonu.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/kastamonu.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -193,7 +193,7 @@
         {
             "name": "kirklareli",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/kirklareli.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/kirklareli.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -202,7 +202,7 @@
         {
             "name": "luleburgaz",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/luleburgaz.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/luleburgaz.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -211,7 +211,7 @@
         {
             "name": "mardin",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/mardin.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/mardin.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -220,7 +220,7 @@
         {
             "name": "mugla",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/mugla.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/mugla.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -229,7 +229,7 @@
         {
             "name": "ordu",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/ordu.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/ordu.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
@@ -237,7 +237,7 @@
         {
             "name": "osmaniye",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/osmaniye.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/osmaniye.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
@@ -245,7 +245,7 @@
         {
             "name": "safranbolu",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/safranbolu.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/safranbolu.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             }
@@ -253,7 +253,7 @@
         {
             "name": "sivas",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/sivas.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/sivas.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
@@ -263,7 +263,7 @@
         {
             "name": "tokat",
             "type": "http",
-            "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/tokat.zip",
+            "url": "https://github.com/Egezenn/kk-gtfs/releases/latest/download/tokat.zip",
             "license": {
                 "spdx-identifier": "CC0-1.0"
             },
