@@ -1325,7 +1325,11 @@
         {
             "name": "Transportes-Urbanos-de-Vitoria-(TUVISA)",
             "type": "mobility-database",
-            "mdb-id": "mdb-797"
+            "mdb-id": "mdb-797",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=app_j34_0021"
+            }
         },
         {
             "name": "Transporte-urbano-de-Zaragoza",
