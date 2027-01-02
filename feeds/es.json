@@ -1516,7 +1516,11 @@
         {
             "name": "Bizkaibus",
             "type": "mobility-database",
-            "mdb-id": "mdb-1135"
+            "mdb-id": "mdb-1135",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://data.ctb.eus/en/dataset/horarios-lineas-bizkaibus"
+            }
         },
         {
             "name": "Bizkaibus",
