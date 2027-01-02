@@ -1565,19 +1565,31 @@
             "name": "Empresa-Malagueña-de-Transportes-(EMT)",
             "type": "mobility-database",
             "mdb-id": "mdb-2213",
-            "spec": "gtfs-rt"
+            "spec": "gtfs-rt",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://datosabiertos.malaga.eu/dataset/lineas-y-horarios-bus-google-transit"
+            }
         },
         {
             "name": "Empresa-Malagueña-de-Transportes-(EMT)",
             "type": "mobility-database",
             "mdb-id": "mdb-2214",
-            "spec": "gtfs-rt"
+            "spec": "gtfs-rt",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://datosabiertos.malaga.eu/dataset/lineas-y-horarios-bus-google-transit"
+            }
         },
         {
             "name": "Empresa-Malagueña-de-Transportes-(EMT)",
             "type": "mobility-database",
             "mdb-id": "mdb-2215",
-            "spec": "gtfs-rt"
+            "spec": "gtfs-rt",
+            "license": {
+                "spdx-identifier": "CC-BY-4.0",
+                "url": "https://datosabiertos.malaga.eu/dataset/lineas-y-horarios-bus-google-transit"
+            }
         },
         {
             "name": "Transports-Metropolitans-de-Barcelona-(TMB)",
