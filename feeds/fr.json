@@ -693,7 +693,8 @@
             },
             "x-data-gov-fr-res-id": 83459,
             "managed-by-script": true,
-            "skip": false,
+            "skip": true,
+            "skip-reason": "Already included in m-reso-smmag",
             "x-data-gov-fr-res-title": "Horaires théoriques du réseau TAG",
             "x-data-gov-fr-dataset-id": "5af03701b595081c1880a8a4"
         },
@@ -710,6 +711,18 @@
             "x-data-gov-fr-res-id": 83460,
             "x-data-gov-fr-dataset-id": "5af03701b595081c1880a8a4",
             "managed-by-script": true
+        },
+        {
+            "name": "m-reso-smmag",
+            "type": "http",
+            "url": "https://data.mobilites-m.fr/api/gtfs/SMA",
+            "fix": true,
+            "license": {
+                "url": "https://data.mobilites-m.fr/donnees",
+                "spdx-identifier": "ODbL-1.0"
+            },
+            "managed-by-script": true,
+            "skip": false
         },
         {
             "name": "horaires-theoriques-et-temps-reel-du-reseau-de-transport-marineo",
@@ -3023,7 +3036,8 @@
             },
             "x-data-gov-fr-res-id": 81794,
             "managed-by-script": true,
-            "skip": false,
+            "skip": true,
+            "skip-reason": "Already included in m-reso-smmag",
             "x-data-gov-fr-res-title": "Horaires théoriques du réseau TouGo",
             "x-data-gov-fr-dataset-id": "5eb3510a4efd8f649ffe1b9f"
         },
@@ -3385,7 +3399,8 @@
             },
             "x-data-gov-fr-res-id": 83462,
             "managed-by-script": true,
-            "skip": false,
+            "skip": true,
+            "skip-reason": "Already included in m-reso-smmag",
             "x-data-gov-fr-res-title": "Horaires théoriques du réseau Transport du Pays Voironnais",
             "x-data-gov-fr-dataset-id": "5f581b61a3c659162a8f0772"
         },
